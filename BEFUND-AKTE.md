@@ -2,18 +2,18 @@
 
 _Stand 2026-12-29 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quelle: `data/faktenfrische_queue.json` + `data/faktenfrische_entscheidungen.yaml` (eine Regel, zwei Leser)._
 
-**679 offene Befunde auf 122 Seiten · davon 53 Live-Seiten mit 170 Befunden · ältester 60 Tage · Frist 14 Tage.**
+**714 offene Befunde auf 125 Seiten · davon 54 Live-Seiten mit 181 Befunden · ältester 60 Tage · Frist 14 Tage.**
 
 | Kennzahl | Wert |
 |---|---|
-| Offene Befunde | 679 |
-| Seiten betroffen | 122 (davon live: 53) |
-| Text seit dem Befund geändert | 360 |
+| Offene Befunde | 714 |
+| Seiten betroffen | 125 (davon live: 54) |
+| Text seit dem Befund geändert | 372 |
 | Altbestand ohne Fassungs-Hash | 13 |
 | Nicht entscheidbar (Seite fehlt) | 0 |
 | Entfallen (Beitrag entfernt, s. data/faktenfrische_entfernt.yaml) | 3 |
-| Über der Frist (14 Tage) | 359 |
-| In Eskalation (21 Tage) | 284 |
+| Über der Frist (14 Tage) | 352 |
+| In Eskalation (21 Tage) | 277 |
 
 > 🤖 **KI-Autopilot aktiv (seit 06.12.2026) – hier ist nichts für dich zu tun.** `scripts/f4_autopilot.py` arbeitet diese Liste täglich ab (Workflow „Faktenfrische (Bestand)“, Entscheider „KI-Autopilot“). Die Anleitung unten gilt nur, wenn du freiwillig selbst entscheiden willst oder in `data/betriebsmodell.yaml` den Altmodus einschaltest.
 
@@ -35,11 +35,11 @@ _Stand 2026-12-29 · erzeugt von `scripts/faktenfrische_befund_akte.py` · Quell
 
 Ein neues `faktencheck`-Datum schließt **keinen** Befund (F4 ≠ F1). Und: Ein Befund ist an den **Text** gebunden, nicht an die Quellen – eine automatische Quellenpflege öffnet keine erledigte Entscheidung, eine Textänderung dagegen schon.
 
-> **Wichtig – betrifft 373 von 679 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
+> **Wichtig – betrifft 385 von 714 Befunden** (in der Tabelle als Fassung markiert): Der Text ist seit dem Befund bereits geändert worden (Heilung) oder stammt aus dem Altbestand. Die Entscheidung bezieht sich ausdrücklich auf den HEUTIGEN Text – bitte diesen lesen, nicht den alten Befund abnicken. Im KI-Autopilot prüft genau das `scripts/f4_autopilot.py` am heutigen Text.
 
 ## Seiten
 
-### `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
+### `2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub` · **LIVE** (blockiert) · Risikoklasse standard · 6 Befund(e)
 
 Datei: `content/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/index.md`
 
@@ -49,12 +49,16 @@ Datei: `content/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/ind
 | `53c3fde8e986e6560890` | luecke | 60 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, wird von der Verbraucherzentrale nicht bestätigt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `89adecebaae75c147402` | luecke | 60 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf 0 € senkt und dafür 5 €‑12 € pro Tag kostet, wird von der Verbraucherzentrale nicht belegt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `a1a269b73a1b9c2dfc88` | luecke | 60 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Der Hinweis, dass eine Vollkasko ohne Selbstbeteiligung nur 3 €‑8 € pro Tag mehr kostet, fehlt in den Angaben der Verbraucherzentrale. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `05e3dbf0f37f5fb46154` | luecke | 0 T | Text unverändert seit dem Befund | Die Verbraucherzentrale rät zu einem Schutz ohne Selbstbeteiligung. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `d7d9a3388c4986ef49b9` | luecke | 0 T | Text unverändert seit dem Befund | Versichert ist nur, wer im Mietvertrag als Fahrer steht. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 86eddc83fca5e493c162 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 53c3fde8e986e6560890 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 89adecebaae75c147402 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a1a269b73a1b9c2dfc88 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 05e3dbf0f37f5fb46154 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d7d9a3388c4986ef49b9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026` · **LIVE** (blockiert) · Risikoklasse standard · 3 Befund(e)
@@ -145,28 +149,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1779a7cc061ccc054a5
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2eaf11bd229f7172ddeb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 753d85e326de7fc00df0 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cd9dc1437a57dc410aa6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage` · **LIVE** (blockiert) · Risikoklasse standard · 6 Befund(e)
-
-Datei: `content/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `58f03a64adaaf8125959` | praezision | 56 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `a7f5f01ef15a38839a0d` | praezision | 56 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `bcc2bdf06220d5097133` | luecke | 56 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `0d3a66e46cf1582223b3` | luecke | 26 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden) | – |
-| `1b5e7d775f46dd8c289b` | luecke | 26 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt | – |
-| `762d9fca4959597198f7` | praezision | 26 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 58f03a64adaaf8125959 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f5f01ef15a38839a0d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden bcc2bdf06220d5097133 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0d3a66e46cf1582223b3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1b5e7d775f46dd8c289b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 762d9fca4959597198f7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig` · **LIVE** (blockiert) · Risikoklasse standard · 5 Befund(e)
@@ -367,19 +349,23 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f69a854430d62a4a3
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e6e6a44d490c2049d063 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt` · **LIVE** (blockiert) · Risikoklasse standard · 1 Befund(e)
+### `2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt` · **LIVE** (blockiert) · Risikoklasse standard · 3 Befund(e)
 
 Datei: `content/posts/2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt/index.md`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `4d0125136c5b940946e4` | luecke | 46 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `1636b5a333581ca6dfa1` | praezision | 0 T | Text unverändert seit dem Befund | Aussage, sich ein Smart‑Home‑Gerät nach weniger als vier Jahren amortisiert, ohne Messgröße oder klare Annahmen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `e1eb9c061c729a86c8c5` | luecke | 0 T | Text unverändert seit dem Befund | Angabe, smarte Thermostate sparen 10 % bis 25 % der Heizkosten – fehlt belegbare Quelle. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4d0125136c5b940946e4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1636b5a333581ca6dfa1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e1eb9c061c729a86c8c5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
+### `2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto` · **LIVE** (blockiert) · Risikoklasse standard · 6 Befund(e)
 
 Datei: `content/posts/2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto/index.md`
 
@@ -387,10 +373,18 @@ Datei: `content/posts/2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigere
 |---|---|---|---|---|---|
 | `04ae33652c1c5eb4e2b8` | luecke | 46 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr. | – |
 | `9800545ae945ec280b34` | luecke | 46 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert. | – |
+| `1f7545c4430047a6f432` | luecke | 0 T | Text unverändert seit dem Befund | Aussage, dass bei normalem Einkommen Gebühren fast Null seien, ohne Evidenz. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `29b0e5039988b1e64fe6` | luecke | 0 T | Text unverändert seit dem Befund | Behauptet, ein Kontowechsel sei in der Regel komplett kostenlos, ohne Beleg. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `d9d0bdc39f071b10aec3` | luecke | 0 T | Text unverändert seit dem Befund | Behauptet, ein kurzer Check spare mehrere hundert Euro im Jahr, ohne Quelle. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `deb99c077490b30d718d` | luecke | 0 T | Text unverändert seit dem Befund | Fehlt Hinweis auf den gesetzlichen Kontowechselservice und die Aufsicht (BaFin/EU‑Aufsichtsrahmen). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 04ae33652c1c5eb4e2b8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9800545ae945ec280b34 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1f7545c4430047a6f432 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 29b0e5039988b1e64fe6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden d9d0bdc39f071b10aec3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden deb99c077490b30d718d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` · **LIVE** (blockiert) · Risikoklasse standard · 2 Befund(e)
@@ -909,7 +903,45 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c56b2870cfe21d2ebf1
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d901918bc718dc8b8400 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `versicherungen` · nicht im Live-Bestand · 6 Befund(e)
+### `2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
+
+Datei: `content/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `663ba4fc43042b66ff99` | luecke | 0 T | Text unverändert seit dem Befund | Saisonales Gemüse ist in der Haupterntezeit oft ca. 40 % – 60 % günstiger als außerhalb der Saison; das ist ein Rechenbeispiel. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `82055525fc0132246299` | luecke | 0 T | Text unverändert seit dem Befund | Entlüften – 5 min pro Heizkörper, spart bis zu 5 % des Verbrauchs; das ist ein Modellwert. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `9f6952efebf7d8c6ab2e` | luecke | 0 T | Text unverändert seit dem Befund | Nur bei Ablauf am 31. Dezember und einem Monat Kündigungsfrist ist der 30. November der reguläre Stichtag. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `ab9c935f979b868d8841` | luecke | 0 T | Text unverändert seit dem Befund | Bei angenommenen 2.000 € verbrauchsabhängigen Heizkosten im Jahr entsprechen 8 % weniger Verbrauch 160 €. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 663ba4fc43042b66ff99 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 82055525fc0132246299 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9f6952efebf7d8c6ab2e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ab9c935f979b868d8841 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst` · **LIVE** (blockiert) · Risikoklasse standard · 5 Befund(e)
+
+Datei: `content/posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `04475d72b6e87813b890` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Aktivierungsgebühr von 4,95 € angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `3b5b2135f91cdcc02949` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Belegangabe für die Aussage, dass eine Barauszahlung in der Regel nicht vorgesehen ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `3f246c74c41dc0111081` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die gesetzliche Verjährungsfrist von drei Jahren für Gutscheine angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `9ecc1b160748ea851a9c` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass Gutscheininhaber im Insolvenzfall ganz hinten stehen, angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `e479cdbd9c8e81a8f025` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Belegangabe für die behauptete monatliche Servicegebühr bei Inaktivität. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 04475d72b6e87813b890 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3b5b2135f91cdcc02949 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3f246c74c41dc0111081 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9ecc1b160748ea851a9c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e479cdbd9c8e81a8f025 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `versicherungen` · nicht im Live-Bestand · 7 Befund(e)
 
 Seite: `versicherungen`
 
@@ -921,6 +953,7 @@ Seite: `versicherungen`
 | `c2de49121dea2b8b7cc6` | luecke | 60 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Empfehlung einer Mindestdeckungssumme von 50 Millionen Euro für Personen‑, Sach‑ und Vermögensschäden in der Privathaftpflicht wird nicht durch eine Quelle belegt. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `de9bc512fad04e99c1da` | praezision | 60 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Aussage, dass Elementarschäden bei Wohn‑ und Hausratversicherung „unverzichtbar“ seien, ist ein unqualifiziertes Superlativ ohne messbare Grundlage. | – |
 | `e7ab68c9e3b2f443c904` | luecke | 60 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Behauptung, dass ein Kfz‑Wechsel zum 30. November jährlich 100 – 300 € spart, fehlt jede belegbare Marktinformation. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `9da741aab8f9f9f8d522` | luecke | 0 T | Text unverändert seit dem Befund | Kündigungsfrist von drei Monaten ohne Quelle | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d1471b67c834cdaf78 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -929,6 +962,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a4f736ca6f8f1a70fe6
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c2de49121dea2b8b7cc6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden de9bc512fad04e99c1da --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7ab68c9e3b2f443c904 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9da741aab8f9f9f8d522 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-10-30-kostenloses-girokonto-ohne-gebuehren-finden` · nicht im Live-Bestand · 6 Befund(e)
@@ -1529,7 +1563,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2b893d34db225ebefcd
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3b14c4212263b135196f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen` · nicht im Live-Bestand · 5 Befund(e)
+### `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen` · nicht im Live-Bestand · 6 Befund(e)
 
 Seite: `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen`
 
@@ -1540,6 +1574,7 @@ Seite: `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen`
 | `5a80aa736af64379ecc4` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle belegt, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft zu attraktiven Zinsen führt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `ba39aa4b49607fc9bec3` | luecke | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, fehlt jede Datenbasis. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `87bcf99dfc90fe1278ea` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, ist nicht quantifiziert und unbelegt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `a3ccd6618613977db01d` | luecke | 0 T | Text unverändert seit dem Befund | Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3c35128816b9d6f7bde2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1547,6 +1582,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a7f176cd717ab6a050f
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5a80aa736af64379ecc4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ba39aa4b49607fc9bec3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 87bcf99dfc90fe1278ea --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a3ccd6618613977db01d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-30-kabel-internet-vs-dsl-was-ist-2026-die-bessere-wahl` · nicht im Live-Bestand · 3 Befund(e)
@@ -1565,46 +1601,44 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1bf77a835764793d602
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 80909d5c513d010ab789 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt` · nicht im Live-Bestand · 16 Befund(e)
+### `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt` · nicht im Live-Bestand · 15 Befund(e)
 
 Seite: `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `7b4ad9c262c2cc96bdfc` | luecke | 29 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate. | – |
-| `acc219bc2c81a68fda1d` | luecke | 29 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze gesetzlich geschützt. | – |
+| `17bcdecab3df3df6d4e6` | luecke | 29 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich. | – |
 | `1f37e5677a8457a62c7e` | luecke | 13 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Empfehlung, drei bis sechs volle Monatsausgaben als Notgroschen zu halten. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
+| `2184189938675048e18b` | luecke | 13 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Behauptung, ein Dispokredit sei sehr teuer. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
 | `29f865cbb90abfb8e9a1` | luecke | 13 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, ein Tagesgeldkonto sei die beste Wahl für den Notgroschen. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
-| `565ddf458a43482a972e` | luecke | 13 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Behauptung, ein Notgroschen kostet nichts. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
-| `aec6ddeca46b41f426ad` | luecke | 13 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage zu Kapitalertragssteuer und Freibetrag für Sparer. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-waehlt-design-der-neuen-euro-banknoten-aus-945122) |
-| `9723c97b5f01ab903ee6` | praezision | 10 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Sicherheit wird nur rechtlich begründet; die aktuelle harte Kernkapitalquote der Banken von 15,74 % (Q3 2026) als ökonomischer Sicherheitsindikator fehlt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
-| `eda6a6ff6b4b7915eb40` | praezision | 10 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Aussage zum Inflationsausgleich ist zu optimistisch, da die Bundesbank aktuell warnt, dass die Inflation „erhöht bleibt“, was die Realrendite von Tagesgeld stark begrenzt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
+| `1bf285fe86def2ae164a` | veraltet | 10 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die Bundesbank prognostiziert im Dezember 2026 einen „anhaltenden Aufschwung“, was der Darstellung einer aktuell schweren wirtschaftlichen Lage widerspricht. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
+| `61c82782eb7adf6ef341` | luecke | 10 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Es fehlt der Bezug zum aktuellen Marktdatum der Lohnentwicklung (2,7 % für 2027), das als Referenzwert für die notwendige Anpassung der Reservehöhe dienen muss. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
+| `74b6c53a7fce5286b5f3` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Empfehlung, zunächst einen Puffer von etwa 1.000 € aufzubauen. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `927d6764027ad621cca4` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass Einlagen in der EU bis zu einer festen Grenze gesetzlich gesichert sind. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `e084116c6e396565fbcb` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Fehlende Belegangabe für die Steuerbefreiung von Sparer‑Zinsen und den genannten Freibetrag. | [Quelle](https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712) |
 | `e5178dca2dfc0cc6a9ee` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Angabe, dass ein guter Schutz drei bis sechs volle Monatsausgaben umfassen soll. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
-| `89cd1686ab74850d1fdf` | luecke | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `e1edfeeb2cb03d3d3759` | luecke | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Wir prüfen die bekannte Drei-Monats-Regel. | – |
-| `4b74b328044c26f70954` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Behauptung, dass Einlagen in der EU bis zu einer gewissen Grenze gesetzlich gesichert sind. | – |
 | `56f2dbe6ea670a69b4fa` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Empfehlung, dass ein Notgroschen drei bis sechs volle Monatsausgaben betragen soll. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
-| `9c3090c018cd3e2b0c31` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen sind oft hoch. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
-| `c5f670d823ab3f833e0a` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Wir betrachten die bekannte Drei-Monats-Regel. | [Quelle](https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712) |
 | `ed6e28ac0a392513c654` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass ein Tagesgeldkonto die beste Wahl für den Notgroschen sei. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `a244dde9f0211122e1d6` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Tagesgeldkonto ist hier die beste Wahl. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `c6bf453bccf82072c610` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein voller Puffer schützt dich vor neuen Schulden. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `dc48cd7fb278c1394649` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen sind oft hoch; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7b4ad9c262c2cc96bdfc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden acc219bc2c81a68fda1d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 17bcdecab3df3df6d4e6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1f37e5677a8457a62c7e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2184189938675048e18b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 29f865cbb90abfb8e9a1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 565ddf458a43482a972e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden aec6ddeca46b41f426ad --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9723c97b5f01ab903ee6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden eda6a6ff6b4b7915eb40 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1bf285fe86def2ae164a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 61c82782eb7adf6ef341 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 74b6c53a7fce5286b5f3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 927d6764027ad621cca4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e084116c6e396565fbcb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e5178dca2dfc0cc6a9ee --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 89cd1686ab74850d1fdf --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e1edfeeb2cb03d3d3759 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4b74b328044c26f70954 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 56f2dbe6ea670a69b4fa --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9c3090c018cd3e2b0c31 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden c5f670d823ab3f833e0a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ed6e28ac0a392513c654 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a244dde9f0211122e1d6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden c6bf453bccf82072c610 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden dc48cd7fb278c1394649 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-30-urlaub-trotz-kleinem-budget-clevere-tricks-fuer-die-reise` · nicht im Live-Bestand · 14 Befund(e)
@@ -1945,32 +1979,58 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5110c277b918d708481
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d1f4f171a5d300409ae4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-12-18-finanzielle-freiheit` · nicht im Live-Bestand · 9 Befund(e)
+### `2026-12-18-finanzielle-freiheit` · nicht im Live-Bestand · 22 Befund(e)
 
 Seite: `2026-12-18-finanzielle-freiheit`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
+| `9243b41c48d1048ff7ad` | luecke | 11 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
 | `cbd93fd6504f85007c4d` | luecke | 11 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass Automatisierung der wichtigste Hebel ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
+| `ed934c3319467b6b5055` | luecke | 11 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Empfehlung, ein Tagesgeldkonto sei die ideale Wahl. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/wage-tracker-der-ezb-bei-2-7-im-jahr-2027-1019468) |
+| `0390bd9ea409d877a906` | praezision | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Superlative ohne Messgrundlage – „Ein Tagesgeldkonto ist der beste Ort.“ | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
+| `15fdc4b72e3462702702` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung zur Inflation 2026 ohne konkrete Daten | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294) |
+| `1a911dc39982341fd624` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Quelle. | [Quelle](https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410) |
+| `36291c7b0955891faab4` | praezision | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung über technische Möglichkeit der Kopplung von Sparraten an Ausgaben ohne Nachweis. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `5dab0adb04685e8f7322` | luecke | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Angabe aktueller Tagesgeldzinsen, obwohl Basiszinssatz 2,02 % bekannt ist | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `5e8850d1e59334abb546` | praezision | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Superlative Aussage ohne Nachweis, dass Automatisierung der wichtigste Hebel ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `6ac0d7bd2b16ea6de598` | praezision | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass Automatisierung der wichtigste Hebel sei, ohne Nachweis | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-veroeffentlicht-statistik-der-bankenaufsicht-ueber-bedeutende-institute-fuer-das-dritte-quartal-2026-945132) |
+| `71a7df93797337f96647` | praezision | 6 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Superlative Behauptung, dass ein Tagesgeldkonto der beste Ort ist, ohne Messgrundlage. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `13d78daa1618320921dc` | luecke | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Achte bei der Wahl des Kontos auf die Einlagensicherung. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `2c10df7dfb8dddad59e8` | luecke | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Achte bei der Wahl des Kontos auf die Einlagensicherung. Dein Geld muss geschützt sein. Vermeide riskante Anlagen für deinen Notgroschen. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `4e79b446fab1302ce387` | luecke | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die wirtschaftliche Lage hat sich verändert. Die Preise für Dienstleistungen sind gestiegen. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 | `5a122882f5ccfc4178c7` | luecke | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `8856161b7cfa1ccdc727` | luecke | 4 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. | [Quelle](https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410) |
-| `8d9bfb51f3f1bc0420d3` | luecke | 1 T | Text unverändert seit dem Befund | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `93ecd0a27d7e8cadc9b5` | luecke | 1 T | Text unverändert seit dem Befund | Prognose zu attraktiven Bankkonditionen 2026 ohne belegbare Daten oder Quelle. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `ab06019ba53318f07405` | praezision | 1 T | Text unverändert seit dem Befund | Behauptung, dass Automatisierung ein wichtiger Hebel für langfristigen Erfolg ist, ohne Mechanismus oder Grenzen zu nennen. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `b0d19be31d5cc34b0dc4` | luecke | 1 T | Text unverändert seit dem Befund | Prozentangabe von zehn % Sparquote fehlt jede Quelle oder Modellkennzeichnung. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `d4a9b1f0f3d6a2f56708` | praezision | 1 T | Text unverändert seit dem Befund | Ein Tagesgeldkonto ist der beste Ort; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `fb097ff30d88f025804a` | praezision | 1 T | Text unverändert seit dem Befund | Superlativ „bester Ort“ für Tagesgeldkonto ohne messbare Daten oder Vergleichsgrundlage. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `ab06019ba53318f07405` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass Automatisierung ein wichtiger Hebel für langfristigen Erfolg ist, ohne Mechanismus oder Grenzen zu nennen. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `b0d19be31d5cc34b0dc4` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Prozentangabe von zehn % Sparquote fehlt jede Quelle oder Modellkennzeichnung. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `d4a9b1f0f3d6a2f56708` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Tagesgeldkonto ist der beste Ort; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `fb097ff30d88f025804a` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Superlativ „bester Ort“ für Tagesgeldkonto ohne messbare Daten oder Vergleichsgrundlage. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `8856161b7cfa1ccdc727` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. | – |
+| `8d9bfb51f3f1bc0420d3` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `ffed18d084ad3f7192dd` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Achte bei der Wahl des Kontos auf die Einlagensicherung – es fehlt ein Hinweis auf den gesetzlichen Rahmen (Einlagensicherungsfonds, BaFin). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 
 ```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9243b41c48d1048ff7ad --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbd93fd6504f85007c4d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ed934c3319467b6b5055 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0390bd9ea409d877a906 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 15fdc4b72e3462702702 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1a911dc39982341fd624 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 36291c7b0955891faab4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5dab0adb04685e8f7322 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5e8850d1e59334abb546 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6ac0d7bd2b16ea6de598 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 71a7df93797337f96647 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 13d78daa1618320921dc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 2c10df7dfb8dddad59e8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4e79b446fab1302ce387 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5a122882f5ccfc4178c7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8856161b7cfa1ccdc727 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8d9bfb51f3f1bc0420d3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 93ecd0a27d7e8cadc9b5 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ab06019ba53318f07405 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b0d19be31d5cc34b0dc4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d4a9b1f0f3d6a2f56708 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden fb097ff30d88f025804a --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8856161b7cfa1ccdc727 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8d9bfb51f3f1bc0420d3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ffed18d084ad3f7192dd --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-12-18-mietwagen-mit-elektroauto-so-klappt-die-fahrt-in-den-urlaub` · nicht im Live-Bestand · 6 Befund(e)
@@ -1995,7 +2055,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6b76ba7103bd7b7069c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ca37bdbc927219490d08 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug` · nicht im Live-Bestand · 9 Befund(e)
+### `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug` · nicht im Live-Bestand · 11 Befund(e)
 
 Seite: `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug`
 
@@ -2010,6 +2070,8 @@ Seite: `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug`
 | `848c097e9ab13629c832` | luecke | 1 T | Text unverändert seit dem Befund | Angabe der EU‑Einlagensicherung von 100.000 € ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
 | `a426c93357bd96c7b2a1` | luecke | 1 T | Text unverändert seit dem Befund | Behauptung, Girokonto habe keine Verzinsung und sei deshalb ungeeignet | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `b5fe8d5a597c4c2e0a0b` | luecke | 1 T | Text unverändert seit dem Befund | Angabe des Sparer‑Pauschbetrags von 1.000 € (Stand 2024/2025/2026) ohne Quelle | [Quelle](https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712) |
+| `6dc9b7eb170fe8eb8f7c` | luecke | 0 T | Text unverändert seit dem Befund | Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `77fa6962027d9dd1776b` | luecke | 0 T | Text unverändert seit dem Befund | Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8ec3a1fd5ce57398bcd7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2021,6 +2083,8 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 734ddaa687fc2c70e62
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 848c097e9ab13629c832 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a426c93357bd96c7b2a1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden b5fe8d5a597c4c2e0a0b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6dc9b7eb170fe8eb8f7c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77fa6962027d9dd1776b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate` · nicht im Live-Bestand · 4 Befund(e)
@@ -2555,13 +2619,12 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a0926871a05d6d9d0bd
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ce76dc5e2978be4c1d79 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
-### `2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub` · nicht im Live-Bestand · 8 Befund(e)
+### `2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub` · nicht im Live-Bestand · 9 Befund(e)
 
 Seite: `2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `e2803b338e7fe105f250` | praezision | 5 T | Text unverändert seit dem Befund | Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `06d0ac273f32c241021d` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die behauptete Einsparung von 300 € jährlich durch Vertrags‑Check angegeben. | – |
 | `71339af352c2f5abbffc` | praezision | 1 T | Text unverändert seit dem Befund | Behauptung, dass ein separates Urlaubskonto das Ausgeben verhindert, ohne Evidenz angegeben. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `95910ca58ba8bf97c8e3` | luecke | 1 T | Text unverändert seit dem Befund | Doch auf das Jahr gerechnet ergibt das eine Summe von über 900 € bei 230 Arbeitstagen (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
@@ -2569,9 +2632,10 @@ Seite: `2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub`
 | `af3ee3a3128d79c2a00c` | luecke | 1 T | Text unverändert seit dem Befund | Wenn du konsequent drei Tage pro Woche auf kleine Spontankäufe von je 10 € verzichtest, sparst du im Monat 120 € (Modellrechnung). Auf das Jahr gerechnet sind das 1.440 € (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `c4c73dc7d243a721abe9` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die angenommene monatliche Ersparnis von 120 € durch No‑Spend‑Tage angegeben. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `f7cb9c9eeacd16696172` | praezision | 1 T | Text unverändert seit dem Befund | Leistungsversprechen ohne Mechanismus: „Ein Wechsel dauert heute oft nur wenige Minuten …“ | – |
+| `82fb41c70de68ce8d4ab` | luecke | 0 T | Text unverändert seit dem Befund | Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `e2803b338e7fe105f250` | praezision | 0 T | Text unverändert seit dem Befund | Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 
 ```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden e2803b338e7fe105f250 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 06d0ac273f32c241021d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 71339af352c2f5abbffc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 95910ca58ba8bf97c8e3 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2579,6 +2643,8 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden a9689328f32c28f2985
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden af3ee3a3128d79c2a00c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c4c73dc7d243a721abe9 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden f7cb9c9eeacd16696172 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 82fb41c70de68ce8d4ab --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden e2803b338e7fe105f250 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom` · nicht im Live-Bestand · 5 Befund(e)
@@ -2619,6 +2685,40 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1833a8b3c66cac311dc
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 869752c5d5dcb428bf09 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden a5d2e012d516e5ed2474 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c15f827f68b834869143 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-10-26-gastarife-vergleichen-vor-dem-herbst` · nicht im Live-Bestand · 2 Befund(e)
+
+Seite: `2026-10-26-gastarife-vergleichen-vor-dem-herbst`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `9722352fd50346b6dcef` | luecke | 0 T | Text unverändert seit dem Befund | Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `ebe0d7200afe364045c1` | luecke | 0 T | Text unverändert seit dem Befund | Die Behörde beaufsichtigt den Gasmarkt und legt die Regeln für den Wechsel fest. Die Preise für Haushalte genehmigt sie nicht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9722352fd50346b6dcef --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ebe0d7200afe364045c1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
+### `2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung` · nicht im Live-Bestand · 5 Befund(e)
+
+Seite: `2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `19211b0974032436c2b1` | veraltet | 0 T | Text unverändert seit dem Befund | Eine Kündigung per E‑Mail ist rechtlich nicht zulässig; das Gesetz verlangt Schriftform. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `949b1d9e49be3e3c8d7c` | luecke | 0 T | Text unverändert seit dem Befund | Kein Hinweis auf die gesetzliche Grundlage des Sonderkündigungsrechts bei Preiserhöhung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `98f2a4305e502634053b` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle angegeben, die die allgemeine Angabe einer drei‑Wochen‑Frist belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `da5708e408c4f6ae4c7f` | praezision | 0 T | Text unverändert seit dem Befund | Pauschale Aussage, dass die meisten Verträge sich automatisch um 12 Monate verlängern, ohne Datenbasis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `fc30ba441081323295a6` | veraltet | 0 T | Text unverändert seit dem Befund | Die gesetzliche Kündigungsfrist für Mobilfunkverträge beträgt drei Monate, nicht drei Wochen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 19211b0974032436c2b1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 949b1d9e49be3e3c8d7c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 98f2a4305e502634053b --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden da5708e408c4f6ae4c7f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden fc30ba441081323295a6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `2026-11-09-wlan-verbessern-mesh-system-oder-repeater-im-check` · nicht im Live-Bestand · 3 Befund(e)

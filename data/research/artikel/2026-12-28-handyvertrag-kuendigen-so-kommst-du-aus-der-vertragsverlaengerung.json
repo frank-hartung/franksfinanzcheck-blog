@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung",
   "titel": "Handyvertrag kündigen",
-  "erzeugt": "2026-12-29 00:15 UTC",
+  "erzeugt": "2026-12-29 13:00 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -32,6 +32,19 @@
   },
   "treffer": [
     {
+      "titel": "Referenzseite bundesnetzagentur.de",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
+      "datum": "",
+      "quelle": "bundesnetzagentur.de",
+      "kanal": "web",
+      "auszug": "## Aktuelles\n[Stellungnahmen und Interessensbekundungen zur Anhörung](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Vorhaben/start.html \"Anhörung Vergleichsinstrumente\") hinsichtlich unabhängiger Vergleichsinstrumente im Telekommunikations- und Energiesektor\n[ Breitbandversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)\n[ Kupfer-Glas-Migration ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)\n[ Funk und Frequenzen ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)\n[ Nummerierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)\n[ Unternehmenspflichten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html)\n[ Technik und Produktsicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html)\n[ Öffentliche Sicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/start.html)\n[ Grundversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Grundversorgung/start.html)\n[ Resilienz der Netze ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Resilienz/start.html)\n[ Beschlusskammern  ](https://www.bundesnetzagentur.de/DE/Beschlusskammern/0_Main/Beschlusskammern%20Telekommunikation.html)\n[ Marktdaten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/start.html)\n[ Marktregulierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktregulierung/start.html)\n### Aktuelle Veröffentlichungen\n[Jahresbericht Telekommunikation 2025 (PDF / 3 MB) ](https:",
+      "score": 1,
+      "belegfaehig": true,
+      "herausgeber": "Bundesnetzagentur",
+      "rang": 1,
+      "zitierbar": true
+    },
+    {
       "titel": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
       "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "datum": "2026-12-28T13:48",
@@ -45,11 +58,40 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
-  "fehler": [
-    "bundesnetzagentur.de: Jina-Reader-Abruf fehlgeschlagen (HTTP Error 401: Unauthorized)"
+  "befunde": [
+    {
+      "typ": "veraltet",
+      "text": "Die gesetzliche Kündigungsfrist für Mobilfunkverträge beträgt drei Monate, nicht drei Wochen.",
+      "stelle": "Kündigung per Post | 3 Wochen",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "veraltet",
+      "text": "Eine Kündigung per E‑Mail ist rechtlich nicht zulässig; das Gesetz verlangt Schriftform.",
+      "stelle": "Kündigung per E‑Mail | 2 Wochen",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle angegeben, die die allgemeine Angabe einer drei‑Wochen‑Frist belegt.",
+      "stelle": "In der Regel beträgt sie drei Wochen vor Ablauf der Mindestvertragslaufzeit, kann aber je nach Anbieter variieren.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "praezision",
+      "text": "Pauschale Aussage, dass die meisten Verträge sich automatisch um 12 Monate verlängern, ohne Datenbasis.",
+      "stelle": "Die meisten Mobilfunkverträge verlängern sich automatisch um 12 Monate, wenn du die Kündigungsfrist verpasst.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Kein Hinweis auf die gesetzliche Grundlage des Sonderkündigungsrechts bei Preiserhöhung.",
+      "stelle": "Sonderkündigungsrecht bei Preiserhöhung prüfen",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    }
   ],
+  "fehler": [],
   "fassung_sha256": "e135a3f5a6ae5502f46dc366d935146176e97595a77fb21156e3a48c13ad34e0",
   "text_sha256": "a038e16c1c1eee03319a0e30ad627419fe45dc92bf8062c2836b902b9c78c3c0",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
 }

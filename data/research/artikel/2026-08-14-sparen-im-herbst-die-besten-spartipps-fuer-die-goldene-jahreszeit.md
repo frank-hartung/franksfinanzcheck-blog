@@ -1,6 +1,6 @@
 # Faktenfrische: Sparen im Herbst: Spartipps für die goldene Jahreszeit
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-29 13:50 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-29 13:00 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/index.md`
@@ -17,28 +17,23 @@
 - ✅ belegfähig · Herausgeber: Statistisches Bundesamt
 - Quelle: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>
 
-> Title: Verbraucherpreisindex und Inflationsrate
-> 
-> 1.   [Startseite](https://www.destatis.de/DE/Home/_inhalt.html "Startseite")
-> 2.   [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)
-> 3.   [Wirtschaft](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_3)
-> 4.   [Preise](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/_inhalt.html)
-> 5.   **Verbraucherpreisindex und Inflationsrate**
-> 
-> # Verbraucherpreisindex und Inflationsrate
-> 
-> [**+2,8%**Inflations­rate](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Basisdaten/vpi001j.html "Verbraucherpreisindex für De
+> * [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)
+>     * Statistik
+>     * [ Themen im Fokus](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_1)
+>       * [35 Jahre Deutsche Einheit](https://www.destatis.de/DE/Themen/Querschnitt/35-Jahre-Deutsche-Einheit/_inhalt.html)
+>       * [Der Durchschnittsmensch in Deutschland](https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html)
+>     * [ Gesellschaft und Umwelt](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_2)
+>       * [Bildung, Forschung und Kultur](https://www.destatis.de/DE/Themen/Gesellsc
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
 Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Nur bei Ablauf am 31. Dezember und einem Monat Kündigungsfrist ist der 30. November der reguläre Stichtag. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Entlüften – 5 min pro Heizkörper, spart bis zu 5 % des Verbrauchs; das ist ein Modellwert. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Bei angenommenen 2.000 € verbrauchsabhängigen Heizkosten im Jahr entsprechen 8 % weniger Verbrauch 160 €. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Saisonales Gemüse ist in der Haupterntezeit oft ca. 40 % – 60 % günstiger als außerhalb der Saison; das ist ein Rechenbeispiel. (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Statistisches Bundesamt – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

@@ -1,7 +1,7 @@
 {
   "slug": "versicherungen",
   "titel": "Versicherungen: Der große Ratgeber für den richtigen Schutz",
-  "erzeugt": "2026-11-29 13:48 UTC",
+  "erzeugt": "2026-12-29 13:00 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
@@ -9,7 +9,7 @@
     "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
     "alter_tage": 30,
     "intervall": 30,
-    "frist": "2026-11-29",
+    "frist": "2026-12-29",
     "restlaufzeit": 0
   },
   "geo": {
@@ -35,26 +35,50 @@
       "datum": "",
       "quelle": "gdv.de",
       "kanal": "web",
-      "auszug": "*   [Rente & Vorsorge](https://www.gdv.de/gdv/themen/leben \"Rente & Vorsorge\")\n        *   [Naturgefahren](https://www.gdv.de/gdv/themen/klima \"Naturgefahren\")\n        *   [Digitalisierung](https://www.gdv.de/gdv/themen/digitalisierung \"Digitalisierung\")\n        *   [Gesellschaft](https://www.gdv.de/gdv/themen/gesellschaft \"Gesellschaft\")\n        *   [Industrieversicherung](https://www.gdv.de/gdv/themen/industrieversicherung \"Industrieversicherung\")\n        *   [Konjunktur & Märkte](https://www.gdv.de/gdv/themen/wirtschaft \"Konjunktur & Märkte\")\n        *   [Mobilität](https://www.gdv.de/gdv/themen/mobilitaet \"Mobilität\")\n        *   [Nachhaltigkeit](https://www.gdv.de/gdv/themen/nachhaltigkeit \"Nachhaltigkeit\")\n        *   [Regulierung & Recht](https://www.gdv.de/gdv/themen/regulierung-und-recht \"Regulierung & Recht\")\n        *   [Schaden & Unfall](https://www.gdv.de/gdv/themen/schaden-unfall \"Schaden & Unfall\")\n        *   [Versicherungswirtschaft](https://www.gdv.de/gdv/themen/versicherungswirtschaft \"Versicherungswirtschaft\")\n\n*   [01.12.26 Versicherungsvermittlung Aktuell – Neue Rahmenbedingungen und Perspektiven](https://www.gdv.de/gdv/events/versicherungsvermittlung-aktuell-neue-rahmenbedingungen-und-perspektiven-219882 \"Versicherungsvermittlung Aktuell – Neue Rahmenbedingungen und Perspektiven\")\n        *   [02.12.26 Mediengespräch „Elementareckpunkte“](https://www.gdv.de/gdv/events/mediengespraech-elementareckpunkte--221652 \"Mediengespräch „Elementareckpunkte“\")\n        *   [03.12.26 GDV-Informationsveranstaltung Kapitalanlagen](https://www.gdv.de/gdv/events/gdv-informationsveranstaltung-kapitalanlagen-216144 \"GDV-Informationsveranstaltung Kapitalanlagen\")\n        *   [03.12.26 Versicherungsvermittlung Aktuell – Neue Rahmenbedingungen und Perspektiven](https://",
-      "score": 2,
+      "auszug": "Hier finden Sie aktuelle Medieninformationen der deutschen Versicherungswirtschaft. Für Anfragen steht das Kommunikationsteam unter 030 2020 5900 oder per E-Mail an kommunikation@gdv.de gerne zur Verfügung.\n07.07.2025 \n  1. [ Verwendungshinweise Texte, Bilder, Videos ](https://www.gdv.de/gdv/verwendungshinweise-gdv-de-161246 \"Verwendungshinweise Texte, Bilder, Videos\")\n  2. [ Nutzungsbedingungen für Daten und Grafiken ](https://www.gdv.de/gdv/statistik/nutzungsbedingungen-fuer-statistikdaten-und-deren-visualisierung-188704 \"Nutzungsbedingungen für Daten und Grafiken\")",
+      "score": 1,
       "belegfaehig": true,
       "herausgeber": "Gesamtverband der Deutschen Versicherungswirtschaft",
       "rang": 2,
+      "zitierbar": true
+    },
+    {
+      "titel": "Elementarschadenversicherung: Wohngebäude auch vor Hochwasser und Starkregen schützen",
+      "url": "https://www.vzbv.de/meldungen/elementarschadenversicherung-wohngebaeude-auch-vor-hochwasser-und-starkregen-schuetzen",
+      "datum": "Thu, 03 Dec 2026",
+      "quelle": "Verbraucherzentrale – Versicherungen",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Rund acht Millionen Wohngebäude in Deutschland sind nicht gegen Hochwasser, Starkregen und andere Naturgefahren versichert. Mit der Klimakrise nimmt Extremwetter zu, und damit wächst auch das finanzielle Risiko für Hauseigentümer:innen. Der Verbraucherzentrale Bundesverband fordert die Bundesregierung deshalb auf, die im Koalitionsvertrag angekündigte Weiterentwicklung der",
+      "score": 2,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Versicherungen",
+      "rang": 9,
+      "zitierbar": false
+    },
+    {
+      "titel": "Debeka-Sammelklage: Jetzt Ansprüche sichern",
+      "url": "https://www.vzbv.de/pressemitteilungen/debeka-sammelklage-jetzt-ansprueche-sichern",
+      "datum": "Tue, 17 Nov 2026",
+      "quelle": "Verbraucherzentrale – Versicherungen",
+      "kanal": "rss",
+      "auszug": "&amp;amp;lt;p&amp;amp;gt;Die Verbraucherzentrale weist darauf hin, dass Menschen, die eine Debeka-Lebens- oder Rentenversicherung vorzeitig gekündigt haben, womöglich mehrere tausend Euro zu viel Stornogebühr bezahlt haben. Wer den in 2023 einbehaltenen kapitalmarktabhängigen Stornoabzug individuell einklagen möchte, kann dies nur noch bis zum 31. Dezember 2026 tun.&amp;amp;lt;/p&amp;amp;gt;",
+      "score": 1,
+      "belegfaehig": false,
+      "herausgeber": "Verbraucherzentrale – Versicherungen",
+      "rang": 9,
       "zitierbar": true
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Angabe einer dreimonatigen Kündigungsfrist für die meisten Sachversicherungen (Haftpflicht, Hausrat) fehlt eine belegbare Quelle.",
+      "text": "Kündigungsfrist von drei Monaten ohne Quelle",
       "stelle": "Die meisten Sachversicherungen (wie Haftpflicht oder Hausrat) haben eine Kündigungsfrist von drei Monaten zum Ablauf des Versicherungsjahres.",
-      "beleg": ""
+      "beleg": "https://www.gdv.de/gdv/medien/medieninformationen"
     }
   ],
-  "fehler": [
-    "Verbraucherzentrale – Versicherungen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "c0a13320cd1adc9d944f7fe57bf577c67759f4f28ef48812d62f3cfe1126ea50",
-  "text_sha256": "03728f79a53b2899e0e0a66f71bec6f5a97f7c3166431d4cab014fa4089f6cb7",
+  "fehler": [],
+  "fassung_sha256": "b5ad28a1b9e414c63f352eeb81e4a3cecbb2a14ea854d30f2418915f46eab921",
+  "text_sha256": "009e313d6945861bb07a5fc2256521b067d343a1e504f8679c65a082e1a1ee88",
   "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen"
 }

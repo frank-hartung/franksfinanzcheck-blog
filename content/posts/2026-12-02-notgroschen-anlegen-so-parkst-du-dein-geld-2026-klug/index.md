@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: db9c4e9a0cd439dce694d189a517aec977ba3cbaa43ea41ff9ee0e68edd0436c
     geprueft_am: 2026-12-28
-faktencheck: 2026-12-28
+faktencheck: 2026-12-29
 quellen:
   - id: "Q1"
     titel: "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %"

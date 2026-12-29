@@ -8,11 +8,11 @@
    "zuletzt": "2026-12-11"
   },
   "1f37e5677a8457a62c7e": {
-   "fassung": "51bc3e643806a794673c0e0b368fda74239e0e00cf0eb94efae30e1520951ca3",
+   "fassung": "049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-27"
+   "zuletzt": "2026-12-29"
   },
   "25d6b9a720f981e8e9df": {
    "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
@@ -22,11 +22,11 @@
    "zuletzt": "2026-12-08"
   },
   "29f865cbb90abfb8e9a1": {
-   "fassung": "51bc3e643806a794673c0e0b368fda74239e0e00cf0eb94efae30e1520951ca3",
+   "fassung": "049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-27"
+   "zuletzt": "2026-12-29"
   },
   "2f9e297b28e776f50b71": {
    "fassung": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
@@ -154,6 +154,13 @@
    "versuche": 1,
    "zuletzt": "2026-12-09"
   },
+  "a3ccd6618613977db01d": {
+   "fassung": "61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59",
+   "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
+   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+   "versuche": 1,
+   "zuletzt": "2026-12-29"
+  },
   "a500dac95a8313ce0908": {
    "fassung": "deb751480c512576c186378ccd9deae8723d20d4c0300af8f9f22f88a8b6b8dd",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
@@ -240,15 +247,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-28",
-  "artikel_geaendert": 1,
-  "erledigt": 24,
-  "geprueft": 661,
-  "korrigiert": 1,
-  "offen": 631,
-  "offen_nachher": 673,
-  "offen_vorher": 688,
-  "unklar": 5
+  "am": "2026-12-29",
+  "artikel_geaendert": 2,
+  "erledigt": 17,
+  "geprueft": 686,
+  "korrigiert": 3,
+  "offen": 663,
+  "offen_nachher": 714,
+  "offen_vorher": 714,
+  "unklar": 3
  },
  "schema": 1
 }

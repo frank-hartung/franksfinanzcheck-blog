@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 39cdf0ce67c57cfc387c2f2483e120af4e493fff8d759fbfdf0c7f0d34fbe557
     geprueft_am: 2026-12-28
-faktencheck: 2026-12-28
+faktencheck: 2026-12-29
 quellen:
   - id: "Q1"
     titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
@@ -117,7 +117,7 @@ Ohne Struktur versickert das Geld im Alltag. Ein **Sparplan** hilft dir dabei. E
 
 Das Girokonto ist der falsche Ort für dein Erspartes. Dort vermischt es sich mit dem Geld für Miete und Lebensmittel. Du verlierst den Überblick. Ein Tagesgeldkonto ist eine mögliche Wahl; das ist ein Modellwert.
 
-Du kommst jederzeit an dein Geld. Trotzdem liegt es weit genug weg, um spontane Käufe zu verhindern. Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben. Es lohnt sich, die Angebote zu prüfen.
+Du kommst jederzeit an dein Geld. Trotzdem liegt es weit genug weg, um spontane Käufe zu verhindern. Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben; das ist ein Modellwert. Es lohnt sich, die Angebote zu prüfen.
 
 Achte bei der Wahl des Kontos auf die Einlagensicherung. Dein Geld muss geschützt sein. Vermeide riskante Anlagen für deinen Notgroschen. Aktien oder Kryptowährungen sind hier fehl am Platz.
 

@@ -50,7 +50,7 @@ quellen:
     titel: "Referenzseite bundesbank.de"
     url: "https://www.bundesbank.de/de/presse/pressenotizen"
     herausgeber: "Deutsche Bundesbank"
-faktencheck: 2026-12-28
+faktencheck: 2026-12-29
 ---
 
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) geht am Montag kaputt. Am Dienstag macht der Auspuff deines Autos laute Geräusche. Solche Momente kosten Nerven und viel Geld. Ohne einen Plan nutzt du nun den Dispo, der häufig teuer ist; das ist ein Modellwert.
@@ -110,7 +110,7 @@ Es trennt den Notgroschen klar vom täglichen Konsum. Du kommst innerhalb von ei
 
 Gleichzeitig nutzt du die aktuellen **tagesgeld Zinsen**. Auch wenn die Zinsen sich ändern, ist jeder Euro Ertrag gut. Auf dem Gehaltskonto bekommst du meist gar nichts.
 
-**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die Konditionen direkt vor dem Abschluss. Achte bei der Auswahl deines Kontos immer auf den Schutz der Einlagen. In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert.
+**Falls du ein Angebot prüfen möchtest:** Beim [Tagesgeldangebot der C24 Bank (Affiliate-Link)](/go/tagesgeld/) gelten die Konditionen direkt vor dem Abschluss. Achte bei der Auswahl deines Kontos immer auf den Schutz der Einlagen. In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; das ist ein Hinweis, jedoch ohne Quellenangabe.
 
 Das ist für einen Baustein der Sicherheit sehr wichtig. Stecke dieses Geld nicht in Aktien oder Fonds. Diese Anlagen sind für den Aufbau von Vermögen über viele Jahre gedacht. Bei einem Notfall willst du keine Anteile mit Verlust verkaufen müssen.
 

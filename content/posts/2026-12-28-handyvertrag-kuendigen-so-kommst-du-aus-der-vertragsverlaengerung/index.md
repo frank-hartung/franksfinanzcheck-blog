@@ -28,6 +28,7 @@ cover:
 pin_title: "Handyvertrag kündigen"
 pin_description: "*Werbung | Handyvertrag kündigen: So kommst du aus der Vertragsverlängerung – der große Ratgeber von FranksFinanzcheck: Schritt für Schritt erklärt, mit… Mehr Spartipps auf FranksFinanzcheck! #handyvertrag #kuendigen #mobilfunk"
 kurzantwort: "Du kündigst deinen Handyvertrag spätestens drei Monate vor Ablauf per Einschreiben und gibst deine Kundennummer an. Das Schreiben muss unterschrieben sein; bewahre die Sendebestätigung als Nachweis auf. Kommt die Kündigung fristgerecht, verlängert sich der Vertrag nicht automatisch."
+faktencheck: 2026-12-29
 ---
 
 Du hast gerade deine Handyrechnung geöffnet und bemerkst, dass dein Vertrag stillschweigend um ein weiteres Jahr verlängert wurde. Das passiert häufig, weil Mobilfunkanbieter die Kündigungsfrist geschickt in den AGB verbergen. In diesem Ratgeber zeige ich dir, wie du den Vertrag rechtzeitig kündigst, unnötige Kosten vermeidest und mit einem sinnvollen Tarifwechsel Mobilfunk sparen kannst.

@@ -33,29 +33,10 @@ cover:
     geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
-    titel: "Fenster modernisieren: Wann ist eine Sanierung sinnvoll?"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/energetische-sanierung/fenster-modernisieren-wann-ist-eine-sanierung-sinnvoll-13878"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-12-17"
-  - id: "Q2"
-    titel: "Richtiges Heizen und Lüften – die beste Strategie gegen Schimmel"
-    url: "https://www.verbraucherzentrale.de/energiebildung-fuer-ukrainerinnen/heizen-lueften-schimmel"
-    herausgeber: "Verbraucherzentrale"
-  - id: "Q3"
-    titel: "Richtiges Heizen schützt das Klima und den Geldbeutel"
-    url: "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel"
-    herausgeber: "Umweltbundesamt"
-    datum: "2026-12-14"
-  - id: "Q4"
-    titel: "§ 536c BGB – Während der Mietzeit auftretende Mängel; Mängelanzeige durch den Mieter"
-    url: "https://www.gesetze-im-internet.de/bgb/__536c.html"
-    herausgeber: "Bundesministerium der Justiz (gesetze-im-internet.de)"
-  - id: "Q5"
-    titel: "Heizung: 10 einfache Tipps zum Heizkosten sparen"
-    url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-09-24"
-faktencheck: 2026-11-29
+    titel: "Referenzseite bundesnetzagentur.de"
+    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    herausgeber: "Bundesnetzagentur"
+faktencheck: 2026-12-29
 kurzantwort: "Such zuerst die undichte Stelle: Klemm ein Blatt Papier zwischen Flügel und Rahmen. Lässt es sich leicht herausziehen, fehlt dort der Druck. Dann hilft eine passende Gummidichtung oder ein neu eingestellter Flügel. Lüfte danach bewusst und frag bei einer Gastherme vorher den Schornsteinfeger."
 faktenfrische_aliases:
   - "2026-11-05-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen"

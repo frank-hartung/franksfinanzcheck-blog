@@ -1,7 +1,7 @@
 {
   "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
   "titel": "Sparen im Herbst: Spartipps für die goldene Jahreszeit",
-  "erzeugt": "2026-11-29 13:50 UTC",
+  "erzeugt": "2026-12-29 13:00 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
@@ -9,7 +9,7 @@
     "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
     "alter_tage": 30,
     "intervall": 30,
-    "frist": "2026-11-29",
+    "frist": "2026-12-29",
     "restlaufzeit": 0
   },
   "geo": {
@@ -33,18 +33,41 @@
       "datum": "",
       "quelle": "destatis.de",
       "kanal": "web",
-      "auszug": "Title: Verbraucherpreisindex und Inflationsrate\n\n1.   [Startseite](https://www.destatis.de/DE/Home/_inhalt.html \"Startseite\")\n2.   [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)\n3.   [Wirtschaft](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_3)\n4.   [Preise](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/_inhalt.html)\n5.   **Verbraucherpreisindex und Inflationsrate**\n\n# Verbraucherpreisindex und Inflationsrate\n\n[**+2,8%**Inflations­rate](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Basisdaten/vpi001j.html \"Verbraucherpreisindex für Deutschland\")\n\n[**+12,7%** Verbraucherpreise Energie](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Basisdaten/vpi042j.html \"Verbraucherpreisindex für Deutschland\")\n\n[**+0,4%** Verbraucherpreise Nahrungsmittel](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Basisdaten/vpi041j.html \"Verbraucherpreisindex für Deutschland\")\n\nDer Verbraucherpreisindex misst monatlich die **durchschnittliche Preisentwicklung** aller Waren und Dienstleistungen, die private Haushalte in Deutschland für Konsumzwecke kaufen. Die Veränderung des Verbraucherpreisindex zum Vorjahresmonat bzw. zum Vorjahr wird als Teuerungsrate oder als **Inflationsrate** bezeichnet.   \n Beim Berechnen des Verbraucherpreisindex bzw. der **Inflationsrate** verwenden wir einen \"**Warenkorb**\", der rund 700 Güterarten umfasst und sämtliche von privaten Haushalten in Deutschland gekauften Waren und Dienstleistungen repräsentiert. Mit welchen Gewichten diese Güterarten in den Gesamtindex einfließen, ist im [Wägungsschema](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Methoden/Downloads/waegungsschema-2020.html \"Verbraucherpreisindex für Deutschland / Consumer price i",
-      "score": 2,
+      "auszug": "* [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)\n    * Statistik\n    * [ Themen im Fokus](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_1)\n      * [35 Jahre Deutsche Einheit](https://www.destatis.de/DE/Themen/Querschnitt/35-Jahre-Deutsche-Einheit/_inhalt.html)\n      * [Der Durchschnittsmensch in Deutschland](https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html)\n    * [ Gesellschaft und Umwelt](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_2)\n      * [Bildung, Forschung und Kultur](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/_inhalt.html)\n      * [Einkommen, Konsum und Lebensbedingungen](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/_inhalt.html)\n      * [Gleichstellungsindikatoren](https://www.destatis.de/DE/Themen/Querschnitt/Gleichstellungsindikatoren/_inhalt.html)\n      * [Nachhaltigkeitsindikatoren](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Nachhaltigkeitsindikatoren/_inhalt.html)\n      * [Umwelt, Umweltökonomische Gesamtrechnungen](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Umwelt/_inhalt.html)\n    * [ Wirtschaft](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_3)\n      * [Groß- und Einzelhandel](https://www.destatis.de/DE/Themen/Wirtschaft/Grosshandel-Einzelhandel/_inhalt.html)\n      * [Globalisierungsindikatoren](https://www.destatis.de/DE/Themen/Wirtschaft/Globalisierungsindikatoren/_inhalt.html)\n      * [Konjunkturindikatoren](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/_inhalt.html)\n      * [Volkswirtschaftliche Gesamtrechnungen, Inlandsprodukt](https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/_in",
+      "score": 0,
       "belegfaehig": true,
       "herausgeber": "Statistisches Bundesamt",
       "rang": 1,
       "zitierbar": true
     }
   ],
-  "befunde": [],
-  "fehler": [
-    "Statistisches Bundesamt – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Nur bei Ablauf am 31. Dezember und einem Monat Kündigungsfrist ist der 30. November der reguläre Stichtag.",
+      "stelle": "Nur bei Ablauf am 31. Dezember und einem Monat Kündigungsfrist ist der 30. November der reguläre Stichtag.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Entlüften – 5 min pro Heizkörper, spart bis zu 5 % des Verbrauchs; das ist ein Modellwert.",
+      "stelle": "Entlüften – 5 min pro Heizkörper, spart bis zu 5 % des Verbrauchs; das ist ein Modellwert.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Bei angenommenen 2.000 € verbrauchsabhängigen Heizkosten im Jahr entsprechen 8 % weniger Verbrauch 160 €.",
+      "stelle": "Bei angenommenen 2.000 € verbrauchsabhängigen Heizkosten im Jahr entsprechen 8 % weniger Verbrauch 160 €.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Saisonales Gemüse ist in der Haupterntezeit oft ca. 40 % – 60 % günstiger als außerhalb der Saison; das ist ein Rechenbeispiel.",
+      "stelle": "Saisonales Gemüse ist in der Haupterntezeit oft ca. 40 % – 60 % günstiger als außerhalb der Saison; das ist ein Rechenbeispiel.",
+      "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    }
   ],
+  "fehler": [],
   "fassung_sha256": "4c30b737847ee1d785f1590d31e553c82a6e7a9bf4e11305600b837a25e9eee7",
   "text_sha256": "2a897cf8eda49a6ed78a5846017a8ed7d47dc8ee18c20d2c794ad4082f99c892",
   "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"

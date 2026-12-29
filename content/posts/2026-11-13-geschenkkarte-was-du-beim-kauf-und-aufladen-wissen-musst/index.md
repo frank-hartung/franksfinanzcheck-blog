@@ -36,7 +36,7 @@ quellen:
     titel: "Verbraucherzentrale – Aktuelle Meldungen"
     url: "https://www.verbraucherzentrale.de/aktuelle-meldungen"
     herausgeber: "Verbraucherzentrale"
-faktencheck: 2026-11-13
+faktencheck: 2026-12-29
 ---
 
 Du ziehst eine alte Schublade auf und findest einen kleinen Schatz aus Plastik.

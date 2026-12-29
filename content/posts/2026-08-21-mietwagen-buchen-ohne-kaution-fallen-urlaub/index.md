@@ -33,7 +33,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/auslandsurlaub-mit-dem-mietwagen-so-vermeiden-sie-aerger-und-fallen-13796"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-07-31"
-faktencheck: 2026-11-29
+faktencheck: 2026-12-29
 ---
 
 Der Flug ist gelandet, der Mietwagen bezahlt, und am Schalter heißt es: „Ihre Karte geht leider nicht.“ Der Mietpreis war nie das Problem. Es fehlt die Kaution, oder besser gesagt: der freie Rahmen auf der richtigen Karte.

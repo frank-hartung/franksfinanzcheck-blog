@@ -38,7 +38,7 @@ quellen:
     titel: "Referenzseite bundesbank.de"
     url: "https://www.bundesbank.de/de/presse/pressenotizen"
     herausgeber: "Deutsche Bundesbank"
-faktencheck: 2026-11-13
+faktencheck: 2026-12-29
 ---
 
 Ein Konto kann ohne Grundgebühr auskommen und trotzdem bei jeder Bargeldabhebung kosten. Die Entgeltaufstellung deiner Bank zeigt, welche Gebühren du tatsächlich gezahlt hast.

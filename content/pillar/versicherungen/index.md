@@ -20,7 +20,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: f2a37aec5f68094ad6b4d446f8544238592333e9c4b0d7599e77f1c2d5535b0d
     geprueft_am: 2026-12-28
-faktencheck: 2026-11-29
+faktencheck: 2026-12-29
 quellen:
   - titel: "Wichtige Versicherungen im Überblick: Was Sie wirklich brauchen"
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/welche-versicherungen-braucht-man-wirklich-10642"
