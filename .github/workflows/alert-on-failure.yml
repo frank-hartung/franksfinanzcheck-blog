@@ -228,6 +228,15 @@ on:
       # die Code-Selbstheilung darf bei Eichproben-Bruch (Exit 3) oder
       # Rollback (Exit 2) niemals stumm fehlschlagen.
       - "Code-Selbstheilung · Heilungs-PR"
+      # Entscheidung 29.12.2026 (ENTSCHEIDUNG-REVIEW-STACK-2026-12-29.md):
+      # Die Review-Stack-Wache läuft nächtlich auf main und prüft die
+      # Übereinstimmung von `data/review_stack.yaml` mit den beiden
+      # Prüf-Konfigurationen – darunter die Kostenannahme (0 € gilt nur,
+      # solange das Repository öffentlich ist, R12). Fällt sie still aus,
+      # altert die Entscheidung unbemerkt: der Reviewer bleibt auf einem
+      # aufgeweichten Profil stehen und niemand merkt es. Genau die Klasse,
+      # für die dieser Kanal existiert.
+      - "Review-Stack-Wache"
       # ------------------------------------------------------------
       # BLINDSTELLE GESCHLOSSEN (23.11.2026 – Wurzelheilung H)
       #   37 der 105 Workflows standen nicht auf dieser Liste, darunter
