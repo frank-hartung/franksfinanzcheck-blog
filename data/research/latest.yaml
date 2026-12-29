@@ -1,5 +1,5 @@
-generated_at: '2026-12-28T12:26:11Z'
-day: '2026-12-28'
+generated_at: '2026-12-29T11:39:10Z'
+day: '2026-12-29'
 mode: deterministic
 teams:
   trending:
@@ -251,24 +251,45 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'DSL-Tarife im Vergleich: Die günstigsten Anbieter'
+  - topic: Heizperiode vorbereiten im Spätsommer
+    pillar: strom-sparen
+    signal: niche_hook
+    source: topics:Heizperiode vorbereiten im Spätsommer
+    score: 0.55
+    keywords:
+    - Heizperiode vorbereiten im Spätsommer
+    - Gasrechnung senken
+    - Heizkosten sparen
+    - Herbst Vorbereitung
+    - Heizung prüfen
+  - topic: 'Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten was?'
     pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:DSL-Tarife im Vergleich: Die günstigsten Anbieter'
+    source: 'topics:Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten
+      was?'
     score: 0.55
     keywords:
-    - DSL-Tarife
-    - günstige Anbieter
-    - Internetvergleich
-  - topic: Die Vorteile von Online-Konten und wie du sie nutzt
-    pillar: konto-karten
+    - Internetflat
+    - Hohe Geschwindigkeit
+    - Anbietervergleich
+  - topic: 'Kfz-Versicherung wechseln zum 1. Januar: Diese Fristen gelten'
+    pillar: versicherungen
     signal: niche_hook
-    source: topics:Die Vorteile von Online-Konten und wie du sie nutzt
+    source: 'topics:Kfz-Versicherung wechseln zum 1. Januar: Diese Fristen gelten'
     score: 0.55
     keywords:
-    - Online-Konten
-    - Vorteile
-    - nutzen
+    - Kfz Versicherung Wechselsaison
+    - Kfz Versicherung kündigen Frist
+    - Kfz Versicherung wechseln Januar
+  - topic: 'Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    pillar: versicherungen
+    signal: niche_hook
+    source: 'topics:Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    score: 0.55
+    keywords:
+    - Krankenzusatz
+    - Versicherung
+    - Zahnzusatz
   - topic: 'Photovoltaik: Lohnt sich eine Solaranlage 2026?'
     pillar: strom-sparen
     signal: niche_hook
@@ -278,33 +299,12 @@ teams:
     - Photovoltaik
     - Solaranlage Kosten
     - Strom selbst erzeugen
-  - topic: 'Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
-    pillar: versicherungen
+  - topic: Wie du mit einem Budget-App deine Ausgaben kontrollieren kannst
+    pillar: frugalismus
     signal: niche_hook
-    source: 'topics:Rechtsschutzversicherung: Diese Fälle deckt sie wirklich ab'
+    source: topics:Wie du mit einem Budget-App deine Ausgaben kontrollieren kannst
     score: 0.55
-    keywords:
-    - Rechtsschutzversicherung
-    - Rechtsschutz Leistungen
-    - Rechtsstreit versichern
-  - topic: So kannst du deine Heizkosten um 20 % senken
-    pillar: strom-sparen
-    signal: niche_hook
-    source: topics:So kannst du deine Heizkosten um 20 % senken
-    score: 0.55
-    keywords:
-    - Heizkosten sparen
-    - energiesparende Tipps
-    - Heizperiode
-  - topic: 'Sparziel sichtbar machen: So bleiben deine Vorsätze im Alltag'
-    pillar: konto-karten
-    signal: niche_hook
-    source: 'topics:Sparziel sichtbar machen: So bleiben deine Vorsätze im Alltag'
-    score: 0.55
-    keywords:
-    - Sparziel
-    - Vorsätze durchhalten
-    - Motivation sparen
+    keywords: []
 live_web:
   enabled: false
   findings: []
