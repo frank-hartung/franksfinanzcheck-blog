@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T14:08:52Z",
+  "generated_at": "2026-12-29T16:00:51Z",
   "modus": "kandidaten",
-  "commit": "98a43a54d15e9337a11c02e784200939a98533d2",
+  "commit": "8e165447680d309ed386752e024c365f6d25bf90",
   "kapazitaet": {
     "stichtag": "2026-12-29",
     "basis": "2026-12-29",
@@ -650,7 +650,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
