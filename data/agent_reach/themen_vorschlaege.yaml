@@ -9,6 +9,13 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: 'Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed'
+  url: https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-12-29T13:20:47'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: 'Lufthansa: Flugbegleiter lehnen vereinbartes Tarifpaket ab'
   url: https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss
   quelle: DER SPIEGEL – Wirtschaft
@@ -611,4 +618,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-28T22:05:52'
+zuletzt_ergaenzt: '2026-12-29T13:20:47'
