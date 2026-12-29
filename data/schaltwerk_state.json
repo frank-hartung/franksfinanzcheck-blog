@@ -1,6 +1,5 @@
 {
   "ausgeloest": {
-    "nacht-planung::planung:2026-11-14": "2026-11-14T04:06:53+01:00",
     "nacht-planung::planung:2026-11-15": "2026-11-15T09:24:36+01:00",
     "nacht-planung::planung:2026-11-16": "2026-11-16T08:54:15+01:00",
     "nacht-planung::planung:2026-11-17": "2026-11-17T11:38:10+01:00",
@@ -45,6 +44,7 @@
     "nacht-planung::planung:2026-12-26": "2026-12-26T09:32:24+01:00",
     "nacht-planung::planung:2026-12-27": "2026-12-27T13:02:55+01:00",
     "nacht-planung::planung:2026-12-28": "2026-12-28T11:18:37+01:00",
+    "nacht-planung::planung:2026-12-29": "2026-12-29T04:58:00+01:00",
     "reach-signale-kuratieren::signal:https://www.heise.de/bestenlisten/testsieger/top-10-bestes-smartphone-bis-400-euro-im-test-hier-ist-preis-leistung-top/22wwybb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": "2026-12-08T01:45:32+01:00",
     "reach-signale-kuratieren::signal:https://www.heise.de/hintergrund/Google-Shopping-Todesurteil-fuer-unabhaengige-Preisvergleichsportale-11560641.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": "2026-12-15T07:30:38+01:00",
     "reach-signale-kuratieren::signal:https://www.heise.de/news/Daenemark-will-Mobilfunknutzung-in-der-Schule-verbieten-11535292.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag": "2026-11-24T01:18:04+01:00",
@@ -108,7 +108,7 @@
   },
   "letzter_lauf": {
     "kanal-konfig-drift": "2026-11-06T17:55:19+01:00",
-    "nacht-planung": "2026-12-28T11:18:37+01:00",
+    "nacht-planung": "2026-12-29T04:58:00+01:00",
     "reach-signale-kuratieren": "2026-12-28T22:05:52+01:00",
     "standby-erinnerung": "2026-11-19T19:38:11+01:00",
     "stiller-kanal": "2026-12-28T11:18:37+01:00",
@@ -119,7 +119,6 @@
     "datei:data/social/channels.yaml": "aa842ff5f9594d2f"
   },
   "slots": {
-    "slot:2026-11-14:03:40": "2026-11-14T04:06:53+01:00",
     "slot:2026-11-15:03:40": "2026-11-15T09:24:36+01:00",
     "slot:2026-11-16:03:40": "2026-11-16T08:54:15+01:00",
     "slot:2026-11-17:03:40": "2026-11-17T11:38:10+01:00",
@@ -164,12 +163,12 @@
     "slot:2026-12-26:03:40": "2026-12-26T09:32:24+01:00",
     "slot:2026-12-27:03:40": "2026-12-27T13:02:55+01:00",
     "slot:2026-12-27:19:00": "2026-12-27T19:00:07+01:00",
-    "slot:2026-12-28:03:40": "2026-12-28T11:18:37+01:00"
+    "slot:2026-12-28:03:40": "2026-12-28T11:18:37+01:00",
+    "slot:2026-12-29:03:40": "2026-12-29T04:58:00+01:00"
   },
   "version": 1,
   "zaehler": {
     "nacht-planung": {
-      "2026-11-13": 1,
       "2026-11-14": 1,
       "2026-11-15": 1,
       "2026-11-16": 1,
@@ -214,7 +213,8 @@
       "2026-12-25": 1,
       "2026-12-26": 1,
       "2026-12-27": 1,
-      "2026-12-28": 1
+      "2026-12-28": 1,
+      "2026-12-29": 1
     },
     "reach-signale-kuratieren": {
       "2026-11-16": 1,
