@@ -357,7 +357,23 @@ jobs:
           # --heilen attestiert ausschließlich Cover, deren Pixelmessung im
           # selben Lauf grün war; abweichende bleiben hart. Best effort hier,
           # weil der Deploy dieselbe Heilung VOR seiner Wache fährt.
-          python3 scripts/ki_cover_herkunft.py --heilen || echo "⚠ Cover-Belege nicht nachgezogen – der Deploy heilt vor der Wache nach"
+          #
+          # ABER NICHT ALLES IST BEST EFFORT (28.12.2026, #1794): Seit dem
+          # Werkbank-Riegel endet `--heilen` außerhalb der Referenz-Werkbank mit
+          # Exit 2 – „hier würde ein Beleg über den Rechner entstehen, nicht
+          # über den Bestand". Ein `|| echo` hätte diesen Grund verschluckt und
+          # wie einen Nebenbefund aussehen lassen. Toleriert wird deshalb genau
+          # dieser eine Fall, benannt; jeder andere Fehler bleibt hart.
+          set +e
+          python3 scripts/ki_cover_herkunft.py --heilen
+          heilung=$?
+          set -e
+          if [ "$heilung" -eq 2 ]; then
+            echo "::notice title=Cover-Herkunft::Keine Referenz-Werkbank – Belege werden hier nicht geschrieben; der Deploy (ubuntu-24.04, gepinntes Wheel) heilt vor seiner Wache nach."
+          elif [ "$heilung" -ne 0 ]; then
+            echo "::error title=Cover-Herkunft::Heilung fehlgeschlagen (Exit $heilung) – nicht die Werkbank, sondern der Lauf ist das Problem."
+            exit "$heilung"
+          fi
           echo "== Einzigartigkeit =="
           python3 scripts/check_uniqueness.py || echo "⚠ Uniqueness (nicht blockierend)"
           echo "== Pinterest-Duplikat-Guard (P4 – Premium, 17.09.2026) =="
