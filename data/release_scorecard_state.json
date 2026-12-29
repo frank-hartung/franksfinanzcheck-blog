@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T13:29:36Z",
-  "modus": "live",
-  "commit": "3df01760cb8acb3a551ef130eca99e7955e61200",
+  "generated_at": "2026-12-29T14:08:52Z",
+  "modus": "kandidaten",
+  "commit": "98a43a54d15e9337a11c02e784200939a98533d2",
   "kapazitaet": {
     "stichtag": "2026-12-29",
     "basis": "2026-12-29",
@@ -423,7 +423,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-28",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -619,7 +619,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-28",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -636,7 +636,7 @@
       ]
     },
     "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps": {
-      "sha256": "692e7c9554c76a9b1af23753384a20fe6d9e3e3b84f722bc25a5ecca43a58d67",
+      "sha256": "86e8c7edf118a23bd9ae3921b081fb88e0ea4161f4366bd6ffaba6755f427342",
       "urteil": "blockiert",
       "risikoklasse": "standard",
       "dimensionen": {
@@ -650,7 +650,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-04",
-      "siegel_drift": "unverändert",
+      "siegel_drift": "geändert – neu geprüft",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1674,7 +1674,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-12",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1853,7 +1853,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-12",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -2127,7 +2127,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-28",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee": {
@@ -2213,7 +2213,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-12",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
