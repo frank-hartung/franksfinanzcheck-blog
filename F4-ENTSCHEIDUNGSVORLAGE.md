@@ -8,7 +8,7 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**222 offene Live-Befunde auf 60 Artikeln.** Für **108** gibt es frühere Entscheidungen zu diesem Befund;
+**223 offene Live-Befunde auf 60 Artikeln.** Für **109** gibt es frühere Entscheidungen zu diesem Befund;
 die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **114** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
@@ -641,13 +641,14 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps`
 
-- Offene Live-Befunde: **3**
+- Offene Live-Befunde: **4**
 
 | Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
 |---|---|---|---|---|
 | `3fe383f6d452737f66f2` | praezision | 2026-12-08 · 2. Entscheidung | nicht mehr im Text: 350 € · 600 € in Zeile 114 gekennzeichnet | Die im Teaser und Text genannten monatlichen Ersparnisse von 350 € bis 600 € werden als Marktfakten ohne Quellenbeleg… |
 | `7bba759bbb4ca14c7f35` | luecke | 2026-12-08 · 2. Entscheidung | 14,9 % in Zeile 171 ohne Kennzeichnung | Der Ratgeber empfiehlt Tarifwechsel bei Energie zur Kostensenkung, verschweigt aber den aktuellen Markttrend massiv s… |
 | `e8e32a383b6f803cc8d4` | veraltet | 2026-12-08 · 2. Entscheidung | 2,8 % in Zeile 86 gekennzeichnet · 0,5 % in Zeile 79 ohne Kennzeichnung · 1,5 % in Zeile 10 gekennzeichnet | Die Einschätzung zur Inflation ist unpräzise: Die aktuelle Inflationsrate liegt laut Destatis bei +2,8 % (Oktober 202… |
+| `efa222efbc6799636a7f` | praezision | 2026-12-27 · 1. Entscheidung | kein Wert genannt (Aussage/Präzision) | Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als Modellannahmen deklariert; die zugrunde liegenden… |
 
 ### `3fe383f6d452737f66f2`
 
@@ -681,6 +682,16 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 - Heute in Zeile 86: 2,8 % – gekennzeichnet („rechenbeispiel“)
 - Heute in Zeile 79: 0,5 % – **ohne** Kennzeichnung
 - Heute in Zeile 10: 1,5 % – gekennzeichnet („modellwert“)
+
+### `efa222efbc6799636a7f`
+
+**Befund:** Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der genannten Quelle.
+
+**Frühere Entscheidung (2026-12-27):** Arena-Redaktion (Herausgeber-Auftrag: Frank Hartung), 27.12.2026
+
+> Heilung 27.12.2026: Die Tabelle 'Typische Ersparnis' stellte 900/540/1680/1440/4560 Euro als Fakten dar. Ueberschrift in 'eine Modellrechnung' geaendert, Satz 'Rechenbeispiele, keine Marktmittel und keine Zusage' ergaenzt.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 ## `2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen`
 
@@ -2850,6 +2861,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden d7d9a3388c4986ef49b
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3fe383f6d452737f66f2 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7bba759bbb4ca14c7f35 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e8e32a383b6f803cc8d4 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden efa222efbc6799636a7f --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 252413dcc16cea146beb --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 48a0a962046c8315270e --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9326152f4d788cff56bd --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
