@@ -66,7 +66,7 @@ Ob die Erhöhung in Ordnung ist, klärst du mit zwei Unterlagen: dem Schreiben u
 
 ![Merkkarte: Kernaussagen zu Preisgarantie Gas: So prüfst du das Schreiben](abbildung-merkkarte.svg)
 
-*Abbildung: Merkkarte zu „Gaspreisgarantie: So prüfst du das Schreiben“ (eigene Darstellung aus diesem Beitrag).*
+*Abbildung: Merkkarte zu „Preisgarantie Gas: So prüfst du das Schreiben“ (eigene Darstellung aus diesem Beitrag).*
 
 ## Das Wichtigste in Kürze
 
@@ -141,7 +141,7 @@ Auch bei der Umsatzsteuer ist das so. Gibt der Anbieter nur eine geänderte Umsa
 
 ![Gliederung des Beitrags: Preisgarantie Gas: So prüfst du das Schreiben](abbildung-ablauf.svg)
 
-*Abbildung: Gliederung zu „Gaspreisgarantie: So prüfst du das Schreiben“ – 5 Stationen von „Ist der Preis gestiegen oder nur der Abschlag?“ bis „Wann hast du ein Sonderkündigungsrecht?“ (eigene Darstellung).*
+*Abbildung: Gliederung zu „Preisgarantie Gas: So prüfst du das Schreiben“ – 5 Stationen von „Ist der Preis gestiegen oder nur der Abschlag?“ bis „Wann hast du ein Sonderkündigungsrecht?“ (eigene Darstellung).*
 
 ## Widersprechen, bleiben oder wechseln?
 
