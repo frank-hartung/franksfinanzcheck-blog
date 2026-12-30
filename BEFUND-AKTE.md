@@ -917,6 +917,26 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c56b2870cfe21d2ebf1
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden d901918bc718dc8b8400 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas` · **LIVE** (blockiert) · Risikoklasse standard · 5 Befund(e)
+
+Datei: `content/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `0180df5f2977b207c54e` | praezision | 0 T | Text unverändert seit dem Befund | Acht Wochen vor Garantieende können dafür ein guter Zeitpunkt sein; das ist ein Modellwert. | – |
+| `1eeb2f6dbfdc8f8aa26f` | praezision | 0 T | Text unverändert seit dem Befund | Bei einer Preisänderung gelten die Fristen aus dem Schreiben. | – |
+| `5124203f8ec7ccb9f7a6` | luecke | 0 T | Text unverändert seit dem Befund | Die Verbraucherzentrale empfiehlt, beim Tarifvergleich einen Bonus nicht einzurechnen. | – |
+| `df58ab03c5b788079ee4` | praezision | 0 T | Text unverändert seit dem Befund | Ein hoher Rabatt am Anfang sagt wenig über die Kosten danach aus. | – |
+| `ff5bdce0a2c63bc2bc59` | luecke | 0 T | Text unverändert seit dem Befund | Die Verbraucherzentrale ordnet ein, dass Preisgarantien die Beschaffungskosten erfassen; viele Garantien nehmen Netzentgelte, Steuern, Abgaben oder Umlagen aus. | – |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0180df5f2977b207c54e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1eeb2f6dbfdc8f8aa26f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5124203f8ec7ccb9f7a6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden df58ab03c5b788079ee4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden ff5bdce0a2c63bc2bc59 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
 
 Datei: `content/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/index.md`
@@ -953,6 +973,24 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c8e272981ba0d2c4f53
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e7251952c94ea8212810 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
+### `2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle` · **LIVE** (blockiert) · Risikoklasse standard · 4 Befund(e)
+
+Datei: `content/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/index.md`
+
+| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
+|---|---|---|---|---|---|
+| `4db094b921c9c90bdb99` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass die Grundversorgung gesetzlich garantiert ist. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `77e26ed8030c93d096dc` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Faustregel, dass Fixkosten maximal etwa die Hälfte des Nettoeinkommens betragen sollten. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `db9c0b67a94801732866` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass ein neues Gesetz monatliche Kündigungen ermöglicht. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `f344ccf3edd576ba7da4` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass ein Stromanbieterwechsel online nur wenige Minuten dauert. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+
+```bash
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4db094b921c9c90bdb99 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77e26ed8030c93d096dc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden db9c0b67a94801732866 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden f344ccf3edd576ba7da4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
+```
+
 ### `2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst` · **LIVE** (blockiert) · Risikoklasse standard · 5 Befund(e)
 
 Datei: `content/posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst/index.md`
@@ -971,44 +1009,6 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3b5b2135f91cdcc0294
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3f246c74c41dc0111081 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9ecc1b160748ea851a9c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden e479cdbd9c8e81a8f025 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas` · **LIVE** · Risikoklasse standard · 5 Befund(e)
-
-Datei: `content/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `0180df5f2977b207c54e` | praezision | 0 T | Text unverändert seit dem Befund | Acht Wochen vor Garantieende können dafür ein guter Zeitpunkt sein; das ist ein Modellwert. | – |
-| `1eeb2f6dbfdc8f8aa26f` | praezision | 0 T | Text unverändert seit dem Befund | Bei einer Preisänderung gelten die Fristen aus dem Schreiben. | – |
-| `5124203f8ec7ccb9f7a6` | luecke | 0 T | Text unverändert seit dem Befund | Die Verbraucherzentrale empfiehlt, beim Tarifvergleich einen Bonus nicht einzurechnen. | – |
-| `df58ab03c5b788079ee4` | praezision | 0 T | Text unverändert seit dem Befund | Ein hoher Rabatt am Anfang sagt wenig über die Kosten danach aus. | – |
-| `ff5bdce0a2c63bc2bc59` | luecke | 0 T | Text unverändert seit dem Befund | Die Verbraucherzentrale ordnet ein, dass Preisgarantien die Beschaffungskosten erfassen; viele Garantien nehmen Netzentgelte, Steuern, Abgaben oder Umlagen aus. | – |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0180df5f2977b207c54e --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1eeb2f6dbfdc8f8aa26f --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5124203f8ec7ccb9f7a6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden df58ab03c5b788079ee4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden ff5bdce0a2c63bc2bc59 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-```
-
-### `2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle` · **LIVE** · Risikoklasse standard · 4 Befund(e)
-
-Datei: `content/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/index.md`
-
-| Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
-|---|---|---|---|---|---|
-| `4db094b921c9c90bdb99` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Aussage, dass die Grundversorgung gesetzlich garantiert ist. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `77e26ed8030c93d096dc` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Faustregel, dass Fixkosten maximal etwa die Hälfte des Nettoeinkommens betragen sollten. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `db9c0b67a94801732866` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass ein neues Gesetz monatliche Kündigungen ermöglicht. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `f344ccf3edd576ba7da4` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass ein Stromanbieterwechsel online nur wenige Minuten dauert. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-
-```bash
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4db094b921c9c90bdb99 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden 77e26ed8030c93d096dc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden db9c0b67a94801732866 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
-python3 scripts/faktenfrische_befund_ledger.py --entscheiden f344ccf3edd576ba7da4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
 ```
 
 ### `versicherungen` · nicht im Live-Bestand · 7 Befund(e)
