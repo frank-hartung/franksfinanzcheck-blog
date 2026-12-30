@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-29 23:57 UTC",
+  "erzeugt": "2026-12-30 07:22 UTC",
   "uebersicht": {
     "gesamt": 186,
     "ratgeber": 6,
@@ -8467,7 +8467,7 @@
       "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
       "fassung_sha256": "4c30b737847ee1d785f1590d31e553c82a6e7a9bf4e11305600b837a25e9eee7",
       "text_sha256": "2a897cf8eda49a6ed78a5846017a8ed7d47dc8ee18c20d2c794ad4082f99c892",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "6b0aa3429d97e8c74ed8",
@@ -8496,7 +8496,7 @@
       "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
       "fassung_sha256": "4c30b737847ee1d785f1590d31e553c82a6e7a9bf4e11305600b837a25e9eee7",
       "text_sha256": "2a897cf8eda49a6ed78a5846017a8ed7d47dc8ee18c20d2c794ad4082f99c892",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "84c991c5d152b14a2675",
@@ -8516,7 +8516,7 @@
       "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
       "fassung_sha256": "4c30b737847ee1d785f1590d31e553c82a6e7a9bf4e11305600b837a25e9eee7",
       "text_sha256": "2a897cf8eda49a6ed78a5846017a8ed7d47dc8ee18c20d2c794ad4082f99c892",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "a70e7adc97c58317ccc1",
@@ -8536,7 +8536,7 @@
       "slug": "2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit",
       "fassung_sha256": "4c30b737847ee1d785f1590d31e553c82a6e7a9bf4e11305600b837a25e9eee7",
       "text_sha256": "2a897cf8eda49a6ed78a5846017a8ed7d47dc8ee18c20d2c794ad4082f99c892",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "29eea3c457afaba3d7bd",
@@ -9520,7 +9520,7 @@
       "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
       "fassung_sha256": "fb21c54c9f6c6060484b59024f7857d6992abbff95181cd7245bc7bdf322b3c2",
       "text_sha256": "a9b55f0b28da2a86b4f589132a192ef9ea78d58c3cb95645ff90ebe002478405",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "0790f52160dfaa819917",
@@ -9600,7 +9600,7 @@
       "slug": "2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub",
       "fassung_sha256": "fb21c54c9f6c6060484b59024f7857d6992abbff95181cd7245bc7bdf322b3c2",
       "text_sha256": "a9b55f0b28da2a86b4f589132a192ef9ea78d58c3cb95645ff90ebe002478405",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "dc6c6317742d5982ffa4",
@@ -12331,7 +12331,7 @@
       "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
       "fassung_sha256": "812e1d5e8be415bb9ad79de129f2ef9fde05a923481ed91f934c69143c5f7f96",
       "text_sha256": "ef265b860ea6017639eff9ab9b4c7925bb56789643d56a32782fc8adf73f82df",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -12364,7 +12364,7 @@
       "slug": "2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-haushalt",
       "fassung_sha256": "812e1d5e8be415bb9ad79de129f2ef9fde05a923481ed91f934c69143c5f7f96",
       "text_sha256": "ef265b860ea6017639eff9ab9b4c7925bb56789643d56a32782fc8adf73f82df",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -13193,7 +13193,7 @@
       "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
       "fassung_sha256": "c6c671f77324faf98322e429f3139f4063374e41929ee6873a6360e8c29d8cbd",
       "text_sha256": "69ba9b0e00df1cc56f3937a58b748238fe6114994fff0c495a30e140af784c4b",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -13204,7 +13204,7 @@
       "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
       "fassung_sha256": "c6c671f77324faf98322e429f3139f4063374e41929ee6873a6360e8c29d8cbd",
       "text_sha256": "69ba9b0e00df1cc56f3937a58b748238fe6114994fff0c495a30e140af784c4b",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -13248,7 +13248,7 @@
       "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
       "fassung_sha256": "c6c671f77324faf98322e429f3139f4063374e41929ee6873a6360e8c29d8cbd",
       "text_sha256": "69ba9b0e00df1cc56f3937a58b748238fe6114994fff0c495a30e140af784c4b",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -13259,7 +13259,7 @@
       "slug": "2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto",
       "fassung_sha256": "c6c671f77324faf98322e429f3139f4063374e41929ee6873a6360e8c29d8cbd",
       "text_sha256": "69ba9b0e00df1cc56f3937a58b748238fe6114994fff0c495a30e140af784c4b",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "praezision",
@@ -13409,7 +13409,7 @@
       "typ": "luecke",
       "text": "In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen.",
       "beleg": "",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC",
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC",
       "herkunft": "dossier-nachlese",
       "stelle": "In der Grundversorgung gilt eine eigene Kündigungsfrist von zwei Wochen."
     },
@@ -13422,7 +13422,7 @@
       "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
       "fassung_sha256": "f124eae527bb1c95aa80cab02b6300abb222d1b2213ebb1687b0c5dbd49e04ae",
       "text_sha256": "a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "a9eaa90195f4fcc7040c",
@@ -13455,7 +13455,7 @@
       "slug": "2026-10-26-gastarife-vergleichen-vor-dem-herbst",
       "fassung_sha256": "f124eae527bb1c95aa80cab02b6300abb222d1b2213ebb1687b0c5dbd49e04ae",
       "text_sha256": "a66ce54ee1f440d9f44b603eb4a74c6c52353a8ad27165139657b4748c1278f0",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -14817,7 +14817,7 @@
       "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
       "fassung_sha256": "37434842f943cc3214945e4def443ccfb87a04851818ead016b8e416e2acfe92",
       "text_sha256": "5e6ddf5a54bf8c52446e0cfc004d9f77efd09f89d836a320d956a6284d21c92f",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -14828,7 +14828,7 @@
       "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
       "fassung_sha256": "37434842f943cc3214945e4def443ccfb87a04851818ead016b8e416e2acfe92",
       "text_sha256": "5e6ddf5a54bf8c52446e0cfc004d9f77efd09f89d836a320d956a6284d21c92f",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -14839,7 +14839,7 @@
       "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
       "fassung_sha256": "37434842f943cc3214945e4def443ccfb87a04851818ead016b8e416e2acfe92",
       "text_sha256": "5e6ddf5a54bf8c52446e0cfc004d9f77efd09f89d836a320d956a6284d21c92f",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -14850,7 +14850,7 @@
       "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
       "fassung_sha256": "37434842f943cc3214945e4def443ccfb87a04851818ead016b8e416e2acfe92",
       "text_sha256": "5e6ddf5a54bf8c52446e0cfc004d9f77efd09f89d836a320d956a6284d21c92f",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -14861,7 +14861,7 @@
       "slug": "2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst",
       "fassung_sha256": "37434842f943cc3214945e4def443ccfb87a04851818ead016b8e416e2acfe92",
       "text_sha256": "5e6ddf5a54bf8c52446e0cfc004d9f77efd09f89d836a320d956a6284d21c92f",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -16302,7 +16302,7 @@
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "fassung_sha256": "85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1",
       "text_sha256": "61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "a7f176cd717ab6a050fb",
@@ -16357,7 +16357,7 @@
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "fassung_sha256": "85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1",
       "text_sha256": "61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -16566,7 +16566,7 @@
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "fassung_sha256": "b47b44f971f7c828b352e562cfa15908ff7601c9e1efc5d06a34418a3e77f2d9",
       "text_sha256": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -16610,7 +16610,7 @@
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "fassung_sha256": "b47b44f971f7c828b352e562cfa15908ff7601c9e1efc5d06a34418a3e77f2d9",
       "text_sha256": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -16654,7 +16654,7 @@
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "fassung_sha256": "b47b44f971f7c828b352e562cfa15908ff7601c9e1efc5d06a34418a3e77f2d9",
       "text_sha256": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -16665,7 +16665,7 @@
       "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
       "fassung_sha256": "b47b44f971f7c828b352e562cfa15908ff7601c9e1efc5d06a34418a3e77f2d9",
       "text_sha256": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -17171,7 +17171,7 @@
       "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
       "fassung_sha256": "98872fd8d226eeaa0ff78962c19906db514197c74b4993a39c4b94453cb850a3",
       "text_sha256": "e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "71097e58b2f9301d6527",
@@ -17204,7 +17204,7 @@
       "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
       "fassung_sha256": "98872fd8d226eeaa0ff78962c19906db514197c74b4993a39c4b94453cb850a3",
       "text_sha256": "e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "praezision",
@@ -18293,7 +18293,7 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "12c30cf68d594858a42fa6748408e5ae9f4a39734c15db1bdfcd04fedc0d6e41",
       "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -18304,7 +18304,7 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "12c30cf68d594858a42fa6748408e5ae9f4a39734c15db1bdfcd04fedc0d6e41",
       "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "9243b41c48d1048ff7ad",
@@ -18403,7 +18403,7 @@
       "slug": "2026-12-18-finanzielle-freiheit",
       "fassung_sha256": "12c30cf68d594858a42fa6748408e5ae9f4a39734c15db1bdfcd04fedc0d6e41",
       "text_sha256": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -18557,7 +18557,7 @@
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
       "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -18656,7 +18656,7 @@
       "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
       "fassung_sha256": "ebc2ca8538baa3640234dea9ca3b978ae731d34145efdb2f047149053c18811c",
       "text_sha256": "4f7c6426c1d788b9ab6c570bd9d78a399de6772ade4d5f16c3138ef50de64cd8",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -18821,7 +18821,7 @@
       "slug": "2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung",
       "fassung_sha256": "e135a3f5a6ae5502f46dc366d935146176e97595a77fb21156e3a48c13ad34e0",
       "text_sha256": "a038e16c1c1eee03319a0e30ad627419fe45dc92bf8062c2836b902b9c78c3c0",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -18832,7 +18832,7 @@
       "slug": "2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung",
       "fassung_sha256": "e135a3f5a6ae5502f46dc366d935146176e97595a77fb21156e3a48c13ad34e0",
       "text_sha256": "a038e16c1c1eee03319a0e30ad627419fe45dc92bf8062c2836b902b9c78c3c0",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -18843,7 +18843,7 @@
       "slug": "2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung",
       "fassung_sha256": "e135a3f5a6ae5502f46dc366d935146176e97595a77fb21156e3a48c13ad34e0",
       "text_sha256": "a038e16c1c1eee03319a0e30ad627419fe45dc92bf8062c2836b902b9c78c3c0",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "praezision",
@@ -18854,7 +18854,7 @@
       "slug": "2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung",
       "fassung_sha256": "e135a3f5a6ae5502f46dc366d935146176e97595a77fb21156e3a48c13ad34e0",
       "text_sha256": "a038e16c1c1eee03319a0e30ad627419fe45dc92bf8062c2836b902b9c78c3c0",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "veraltet",
@@ -18865,7 +18865,7 @@
       "slug": "2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung",
       "fassung_sha256": "e135a3f5a6ae5502f46dc366d935146176e97595a77fb21156e3a48c13ad34e0",
       "text_sha256": "a038e16c1c1eee03319a0e30ad627419fe45dc92bf8062c2836b902b9c78c3c0",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "typ": "luecke",
@@ -19176,7 +19176,7 @@
       "slug": "versicherungen",
       "fassung_sha256": "b5ad28a1b9e414c63f352eeb81e4a3cecbb2a14ea854d30f2418915f46eab921",
       "text_sha256": "009e313d6945861bb07a5fc2256521b067d343a1e504f8679c65a082e1a1ee88",
-      "zuletzt_gesehen": "2026-12-29 17:34 UTC"
+      "zuletzt_gesehen": "2026-12-29 23:57 UTC"
     },
     {
       "id": "a4f736ca6f8f1a70fe60",
