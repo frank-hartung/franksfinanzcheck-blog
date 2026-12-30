@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Threads
 
-> Automatisch aktualisiert: 29.12.2026 22:51 (Europe/Berlin)  
+> Automatisch aktualisiert: 30.12.2026 13:57 (Europe/Berlin)  
 > Profil: https://www.threads.net/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `threads.ics`
 
@@ -13,9 +13,9 @@
 ## Kommende Beiträge
 
 ### Mi, 30. Dezember 2026
-- **09:15** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
+- **16:15** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
-- **16:15** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
+- **20:30** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
 ### Do, 31. Dezember 2026
 - **09:15** ⏳ Carsharing oder eigenes Auto: Welche Kosten fallen — _nutzen_ · Launch  
@@ -23,23 +23,23 @@
 - **16:15** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
 ### Fr, 01. Januar 2027
-- **09:15** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
+- **09:15** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
 - **16:15** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
 ### Sa, 02. Januar 2027
-- **09:15** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
-- **16:15** ⏳ Preisgarantie Gas: So sicherst du günstige Tarife — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
-### So, 03. Januar 2027
-- **09:15** ⏳ DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis — _nutzen_ · Launch  
+- **09:15** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
+- **16:15** ⏳ DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel/
-- **16:15** ⏳ Gasrechnung senken: Welche Fehler lassen sich vor — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/
-### Mo, 04. Januar 2027
-- **09:15** ⏳ Abos und Verträge: Der stille Posten im Haushaltsplan — _nutzen_ · Launch  
+### So, 03. Januar 2027
+- **09:15** ⏳ Preisgarantie Gas: So sicherst du günstige Tarife — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
+- **16:15** ⏳ Abos und Verträge: Der stille Posten im Haushaltsplan — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan/
+### Mo, 04. Januar 2027
+- **09:15** ⏳ Gasrechnung senken: Welche Fehler lassen sich vor — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/
 - **16:15** ⏳ Kostenloses Girokonto: Ein Konto ohne Gebühren finden — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/
 ### Di, 05. Januar 2027
@@ -82,6 +82,11 @@
   https://franksfinanzcheck.de/posts/2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen/
 - **16:15** ⏳ Umzug mit Internet: Anschluss und Rufnummer mitnehmen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen/
+### Mi, 13. Januar 2027
+- **09:15** ⏳ Frugalismus für Einsteiger: Mit kleinen Schritten sparen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/
+- **16:15** ⏳ Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/
 
 ## Zuletzt veröffentlicht
 

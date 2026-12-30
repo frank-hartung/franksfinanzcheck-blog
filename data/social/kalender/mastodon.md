@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 29.12.2026 22:51 (Europe/Berlin)  
+> Automatisch aktualisiert: 30.12.2026 13:57 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,11 +12,6 @@
 
 ## Kommende Beiträge
 
-### Mi, 30. Dezember 2026
-- **07:30** ⏳ Gasabschlag berechnen: So prüfst du den monatlichen Betrag — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/
-- **07:30** ⏳ Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/
 ### Fr, 01. Januar 2027
 - **07:30** ⏳ Weihnachten Budget planen: Geschenke und Feiertage — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/
@@ -42,9 +37,15 @@
   https://franksfinanzcheck.de/posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/
 - **11:30** ⏳ Treue-Falle beim DSL-Vertrag: Wann sich der Wechsel rechnet — _nutzen_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/
+### Mi, 13. Januar 2027
+- **07:30** ⏳ Der erste eigene Haushalt: Fixkosten von Anfang an ordnen — _frage_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen/
+- **11:30** ⏳ Handyvertrag kündigen: Enddatum, Nachweis und Rufnummer — _frage_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 30.12.2026 13:56 · Gasabschlag berechnen: So prüfst du den monatlichen Betrag → https://mastodon.social/@FranksFinanzcheck/117875370951734918
 - ✅ 28.12.2026 15:32 · Last Minute Urlaub: So findest du echte Reiseschnäppchen → https://mastodon.social/@FranksFinanzcheck/117864421589083848
 - ✅ 28.12.2026 11:18 · WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? → https://mastodon.social/@FranksFinanzcheck/117863424000071674
 - ✅ 25.12.2026 20:21 · Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife → https://mastodon.social/@FranksFinanzcheck/117848573407976919
@@ -54,7 +55,6 @@
 - ✅ 21.12.2026 14:13 · 50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum → https://mastodon.social/@FranksFinanzcheck/117824474849347306
 - ✅ 20.12.2026 20:59 · Heizkosten senken: Raumtemperatur, Lüften, Heizkörper → https://mastodon.social/@FranksFinanzcheck/117820410949295649
 - ✅ 18.12.2026 19:11 · DSL-Tarif für dein Zuhause: Das passende Angebot finden → https://mastodon.social/@FranksFinanzcheck/117808660876487411
-- ✅ 18.12.2026 12:27 · Finanzielle Freiheit: Wie du eine Sparroutine aufbaust → https://mastodon.social/@FranksFinanzcheck/117807071497329306
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
