@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T12:42:29Z",
-  "modus": "kandidaten",
-  "commit": "1156122b8f126c41d623c8d756ddc7ca3e4f964a",
+  "generated_at": "2026-12-30T12:45:53Z",
+  "modus": "live",
+  "commit": "f8a304440577afe50f1abba6fd7696f05b8ea598",
   "kapazitaet": {
     "stichtag": "2026-12-30",
     "basis": "2026-12-30",
@@ -334,7 +334,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-01-29",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1549,7 +1549,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-13",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1592,7 +1592,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-13",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1617,7 +1617,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-13",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1667,7 +1667,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-13",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": []
     },
     "2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck": {
@@ -1789,7 +1789,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-13",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
@@ -1914,7 +1914,7 @@
         "revision": "bestanden"
       },
       "naechste_pruefung": "2027-02-13",
-      "siegel_drift": "geändert – neu geprüft",
+      "siegel_drift": "unverändert",
       "checks": [
         {
           "check": "F4-fachbefund",
