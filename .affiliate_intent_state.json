@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 11:55:20 UTC",
+ "generated_at": "2026-12-30 11:29:17 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 187,
- "checked_links": 432,
+ "checked_articles": 188,
+ "checked_links": 434,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -32,7 +32,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 24,
+   "line": 25,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -43,7 +43,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 199,
+   "line": 200,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -471,7 +471,7 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-28-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "slug": "2026-12-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
    "line": 17,
    "route": "reisen",
    "slot": "top",
@@ -482,7 +482,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-28-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-29-waeschetrockner-kosten-im-vergleich",
    "line": 12,
    "route": "strom",
    "slot": "top",
@@ -493,7 +493,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-28-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-29-waeschetrockner-kosten-im-vergleich",
    "line": 65,
    "route": "strom",
    "slot": "mid",
@@ -504,8 +504,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-28-waeschetrockner-kosten-im-vergleich",
-   "line": 137,
+   "slug": "2026-12-29-waeschetrockner-kosten-im-vergleich",
+   "line": 138,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -515,7 +515,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-28-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2026-12-29-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 12,
    "route": "strom",
    "slot": "top",
@@ -526,8 +526,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-28-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-   "line": 69,
+   "slug": "2026-12-29-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "line": 72,
    "route": "strom",
    "slot": "mid",
    "owner": "human",
@@ -537,8 +537,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-28-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-   "line": 153,
+   "slug": "2026-12-29-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "line": 156,
    "route": "strom",
    "slot": "end",
    "owner": "human",
