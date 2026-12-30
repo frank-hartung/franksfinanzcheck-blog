@@ -2,14 +2,14 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-29T17:30:29Z",
+  "generated_at": "2026-12-30T08:25:07Z",
   "candidates": [
     {
       "slug": "2026-12-29-essensplan-woche-weniger-spontankaeufe-mehr-geld",
       "ready": false,
-      "sha256": "fbd53eaed4f9492518cee71917b2f4c52ea9da6e94b2ec24f4da34d1d5c59bdc",
+      "sha256": "2523cc76c3b315bf4ae6911baaf7a9c5b3a4f3bb7e373c859721d88c6c38e638",
       "flesch": 59.9,
-      "measured_at": "2026-12-29T17:26:37Z",
+      "measured_at": "2026-12-30T08:23:04Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Rezeptauswahl – Wähle Gerichte für sieben Tage, die Zutaten teilen.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Rezeptauswahl – Wähle Gerichte für sieben Tage, die Zutaten teilen.",
@@ -29,15 +29,15 @@
     {
       "slug": "2026-12-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "7be9e2788f6c9d47a91b3901f911c1b70b209ee91aa85d334b0b5158a779d35c",
+      "sha256": "7425fd11608d4c9a98757cc4f5e5ea15fcf20c35e0229fb7217515a088118d5d",
       "flesch": 61.1,
-      "measured_at": "2026-12-29T17:27:27Z",
+      "measured_at": "2026-12-30T08:23:32Z",
       "reason": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen:   Reiseangebote vergleichen.“ – Keyword in eine fertige Satzscha",
       "details": [
-        "🛑 2026-12-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2026-12-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
         "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen:   Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschablone gestanzt, bitte neu formulieren",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
+        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
       ],
       "score": 0.956,
       "parts": {
@@ -53,9 +53,9 @@
     {
       "slug": "2026-12-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "e43cc4c90dbce5ec9eb49ef5d0a787424cd76e00d0cb33d8d36248aa19883801",
+      "sha256": "63dc6917994f0b696a5de9cbbdfd845937db414e128f063db081cdecb5398d69",
       "flesch": 60.2,
-      "measured_at": "2026-12-29T17:28:23Z",
+      "measured_at": "2026-12-30T08:24:03Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
         "🛑 2026-12-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
@@ -77,9 +77,9 @@
     {
       "slug": "2026-12-29-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "15868581d1df98420822598c90c82cb3317df53d56facb904d6445bb5a369aa8",
+      "sha256": "f1fbc74b3e0582d79daec5313a6bd05816d84697272fc42e62945a76ce2f349b",
       "flesch": 61.0,
-      "measured_at": "2026-12-29T17:28:26Z",
+      "measured_at": "2026-12-30T08:24:05Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1206 Wörter / 8918 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1206 Wörter / 8918 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -98,14 +98,14 @@
     {
       "slug": "2026-12-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "c943f47718331e55dd9a1fd931f9458509c315cb3c419fe6ce61d7c069990f96",
+      "sha256": "dc70d556daa141bd6de3e209d51c155f292b832af06d2550aa3a90b058739fc6",
       "flesch": 66.5,
-      "measured_at": "2026-12-29T17:29:20Z",
+      "measured_at": "2026-12-30T08:24:35Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2026-12-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
+        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
       ],
       "score": 0.952,
       "parts": {
@@ -121,9 +121,9 @@
     {
       "slug": "2026-12-29-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "54a8d606bee68ca14e0ff234004993423191e1227aaa330383e7b23589d3b321",
+      "sha256": "bf257b72dea2d0f28d5095e69c3288aab1eed96c0f2be7fa05e4202e4d465bb0",
       "flesch": 60.0,
-      "measured_at": "2026-12-29T17:29:23Z",
+      "measured_at": "2026-12-30T08:24:37Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 854 Wörter / 6188 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 854 Wörter / 6188 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -142,14 +142,14 @@
     {
       "slug": "2026-12-29-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "7c06a6b0949b37d166485904ed2adcbfaf012ae0249cf3876b54d730b8fdb369",
+      "sha256": "2c710e6acd228ed0076e5350f67d80ec00f7ff147bc3083c21ffb0ed9c4c60f5",
       "flesch": 61.1,
-      "measured_at": "2026-12-29T17:30:15Z",
+      "measured_at": "2026-12-30T08:25:06Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-29-stromspar-apps-so-findest-du-stromfresser-im-haushalt: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2026-12-29-stromspar-apps-so-findest-du-stromfresser-im-haushalt: PRÜFUNG NICHT BESTANDEN (Re-Queue-Post) → draft, Content erhalten",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
-        "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
+        "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
       ],
       "score": 0.952,
       "parts": {
@@ -165,9 +165,9 @@
     {
       "slug": "2026-12-29-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "4eaa5a7852e842f8096a2942d52bae27077756298e2e9381361c8498425d2d41",
+      "sha256": "f40ab5fd39cb2633dd4aa49daaa6f54efd55d52d0f9dedc2aa81f4e05c3605f3",
       "flesch": 63.1,
-      "measured_at": "2026-12-29T17:30:17Z",
+      "measured_at": "2026-12-30T08:25:07Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1027 Wörter / 6955 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1027 Wörter / 6955 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
@@ -273,8 +273,22 @@
     }
   ],
   "measurement": {
-    "kind": "full",
-    "run_id": "52567154462",
+    "kind": "partial",
+    "run_id": "52707576591",
     "run_attempt": "1"
+  },
+  "recert": {
+    "at": "2026-12-30T08:25:07Z",
+    "renewed": [
+      "2026-12-29-essensplan-woche-weniger-spontankaeufe-mehr-geld",
+      "2026-12-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "2026-12-29-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "2026-12-29-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "2026-12-29-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "2026-12-29-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "2026-12-29-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "2026-12-29-vorrat-planen-leicht-gemacht-so-sparst-du-beim"
+    ],
+    "tool": "scripts/reserve_recert.py"
   }
 }
