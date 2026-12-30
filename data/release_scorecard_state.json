@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T23:53:18Z",
+  "generated_at": "2026-12-30T06:49:57Z",
   "modus": "kandidaten",
-  "commit": "1275ed5a364fbf86db83a1494594d5ee6f6c9256",
+  "commit": "0d19b20af5a369ee387bf47910d1f9545797fc9e",
   "kapazitaet": {
-    "stichtag": "2026-12-29",
-    "basis": "2026-12-29",
+    "stichtag": "2026-12-30",
+    "basis": "2026-12-30",
     "projiziert": false,
     "artikel": 186,
-    "faellig": 13,
-    "ueberfaellig": 9,
-    "ueberfaellig_max_tage": 15,
+    "faellig": 16,
+    "ueberfaellig": 10,
+    "ueberfaellig_max_tage": 16,
     "naechste_frist": {
-      "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
-      "frist": "2026-12-30",
+      "slug": "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung",
+      "frist": "2026-12-31",
       "restlaufzeit": 1
     },
     "budget": 27,
@@ -26,7 +26,7 @@
     "vorlauf_tage": 14,
     "nachhol_frist_tage": 7,
     "abbau_tage": 0,
-    "verletzungen_alt": 9,
+    "verletzungen_alt": 10,
     "verletzungen_neu": 0,
     "verletzungen_folge": 0,
     "verletzungen_folge_seiten": 0,
@@ -35,8 +35,8 @@
         "slug": "2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026",
         "titel": "Dein Haus sicher schützen: Das neue Vorsorge-Update 2026",
         "frist": "2026-12-14",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 15,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 16,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -44,8 +44,8 @@
         "slug": "2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet",
         "titel": "Privathaftpflicht: Warum so wichtig und was sie kostet",
         "frist": "2026-12-14",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 15,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 16,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -53,8 +53,8 @@
         "slug": "2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst",
         "titel": "Wohngebäudeversicherung Vergleich: Worauf du achten musst",
         "frist": "2026-12-14",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 15,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 16,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -62,8 +62,17 @@
         "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen",
         "titel": "Kfz-Versicherung vergleichen: Was ändert sich beim Beitrag?",
         "frist": "2026-12-19",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 10,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 11,
+        "vorher_faellig": true,
+        "folgeprüfung": false
+      },
+      {
+        "slug": "2026-09-17-versicherung-update-was-sich-jetzt-fuer-dich-aendert",
+        "titel": "Versicherungsbeiträge steigen: Sonderkündigung prüfen",
+        "frist": "2026-12-29",
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 1,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -71,8 +80,8 @@
         "slug": "2026-09-21-ratenkredit-vergleich-zinsen-kosten-fallen",
         "titel": "Ratenkredit Vergleich 2026: Zinsen, Kosten & Fallen",
         "frist": "2026-12-14",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 15,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 16,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -80,8 +89,8 @@
         "slug": "2026-09-21-tierkrankenversicherung-hund-katze-kosten",
         "titel": "Tierkrankenversicherung für Hund & Katze: Kosten realistisch",
         "frist": "2026-12-14",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 15,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 16,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -89,8 +98,8 @@
         "slug": "2026-09-21-unfallversicherung-vergleich-sinnvoll-kosten",
         "titel": "Unfallversicherung Vergleich 2026: Sinnvoll? Kosten",
         "frist": "2026-12-14",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 15,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 16,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -98,8 +107,8 @@
         "slug": "2026-09-21-zahnzusatzversicherung-kosten-leistungen-vergleich",
         "titel": "Zahnzusatzversicherung 2026: Tarife & Erstattung",
         "frist": "2026-12-14",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 15,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 16,
         "vorher_faellig": true,
         "folgeprüfung": false
       },
@@ -107,8 +116,8 @@
         "slug": "2026-10-15-saison-update-was-sich-jetzt-fuer-dich-aendert",
         "titel": "Herbst-Check: Strom, Versicherung, Konto und Internet",
         "frist": "2026-12-18",
-        "tag": "2026-12-29",
-        "tage_zu_spaet": 11,
+        "tag": "2026-12-30",
+        "tage_zu_spaet": 12,
         "vorher_faellig": true,
         "folgeprüfung": false
       }
@@ -118,7 +127,7 @@
     "rueckstand_abgebaut": true,
     "kadenz_horizont": {
       "geprueft": true,
-      "bis": "2027-04-28",
+      "bis": "2027-04-29",
       "tage": 120,
       "weg_frei": true,
       "erstverletzung": null,
@@ -126,13 +135,13 @@
       "erstverletzung_frist": null,
       "verletzungen": 0,
       "seiten": 0,
-      "rueckstand_verletzungen": 9
+      "rueckstand_verletzungen": 10
     },
     "sockel": 27,
     "empfohlenes_budget": 27,
     "empfehlung_erreicht": true,
     "hartes_limit": 30,
-    "spitze_geprueft": 57
+    "spitze_geprueft": 56
   },
   "ursachen": [
     {
@@ -214,6 +223,18 @@
         "2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck"
       ],
       "anzahl": 6
+    },
+    {
+      "check": "F1-faktenfrische",
+      "dimension": "faktenalter",
+      "wirkung": "blockiert",
+      "entscheidung": "auto",
+      "quelle": "scripts/faktenfrische.py faelligkeit() (SSOT-Intervalle)",
+      "artikel": [
+        "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
+        "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet"
+      ],
+      "anzahl": 2
     }
   ],
   "befundlage": {
@@ -224,7 +245,7 @@
     "ueberholt": 372,
     "ohne_fassung": 13,
     "nicht_entscheidbar": 0,
-    "aeltester_tage": 60,
+    "aeltester_tage": 61,
     "frist_tage": 14,
     "ueber_frist": 352,
     "je_slug": {
@@ -1530,6 +1551,12 @@
       "siegel_drift": "unverändert",
       "checks": [
         {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        },
+        {
           "check": "F4-fachbefund",
           "dimension": "faktenalter",
           "wirkung": "blockiert",
@@ -1557,12 +1584,12 @@
     },
     "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet": {
       "sha256": "04e77d588712b09059d8e6035d002b6095e471ce299561ef48cd63f65b8e95d0",
-      "urteil": "freigabe-reif",
+      "urteil": "blockiert",
       "risikoklasse": "erhoeht",
       "dimensionen": {
         "technik": "bestanden",
         "quellen": "bestanden",
-        "faktenalter": "bestanden",
+        "faktenalter": "blockiert",
         "affiliate": "bestanden",
         "redundanz": "bestanden",
         "ymyl": "bestanden",
@@ -1571,7 +1598,14 @@
       },
       "naechste_pruefung": "2026-12-30",
       "siegel_drift": "unverändert",
-      "checks": []
+      "checks": [
+        {
+          "check": "F1-faktenfrische",
+          "dimension": "faktenalter",
+          "wirkung": "blockiert",
+          "detail": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) – keine Veröffentlichung ohne aktuellen Beleg"
+        }
+      ]
     },
     "2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung": {
       "sha256": "5d61d2e35c9fed48280c74cee8d065a288611ef1d3b1c69a27bb7b38de48360b",
