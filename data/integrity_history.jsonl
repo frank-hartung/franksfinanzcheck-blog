@@ -1,7 +1,6 @@
 {"date": "2026-09-02", "kritisch": 0, "fest": 0}
 {"date": "2026-09-02", "kritisch": 0, "fest": 0}
 {"date": "2026-09-02", "kritisch": 0, "fest": 0}
-{"date": "2026-09-02", "kritisch": 0, "fest": 0}
 {"date": "2026-09-02", "kritisch": 0, "fest": 1}
 {"date": "2026-09-02", "kritisch": 0, "fest": 0}
 {"date": "2026-09-04", "kritisch": 0, "fest": 1}
@@ -397,4 +396,5 @@
 {"date": "2026-12-28", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-28", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-29", "kritisch": 0, "fest": 0, "modus": "verify"}
+{"date": "2026-12-30", "kritisch": 0, "fest": 0, "modus": "verify"}
 {"date": "2026-12-30", "kritisch": 0, "fest": 0, "modus": "verify"}

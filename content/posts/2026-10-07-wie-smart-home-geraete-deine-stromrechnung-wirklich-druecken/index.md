@@ -39,9 +39,9 @@ faktencheck: 2026-12-30
 kurzantwort: "Ein Smart-Home-Gerät spart nicht automatisch Strom. Miss zuerst den Verbrauch und prüfe, ob eine Schaltregel unnötige Laufzeit vermeidet. Rechne den Eigenverbrauch der Technik und die Kosten der Anschaffung mit ein."
 ---
 
-Du glaubst, ein Smart Home senkt automatisch deine Stromrechnung? In der Praxis spart ein vernetztes Gerät nur dann, wenn es gezielt eingesetzt wird.  
+Du glaubst, ein Smart Home senkt automatisch deine Stromrechnung? In der Praxis spart ein vernetztes Gerät nur dann, wenn du es gezielt einsetzt.  
 
-**Transparenz:** Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
+**Transparenz:** Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.
 
 Eine smarte Lösung braucht eine klare Aufgabe. Sie kann Licht ausschalten oder eine unnötige Laufzeit verhindern. Ob sich das auszahlt, hängt vom Gerät und deinem Alltag ab.  
 
@@ -77,9 +77,9 @@ Vergleiche den Verbrauch vor und nach der Änderung. Halte den Alltag dabei mög
 
 Ein kurzer Blick auf eine einzelne Stunde reicht selten, wenn das Gerät nur selten läuft.  
 
-**Modellrechnung:** Angenommen, ein Gerät zieht im Stand‑by durchgehend 5 Watt. In dieser Modellrechnung ergeben 5 Watt × 24 Stunden × 365 Tage / 1.000 ≈ 43,8 Kilowattstunden im Jahr. Alle Werte sind frei gewählte Annahmen. Sie beschreiben kein bestimmtes Gerät.
+**Modellrechnung:** Angenommen, ein Gerät zieht im Stand‑by durchgehend 5 Watt. In dieser Modellrechnung ergeben 5 Watt × 24 Stunden × 365 Tage / 1.000 ≈ 43,8 kWh im Jahr. Alle Werte sind frei gewählte Annahmen. Sie beschreiben kein bestimmtes Gerät.
 
-**Modellrechnung:** Wenn du für diese 43,8 Kilowattstunden einen angenommenen Preis von 0,35 € je Kilowattstunde einsetzt, ergibt die Rechnung rund 15,33 € im Jahr. Das ist eine Rechenhilfe, kein aktueller Marktpreis. Ersetze den Preis durch den Wert deiner eigenen Rechnung.
+**Modellrechnung:** Wenn du für diese 43,8 kWh einen angenommenen Preis von 0,35 € je kWh einsetzt, ergibt die Rechnung rund 15,33 € im Jahr. Das ist eine Rechenhilfe, kein aktueller Marktpreis. Ersetze den Preis durch den Wert deiner eigenen Rechnung.
 
 Die Rechnung zeigt nur den möglichen Stand‑by‑Anteil. Sie berücksichtigt weder den Eigenverbrauch der smarten Steckdose noch eines Hubs. Sie berücksichtigt auch nicht, wie oft du das Gerät nutzt. Ziehe deshalb keine feste Ersparnis aus einem einzelnen Beispiel.  
 
@@ -159,7 +159,7 @@ Schreibe die Annahmen auf. So erkennst du später, ob sich Nutzung oder Preis ge
 
 **Faustregel:** Kaufe keine smarte Technik wegen eines pauschalen Sparversprechens. Miss zuerst, was dein Gerät verbraucht, und prüfe dann die Kosten der Lösung.
 
-Ein hoher Strompreis und ein hoher Geräteverbrauch sind zwei verschiedene Fragen. Ein Smart‑Home‑System ändert nicht automatisch den Tarif. Wenn du auch Stromverträge prüfen willst, vergleiche die Bedingungen selbst. Der folgende Partnerlink führt zu Stromtarifen, nicht zu Smart‑Home‑Geräten.  
+Ein hoher Strompreis und ein hoher Geräteverbrauch sind zwei verschiedene Fragen. Ein Smart Home‑System ändert nicht automatisch den Tarif. Wenn du auch Stromverträge prüfen willst, vergleiche die Bedingungen selbst. Der folgende Partnerlink führt zu Stromtarifen, nicht zu Smart‑Home‑Geräten.  
 
 **Für [deinen nächsten](../../posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/) Check:** Rechne den Eigenverbrauch des Steuergeräts auch in Zeiten ohne geschaltete Last mit. Eine Steckdose, die ganzjährig läuft, spart nicht automatisch bei einem selten genutzten Gerät.
 
@@ -193,7 +193,7 @@ Das lässt sich nicht allein am Baujahr erkennen. Miss zuerst, wo Strom anfällt
 
 ### Wie lange sollte ich messen, bevor ich kaufe?
 
-Zwei Wochen sind ein guter Anfang, besser ist ein voller Zyklus des Geräts im Modellfall. Lass die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) laufen, heize einen Tag normal, nutze den Fernseher wie immer. Ein Abend zeigt nur den Moment. Zwei Wochen zeigen deinen Rhythmus – und ob eine smarte Steckdose daran überhaupt etwas ändert.
+Zwei Wochen sind ein guter Anfang, besser ist ein voller Zyklus des Geräts im Modellfall. Lass die [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) laufen, heize einen Tag normal, nutze den Fernseher wie immer. Ein Abend zeigt nur den Moment. Zwei Wochen zeigen deinen Rhythmus – und ob eine smarte Steckdose daran überhaupt etwas ändert.
 
 ### Welche Geräte eignen sich für eine Automatik?
 
@@ -209,7 +209,7 @@ Nimm mit, was dir gehört und ohne Umbau funktioniert. Prüfe vor dem Kauf, ob d
 
 ### Reicht nicht auch eine schaltbare Steckdosenleiste?
 
-Prüfe nach zwei Wochen, ob die Regel noch zu deinem Alltag passt; wenn nicht, stell sie um oder nimm sie zurück; das ist ein Modellwert.
+Prüfe nach zwei Wochen, ob die Regel noch zu deinem Alltag passt; wenn nicht, stell sie um oder nimm sie zurück; das ist ein Modellwert.
 
 👉 **Jetzt vergleichen und sparen:** [**→ Jetzt Stromtarife vergleichen**](/go/strom/)
 
