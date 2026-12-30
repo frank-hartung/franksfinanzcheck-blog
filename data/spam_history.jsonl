@@ -1,36 +1,3 @@
-{"ts": "2026-12-06T21:29:08Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
-{"ts": "2026-12-06T23:14:27Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-06T23:14:27Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-06T23:14:27Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
-{"ts": "2026-12-07T08:24:16Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-07T08:24:16Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-07T08:24:16Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
-{"ts": "2026-12-07T14:38:48Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-12-07-handytarif-vergleichen-2026-so-sparst-du-bei-allnet-flats", "rules": ["B2", "B3"]}
-{"ts": "2026-12-07T14:38:48Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-07T14:38:48Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-07T14:38:48Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
-{"ts": "2026-12-07T15:53:36Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-07T15:53:36Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-07T15:53:37Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
-{"ts": "2026-12-07T15:57:38Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-07T15:57:38Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-07T15:57:38Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
-{"ts": "2026-12-08T10:03:38Z", "module": "spam_guard", "action": "blog-fix", "slug": "2026-12-07-stromtarif-fuer-waermepumpe-so-sparst-du-beim-heizen", "rules": ["B3", "B8"]}
-{"ts": "2026-12-08T10:03:38Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-08T10:03:38Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-08T10:03:39Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 9}
-{"ts": "2026-12-08T10:57:02Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-08T10:57:02Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-08T10:57:02Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
-{"ts": "2026-12-08T12:24:29Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-08T12:24:29Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-08T12:24:29Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
-{"ts": "2026-12-08T13:07:38Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-08T13:07:38Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-08T13:07:38Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
-{"ts": "2026-12-08T14:25:37Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
-{"ts": "2026-12-08T14:25:37Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
-{"ts": "2026-12-08T14:25:37Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
 {"ts": "2026-12-08T15:10:32Z", "module": "spam_guard", "action": "feed-fix", "rules": ["F6"]}
 {"ts": "2026-12-08T15:10:32Z", "module": "spam_guard", "action": "csv-fix", "file": "/home/runner/work/franksfinanzcheck-blog/franksfinanzcheck-blog/data/pins_upload.csv", "kept": 0}
 {"ts": "2026-12-08T15:10:32Z", "module": "spam_guard", "action": "run", "channels": ["blog", "feed", "csv", "api"], "fix": true, "hard": 8}
