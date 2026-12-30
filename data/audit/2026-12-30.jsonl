@@ -14,3 +14,4 @@
 {"ts": "2026-12-30T08:02:19Z", "module": "fix_linebreaks", "action": "apply", "input": {"files": 187}, "output": {"changes": 0}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-30T08:02:20Z", "module": "fix_spaces", "action": "apply", "input": {"files": 187}, "output": {"fixes": 0}, "status": "ok", "critical": false, "commit": null}
 {"ts": "2026-12-30T08:04:30Z", "module": "pinterest_pin_text_sync", "action": "apply", "input": {"posts": 181}, "output": {"changed": 0}, "status": "ok", "critical": false, "commit": null}
+{"ts": "2026-12-30T08:10:26Z", "module": "affiliate_profi_check", "action": "fix", "input": {}, "output": {"problems": 0, "fixed": 2}, "status": "ok", "critical": false, "commit": null}

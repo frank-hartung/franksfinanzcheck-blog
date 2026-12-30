@@ -8,7 +8,7 @@ tags: ["Notgroschen"]
 categories: ["Ratgeber"]
 pillar: "konto-karten"
 author: "Frank Hartung"
-keywords: ["Notgroschen höhe", "Notfallpolster", "Tagesgeld Zinsen", "Finanzielle Reserve", "So groß sollte dein Notgroschen wirklich sein"]
+keywords: ["Notgroschen höhe", "Notfallpolster", "Tagesgeld Zinsen", "Finanzielle Reserve", "So groß sollte dein Notgroschen wirklich sein", "Notgroschen"]
 pinwand: "Budget & Haushaltskasse: clever planen"
 pin_title: "So groß sollte dein Notgroschen wirklich sein"
 pin_description: "*Werbung | Auto kaputt, Waschmaschine defekt, plötzlich weniger Einkommen – dafür ist der Notgroschen da. Aber wie viel ist genug? Wir rechnen drei Haushaltstypen durch und zeigen, wo du dein Notfallpolster sicher UND verzinst parkst. Jetzt checken! Inkl. Checkliste für 2 Schritte."
@@ -31,6 +31,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 5ff5c03d783d6c4dc887a9769bb258091335c9ea887860ebf687940c2822da27
     geprueft_am: 2026-12-30
+faktencheck: 2026-12-30
 ---
 
 ---
@@ -57,6 +58,11 @@ Der Artikel wird in der nächsten Qualitäts-Runde fertiggestellt und veröffent
 ## Fazit: So groß sollte dein Notgroschen wirklich sein
 
 Der Hebel bei **So groß sollte dein Notgroschen wirklich sein** sitzt nicht im Verzicht, sondern im Nachrechnen. Bereits kleine Anpassungen im Konsumverhalten und regelmäßige Vertragsprüfungen summieren sich über das Jahr zu einer beachtlichen Ersparnis. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.
+
+
+
+**Weiterlesen:** [Ratgeber Konto Karten](../../pillar/konto-karten/)
+**Lesetipp:** [Geschenkkarte: Was du beim Kauf und Aufladen wissen musst](../../posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst/)
 
 ## Häufige Fragen
 
