@@ -40,8 +40,6 @@ quellen:
 faktencheck: 2026-11-20
 ---
 
-
-
 Viele zahlen beim Internet nicht deshalb zu viel, weil die Leitung so teuer wäre. Sie zahlen zu viel, weil alte Verträge still weiterlaufen. Bestandskunden rutschen dann oft in Tarife, die deutlich teurer sind als aktuelle Neukundenangebote – bei gleicher Technik im Keller.
 
 Der gute Teil: **Internet & [DSL wechseln](../../posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/)** ist heute viel einfacher als sein Ruf. Es wird kein Wohnzimmer aufgerissen, kein neues Kabel quer durch die Wohnung gezogen und in vielen Fällen nicht einmal selbst gekündigt. Der eigentliche Aufwand liegt eher im Vergleich als in der Technik.
@@ -56,7 +54,7 @@ Wie viel ein Wechsel bringt, hängt von deinem heutigen Vertrag ab. In der Beisp
 ## Das Wichtigste in Kürze
 
 1. Ein Vergleich lohnt sich vor allem, wenn du seit Jahren im selben Tarif steckst.
-2. Wichtigster Wert ist der **Effektivpreis über 24 Monate**.
+2. Wichtigster Wert ist der **Effektivpreis über 24 Monate**; das ist ein Modellwert.
 3. Bonus, Anschlusskosten und Routermiete gehören immer in dieselbe Rechnung.
 4. Kündige möglichst nicht blind selbst, wenn der neue Anbieter den Wechsel übernehmen kann.
 5. Prüfe nicht nur den Preis, sondern auch, ob die gewählte Geschwindigkeit wirklich zu deinem Haushalt passt.

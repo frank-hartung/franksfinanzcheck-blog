@@ -121,7 +121,7 @@ Dann ist meist nichts übrig als Beispielwert. Setze einen Dauerauftrag direkt n
 
 Durch diese **Automatisierung** entfallen Fehlentscheidungen aus „Ich‑hab‑gerade‑kein‑Geld‑mehr“-Situationen. Das ist ein zentraler Baustein, um **[Finanzielle Freiheit](../../posts/2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich/)** zu erreichen.
 
-## Was Frugalismus im Jahr bringen kann – eine Modellrechnung
+## Was Frugalismus im Jahr bringen kann – eine Modellrechnung?
 
 Die folgenden Beträge sind Rechenbeispiele für einen Haushalt mit diesen Ausgaben, keine Marktmittel und keine Zusage.
 
@@ -210,7 +210,7 @@ Die kluge Version ist langweilig: automatisierte Rate, wenige bewusste Freuden, 
 
 **Faustregel:** Wer jeden Monat denselben Betrag zurücklegt, muss im Zweifel nicht entscheiden, was gerade wichtiger ist.
 
-## Fazit: Durch klugen Konsumverzicht mehr Lebensqualität gewinnen
+## Fazit: Was bedeutet das für Durch klugen Konsumverzicht mehr Lebensqualität gewinnen?
 
 Frugalismus ist kein Verzichtsprogramm. Er ist ein Werkzeug für **Finanzielle Freiheit**. Streichst du unnötige Ausgaben und prüfst deine Verträge, hast du mehr Spielraum. Jeden Monat.
 

@@ -398,3 +398,6 @@
 {"zeit": "2026-12-23T16:50:47.294623+00:00", "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
 {"zeit": "2026-12-23T19:59:07.061296+00:00", "slug": "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
 {"zeit": "2026-12-23T22:12:55.170931+00:00", "slug": "2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober", "regel": "VERTRAG", "aktion": "ki-heilung-verworfen", "grund": "Struktur: Linkziele verändert – Heilung verworfen"}
+{"zeit": "2026-12-30T17:13:51.858591+00:00", "slug": "2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel", "regel": "RS5", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-30T17:13:51.858591+00:00", "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps", "regel": "RS2", "aktion": "fix-deterministisch"}
+{"zeit": "2026-12-30T17:13:51.858591+00:00", "slug": "2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen", "regel": "YMYL", "aktion": "ki-heilung-ymyl-skip", "grund": "Hochrisiko-Artikel mit gültigem Siegel – keine KI-Umschreibung"}
