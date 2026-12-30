@@ -1,6 +1,6 @@
 # Faktenfrische: Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-29 13:00 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/index.md`
@@ -46,10 +46,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **praezision** – Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Keine Quelle für die genannte Einsparung von 300 € jährlich durch Prüfung von Strom-, Gas- und Internetverträgen. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Keine Quelle für die Angabe, dass durch Anbieterwechsel 100‑200 € pro Jahr eingespart werden können. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **praezision** – Die Aussage, dass ein separates Urlaubskonto das Ausgeben des gesparten Geldes verhindert, ist nicht belegt und zu pauschal. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
 
 ## Offene GEO-Punkte
 

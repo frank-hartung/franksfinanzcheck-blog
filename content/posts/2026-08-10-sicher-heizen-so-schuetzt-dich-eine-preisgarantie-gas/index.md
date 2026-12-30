@@ -43,7 +43,7 @@ quellen:
   - titel: "Insolvenz des Energielieferanten"
     url: "https://www.bundesnetzagentur.de/DE/Vportal/Energie/_DL/Hinweis_InsolvenzLieferant.pdf?__blob=publicationFile&v=2"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-12-02
+faktencheck: 2026-12-30
 ---
 
 Du willst sicher heizen? Eine [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) kann helfen, deine [Gaskosten](../../posts/2026-12-09-heizung-wartung-gaskosten-im-spaetsommer-clever-senken/) besser zu planen.

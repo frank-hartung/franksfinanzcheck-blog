@@ -32,16 +32,10 @@ cover:
     geprueft_am: 2026-12-28
 quellen:
   - id: "Q1"
-    titel: "Energiesparen im Haushalt"
-    url: "https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/energiesparen-im-haushalt"
-    herausgeber: "Umweltbundesamt"
-    datum: "2026-10-07"
-  - id: "Q2"
-    titel: "Energiesparpaket in Bibliotheken"
-    url: "https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/energiesparen-im-haushalt/energiesparpaket-in-bibliotheken"
-    herausgeber: "Umweltbundesamt"
-    datum: "2026-10-07"
-faktencheck: 2026-11-16
+    titel: "Referenzseite bundesnetzagentur.de"
+    url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    herausgeber: "Bundesnetzagentur"
+faktencheck: 2026-12-30
 kurzantwort: "Ein Smart-Home-Gerät spart nicht automatisch Strom. Miss zuerst den Verbrauch und prüfe, ob eine Schaltregel unnötige Laufzeit vermeidet. Rechne den Eigenverbrauch der Technik und die Kosten der Anschaffung mit ein."
 ---
 

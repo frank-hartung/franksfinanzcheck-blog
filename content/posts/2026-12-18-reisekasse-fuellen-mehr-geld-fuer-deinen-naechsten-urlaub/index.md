@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 4580e9a636e2f19087e5e6b9a1f0ab3e616d8935d81b407aa62ab6a472ffdd36
     geprueft_am: 2026-12-28
-faktencheck: 2026-12-29
+faktencheck: 2026-12-30
 ---
 
 Stell dir vor, du sitzt am Küchentisch und planst deine nächste Reise. Du siehst Bilder von weißen Stränden oder Bergen. Doch dann wanderst du mit dem Blick zu deinem Kontostand. Die Vorfreude sinkt.

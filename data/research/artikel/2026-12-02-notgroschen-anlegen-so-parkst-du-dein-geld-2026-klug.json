@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
   "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-  "erzeugt": "2026-12-29 13:00 UTC",
+  "erzeugt": "2026-12-30 12:13 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
     "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-11",
+    "frist": "2027-02-12",
     "restlaufzeit": 44
   },
   "geo": {
@@ -30,45 +30,6 @@
   },
   "treffer": [
     {
-      "titel": "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %",
-      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "datum": "Tue, 22 Dec 2026",
-      "quelle": "Deutsche Bundesbank – Pressenotizen",
-      "kanal": "rss",
-      "auszug": "Die Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben den Basiszinssatz und veröffentlicht seinen aktuellen Stand im Bundesanzeiger.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "Deutsche Bundesbank",
-      "rang": 1,
-      "zitierbar": true
-    },
-    {
-      "titel": "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %",
-      "url": "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712",
-      "datum": "Tue, 22 Dec 2026",
-      "quelle": "Deutsche Bundesbank – Pressenotizen",
-      "kanal": "rss",
-      "auszug": "The Deutsche Bundesbank calculates the basic rate of interest pursuant to Section 247(1) of the German Civil Code (Bürgerliches Gesetzbuch) and publishes its current level in the Federal Gazette (Bundesanzeiger) pursuant to Section 247(2) of the German Civil Code.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "Deutsche Bundesbank",
-      "rang": 1,
-      "zitierbar": true
-    },
-    {
-      "titel": "EZB aktualisiert makroprudenzielle Strategie für den Bankensektor und legt Fokus auf Aufbau freigebbarer Kapitalpuffer",
-      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140",
-      "datum": "Mon, 21 Dec 2026",
-      "quelle": "Deutsche Bundesbank – Pressenotizen",
-      "kanal": "rss",
-      "auszug": "Die Europäische Zentralbank (EZB) hat heute ihre aktualisierte makroprudenzielle Strategie für den Bankensektor veröffentlicht. In die Aktualisierung sind die Erfahrungen eingeflossen, die die EZB seit der Übernahme der makroprudenziellen Zuständigkeiten für kapitalbasierte Maßnahmen im Jahr 2014 gesammelt hat.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "Deutsche Bundesbank",
-      "rang": 1,
-      "zitierbar": true
-    },
-    {
       "titel": "Referenzseite bundesbank.de",
       "url": "https://www.bundesbank.de/de/presse/pressenotizen",
       "datum": "",
@@ -80,37 +41,36 @@
       "herausgeber": "Deutsche Bundesbank",
       "rang": 1,
       "zitierbar": true
-    },
-    {
-      "titel": "Eurosystem veröffentlicht Positionspapier mit konkreten Vorschlägen zur bevorstehenden Reform des EU-Aufsichtsrahmens",
-      "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
-      "datum": "Mon, 21 Dec 2026",
-      "quelle": "Deutsche Bundesbank – Pressenotizen",
-      "kanal": "rss",
-      "auszug": "Das Eurosystem hat heute ein Positionspapier mit operativen Vorschlägen veröffentlicht, die den EU‑Aufsichtsrahmen vereinfachen, die Festlegung der Eigenkapitalanforderungen einheitlicher und effizienter gestalten und gleichzeitig die Widerstandsfähigkeit des europäischen Bankensektors wahren sollen.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "Deutsche Bundesbank",
-      "rang": 1,
-      "zitierbar": false
     }
   ],
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert.",
-      "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+      "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person.",
+      "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel.",
+      "text": "Keine Quelle für die Angabe, dass Einlagen bis 100.000 € gesetzlich geschützt sind.",
       "stelle": "Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Pauschale Aussage, dass Tagesgeldkonten keine Kündigungsfristen haben, ist nicht belegt und kann irreführend sein.",
+      "stelle": "Es gibt keine Kündigungsfristen.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die Behauptung, dass Girokonten keine Zinsen bieten und deshalb ungeeignet sind.",
+      "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert.",
+      "beleg": ""
     }
   ],
   "fehler": [],
   "fassung_sha256": "98872fd8d226eeaa0ff78962c19906db514197c74b4993a39c4b94453cb850a3",
   "text_sha256": "e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

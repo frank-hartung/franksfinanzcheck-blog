@@ -1,16 +1,16 @@
 {
   "slug": "2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet",
   "titel": "Treue-Falle beim DSL-Vertrag: Wann sich der Wechsel rechnet",
-  "erzeugt": "2026-11-15 12:14 UTC",
+  "erzeugt": "2026-12-30 12:13 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 39 Tagen (Intervall 45 Tage)",
-    "alter_tage": 39,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
-    "frist": "2026-11-21",
-    "restlaufzeit": 6
+    "frist": "2026-12-30",
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 5,
@@ -35,43 +35,55 @@
       "datum": "",
       "quelle": "bundesnetzagentur.de",
       "kanal": "web",
-      "auszug": "1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))[Energie](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html \"Energie\")**Telekom­munikation**[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/start.html \"Post\")[Eisenbahnen](https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen/start.html \"Eisenbahnen\")[BNetzA Data Hub](https://www.bundesnetzagentur.de/DE/Fachthemen/DataHub/start.html \"BNetzA Data Hub\")[Beschlusskammern](https://www.bundesnetzagentur.de/DE/Beschlusskammern/BK_Start.html \"Beschlusskammern\") \n4.   **Telekom­munikation**\n5.   [UntermenuOeffnen](javascript:void(0))[Breitbandversorgung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html \"Breitband\")[Kupfer-Glas-Migration](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html \"Kupfer Glas Migration, Glasfaserausbau\")[Funk und Frequenzen](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html \"Frequenzen\")[Nummerierung](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html \"Nummerierung\")[Unternehmenspflichten](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html \"Unternehmenspflichten\")[Technik und Produktsicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html \"Technik\")[Öffentliche Sicherheit](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicher",
-      "score": 1,
+      "auszug": "Navigation und Service\n_Springe direkt zu:_\n\n## Aktuelles\n[Stellungnahmen und Interessensbekundungen zur Anhörung](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Vorhaben/start.html \"Anhörung Vergleichsinstrumente\") hinsichtlich unabhängiger Vergleichsinstrumente im Telekommunikations- und Energiesektor\n[ Breitbandversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)\n[ Kupfer-Glas-Migration ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)\n[ Funk und Frequenzen ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/start.html)\n[ Nummerierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/start.html)\n[ Unternehmenspflichten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/start.html)\n[ Technik und Produktsicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/start.html)\n[ Öffentliche Sicherheit ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/OeffentlicheSicherheit/start.html)\n[ Grundversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Grundversorgung/start.html)\n[ Resilienz der Netze ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Resilienz/start.html)\n[ Beschlusskammern  ](https://www.bundesnetzagentur.de/DE/Beschlusskammern/0_Main/Beschlusskammern%20Telekommunikation.html)\n[ Marktdaten ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/start.html)\n[ Marktregulierung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktregulierung/start.html)\n### Aktuelle Veröffentlichungen\n[Jahresbericht Telekommunikation 2025 (PDF / 3 MB) ](https:",
+      "score": 0,
       "belegfaehig": true,
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
       "zitierbar": true
     },
     {
-      "titel": "O2 mit mäßigen Geschäftszahlen",
-      "url": "https://www.heise.de/news/O2-mit-maessigen-Geschaeftszahlen-11525319.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "datum": "2026-11-14T15:29",
+      "titel": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+      "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "datum": "2026-12-28T13:48",
       "quelle": "heise online",
       "kanal": "rss",
-      "auszug": "Der Mobilfunker O2 Telefónica verzeichnet weiter zurückgehende Umsätze, nur im Festnetz gibt es noch Wachstum. Um Kosten zu senken, baut der Konzern Jobs ab.",
+      "auszug": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "heise online",
       "rang": 3,
       "zitierbar": true
-    },
-    {
-      "titel": "US-Regulierungsbehörde genehmigt Ausnahmen vom Router-Verbot",
-      "url": "https://www.heise.de/news/US-Regulierungsbehoerde-genehmigt-Ausnahmen-vom-Router-Verbot-11525357.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "datum": "2026-11-14T18:07",
-      "quelle": "heise online",
-      "kanal": "rss",
-      "auszug": "Für das im März in den USA verhängte Verbot für im Ausland hergestellte Router verteilt die Regulierungsbehörde FCC weitere Ausnahmegenehmigungen.",
-      "score": 1,
-      "belegfaehig": true,
-      "herausgeber": "heise online",
-      "rang": 3,
-      "zitierbar": false
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Die anfängliche Bindung darf bei Internetverträgen nicht länger als 24 Monate sein ([§ 56 TKG])",
+      "stelle": "Die anfängliche Bindung darf bei Internetverträgen nicht länger als 24 Monate sein ([§ 56 TKG])",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein Tarif mit höchstens zwölf Monaten Laufzeit muss dir ebenfalls angeboten werden ([§ 56 Absatz 1 TKG])",
+      "stelle": "Ein Tarif mit höchstens zwölf Monaten Laufzeit muss dir ebenfalls angeboten werden ([§ 56 Absatz 1 TKG])",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Wechsel soll den Anschluss nicht länger als einen Arbeitstag unterbrechen. Das regelt § 59 Absatz 2 TKG.",
+      "stelle": "Der Wechsel soll den Anschluss nicht länger als einen Arbeitstag unterbrechen. Das regelt [§ 59 Absatz 2 TKG]",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Meist nichts. Der neue Anbieter übernimmt die Portierung.",
+      "stelle": "Meist nichts. Der neue Anbieter übernimmt die Portierung.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    }
+  ],
   "fehler": [],
-  "fassung_sha256": "6ec40fb0d9190b364213c0cf958c9c70a54745bb877aebfc4939194464f223e6",
-  "text_sha256": "f4863ed948a4b1e16b45f478f120c09f0146cc0558d4488c41d17f022bde2dd9",
-  "fachpruefung": "geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "bab318485d03230b4ae46a175f5ed6609cc93b94645dd05fbb309e33b29536bb",
+  "text_sha256": "4802c19f512274b174fe54adda7bfb15745beb2ed60d8c878e70f2a0434a34b0",
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

@@ -1,11 +1,11 @@
 # Faktenfrische: Sicher heizen: Welche Kosten sind geschützt
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-02 11:50 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 28 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Sicher heizen, Gaspreisgarantie, Gastarif wechseln, Heizkosten senken, Gasvergleich, Heizkosten, Heizkosten sparen, Brandschutz beim, Strompreis, Gaspreis, Energie, Photovoltaik
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -17,20 +17,8 @@
 - ✅ belegfähig · Herausgeber: Bundesnetzagentur
 - Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>
 
-> Title: Bundesnetzagentur - Energie
-> 
-> *   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)
->     *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)
-> 
-> *   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)
->     *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)
->     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
->     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
-
-### Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html>
+> ## Aktuelles
+> [2. Ausschreibung für Langzeitkapazitäten nach StromVKG - Gebotstermin 29. Dezember 2026](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Dez26/start.html "2. Gebotstermin \(29.12.2026\)") [FAQ zum Netzanschluss von Batteriegroßspeichern](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Speicher/start.html "Stromspeicher") [Verfahren zur Festlegung der Allgemeinen Netzentgeltsystematik Strom (AgNes)](https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html "Festlegungsve
 
 ### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
 
@@ -46,25 +34,20 @@
 
 > &amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;
 
-### Sammelklage gegen Extraenergie erfolgreich
-
-- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 06 Oct 2026
-- Quelle: <https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich>
-
-> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;
-
-### Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b)
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **luecke** – Keine Quelle belegt, dass Steuern, Umlagen oder Netzentgelte bei einer Gaspreisgarantie vertraglich ausgenommen werden können.
-- **luecke** – Behauptung, dass eine 24‑Monate‑Garantie nur vorteilhaft ist, wenn der Einstiegspreis nicht massiv über dem Marktdurchschnitt liegt, fehlt jede Marktdaten‑Quelle.
+- **praezision** – Acht Wochen vor Garantieende können dafür ein guter Zeitpunkt sein; das ist ein Modellwert.
+- **praezision** – Ein hoher Rabatt am Anfang sagt wenig über die Kosten danach aus.
+- **luecke** – Die Verbraucherzentrale ordnet ein, dass Preisgarantien die Beschaffungskosten erfassen; viele Garantien nehmen Netzentgelte, Steuern, Abgaben oder Umlagen aus.
+- **luecke** – Die Verbraucherzentrale empfiehlt, beim Tarifvergleich einen Bonus nicht einzurechnen.
+- **praezision** – Bei einer Preisänderung gelten die Fristen aus dem Schreiben.
 
 ## Offene GEO-Punkte
 
 - keine
+
+## Kanal-Störungen
+
+- Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (<urlopen error [Errno 111] Connection refused>)

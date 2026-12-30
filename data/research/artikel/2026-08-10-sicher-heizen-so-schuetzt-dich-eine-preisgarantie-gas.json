@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas",
   "titel": "Sicher heizen: Welche Kosten sind geschützt",
-  "erzeugt": "2026-12-02 11:50 UTC",
+  "erzeugt": "2026-12-30 12:13 UTC",
   "faellig": {
-    "faellig": true,
-    "prio": 1,
+    "faellig": false,
+    "prio": 9,
     "klasse": "saisonal",
-    "grund": "31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
-    "alter_tage": 31,
+    "grund": "frisch geprüft vor 28 Tagen (Intervall 30 Tage)",
+    "alter_tage": 28,
     "intervall": 30,
-    "frist": "2026-12-01",
-    "restlaufzeit": -1
+    "frist": "2027-01-01",
+    "restlaufzeit": 2
   },
   "geo": {
     "punkte": 6,
@@ -33,24 +33,11 @@
       "datum": "",
       "quelle": "bundesnetzagentur.de",
       "kanal": "web",
-      "auszug": "Title: Bundesnetzagentur - Energie\n\n*   [_Energie_](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html)\n    *   [Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html)\n\n*   [Digitales und Telekommunikation](https://www.bundesnetzagentur.de/DE/Vportal/TK/start.html)\n    *   [Energie](https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html)\n    *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)\n    *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.html)\n    *   [Schlichtung](https://www.bundesnetzagentur.de/DE/Vportal/Schlichtung/start.html)\n    *   [Verbraucherschutz in Zahlen](https://www.bundesnetzagentur.de/DE/Vportal/Verbraucher-Radar/start.html)\n\n*   [Energie (Internationales)](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/start.html)\n\n*   [ACER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/ACER/start.html)\n            *   [CEER](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/CEER/start.html)\n            *   [PCI](https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Internationales/Energie/PCI/start.html)\n\n1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html \"Zur Startseite\")\n2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html \"Themen\")\n3.   [UntermenuOeffnen](javascript:void(0))**Energie**[Telekom­munikation](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html \"Telekommunikation\")[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html \"Alle Fachthemen rund um Digitales\")[Post](htt",
+      "auszug": "## Aktuelles\n[2. Ausschreibung für Langzeitkapazitäten nach StromVKG - Gebotstermin 29. Dezember 2026](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kapazitaetsmarkt/Ausschreibung/Gebotstermin_Dez26/start.html \"2. Gebotstermin \\(29.12.2026\\)\") [FAQ zum Netzanschluss von Batteriegroßspeichern](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Speicher/start.html \"Stromspeicher\") [Verfahren zur Festlegung der Allgemeinen Netzentgeltsystematik Strom (AgNes)](https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Ebene1_Rahmen/AgNes/start.html \"Festlegungsverfahren AgNes\")\n## Statistik und Prognose\n[Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 (pdf / 181 KB) ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.pdf?__blob=publicationFile&v=60 \"zum Download: Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026 \\(pdf\\) \\(öffnet neues Fenster\\)\")\n[ Ausschreibungen ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/start.html)\n[ E-Mobilität: Öffentliche Ladeinfrastruktur ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/start.html)\n[ Wasserstoff ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Wasserstoff/start.html)\n[ Erneuerbare Energien/ Kraft-Wärme-Kopplung ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/start.html)\n[ Handel / Vertrieb ](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/HandelundVertrieb/start.html)\n[ Kapazitätsmarkt ](https://www.bundesnetzagentur.de/DE/Fachthemen/Elektrizita",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Bundesnetzagentur",
       "rang": 1,
-      "zitierbar": true
-    },
-    {
-      "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
       "zitierbar": true
     },
     {
@@ -78,50 +65,44 @@
       "herausgeber": "Verbraucherzentrale – Energie",
       "rang": 9,
       "zitierbar": true
-    },
-    {
-      "titel": "Sammelklage gegen Extraenergie erfolgreich",
-      "url": "https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich",
-      "datum": "Tue, 06 Oct 2026",
-      "quelle": "Verbraucherzentrale – Energie",
-      "kanal": "rss",
-      "auszug": "&amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Verbraucherzentrale – Energie",
-      "rang": 9,
-      "zitierbar": true
-    },
-    {
-      "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
-      "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
-      "datum": "",
-      "quelle": "Bundesnetzagentur – Pressemitteilungen",
-      "kanal": "rss",
-      "auszug": "",
-      "score": 1,
-      "belegfaehig": false,
-      "herausgeber": "Bundesnetzagentur – Pressemitteilungen",
-      "rang": 9,
-      "zitierbar": false
     }
   ],
   "befunde": [
     {
-      "typ": "luecke",
-      "text": "Keine Quelle belegt, dass Steuern, Umlagen oder Netzentgelte bei einer Gaspreisgarantie vertraglich ausgenommen werden können.",
-      "stelle": "Steuern, Umlagen oder Netzentgelte können je nach Vertrag ausgenommen sein.",
+      "typ": "praezision",
+      "text": "Acht Wochen vor Garantieende können dafür ein guter Zeitpunkt sein; das ist ein Modellwert.",
+      "stelle": "Etwa acht Wochen vorher: Vergleiche den Gesamtpreis und die Vertragsbedingungen am Wohnort; das ist ein Modellwert.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Ein hoher Rabatt am Anfang sagt wenig über die Kosten danach aus.",
+      "stelle": "Ein hoher Rabatt am Anfang sagt wenig über die Kosten danach aus.",
       "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Behauptung, dass eine 24‑Monate‑Garantie nur vorteilhaft ist, wenn der Einstiegspreis nicht massiv über dem Marktdurchschnitt liegt, fehlt jede Marktdaten‑Quelle.",
-      "stelle": "Eine sehr lange Garantie (z. B. 24 Monate) ist nur dann ein Vorteil, wenn der Einstiegspreis nicht massiv über dem Marktdurchschnitt liegt; das ist ein Beispielwert.",
+      "text": "Die Verbraucherzentrale ordnet ein, dass Preisgarantien die Beschaffungskosten erfassen; viele Garantien nehmen Netzentgelte, Steuern, Abgaben oder Umlagen aus.",
+      "stelle": "Die Verbraucherzentrale ordnet ein, dass Preisgarantien die Beschaffungskosten erfassen; viele Garantien nehmen Netzentgelte, Steuern, Abgaben oder Umlagen aus.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Verbraucherzentrale empfiehlt, beim Tarifvergleich einen Bonus nicht einzurechnen.",
+      "stelle": "Die Verbraucherzentrale empfiehlt, beim Tarifvergleich einen Bonus nicht einzurechnen.",
+      "beleg": ""
+    },
+    {
+      "typ": "praezision",
+      "text": "Bei einer Preisänderung gelten die Fristen aus dem Schreiben.",
+      "stelle": "Bei einer Preisänderung gelten die Fristen aus dem Schreiben.",
       "beleg": ""
     }
   ],
-  "fehler": [],
-  "fassung_sha256": "86fdbc4e85df0efe0a85ef4d081244fb0a0e6cccd29b818015d620732cb16d6a",
-  "text_sha256": "ca0682c95ec3216ad4273ce0110dc063f4a430830cc05e6ba8593cdde3570cc0",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b)"
+  "fehler": [
+    "Bundesnetzagentur – Pressemitteilungen: Abruf fehlgeschlagen (<urlopen error [Errno 111] Connection refused>)"
+  ],
+  "fassung_sha256": "df98f85ba3fe0993e51fdc581cf3c936a0b9b019d0224fdd472428e8d153815a",
+  "text_sha256": "621dfa5a33e80298ba5b11baba299f3e5065f8a3642bdc3fe61ee860647f59b6",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
 }

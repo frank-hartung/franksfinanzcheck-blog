@@ -1,11 +1,11 @@
 # Faktenfrische: Treue-Falle beim DSL-Vertrag: Wann sich der Wechsel rechnet
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-11-15 12:14 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/index.md`
 - **Themenwelt:** internet-dsl
-- **Fälligkeit:** frisch geprüft vor 39 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** DSL-Anbieter wechseln, DSL wechseln, Internetanbieter, Vertragslaufzeit, Anbieterwechsel, DSL Anbieter wechseln, DSL-Anbieter, Treue-Falle beim DSL-Vertrag, DSL, Glasfaser, Router, Mobilfunk
 - **Kanäle:** rss:heise online, web:bundesnetzagentur.de
@@ -17,29 +17,30 @@
 - ✅ belegfähig · Herausgeber: Bundesnetzagentur
 - Quelle: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>
 
-> 1.   [Homepage](https://www.bundesnetzagentur.de/DE/Home/home_node.html "Zur Startseite")
-> 2.   [Fachthemen](https://www.bundesnetzagentur.de/DE/Themen/start.html "Themen")
-> 3.   [UntermenuOeffnen](javascript:void(0))[Energie](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html "Energie")**Telekom­munikation**[Digitales](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/start.html "Alle Fachthemen rund um Digitales")[Post](https://www.bundesnetzagentur.de/DE/Fachthemen/Post/start.html "Post")[Eisenbahnen](https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen
+> Navigation und Service
+> _Springe direkt zu:_
+> 
+> ## Aktuelles
+> [Stellungnahmen und Interessensbekundungen zur Anhörung](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Vorhaben/start.html "Anhörung Vergleichsinstrumente") hinsichtlich unabhängiger Vergleichsinstrumente im Telekommunikations- und Energiesektor
+> [ Breitbandversorgung ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html)
+> [ Kupfer-Glas-Migration ](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Kupfer-Glas/start.html)
+> [ Funk und Frequenzen ](https://www.bundesnetzage
 
-### O2 mit mäßigen Geschäftszahlen
+### 40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung
 
-- ✅ belegfähig · Herausgeber: heise online · 2026-11-14T15:29
-- Quelle: <https://www.heise.de/news/O2-mit-maessigen-Geschaeftszahlen-11525319.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag>
+- ✅ belegfähig · Herausgeber: heise online · 2026-12-28T13:48
+- Quelle: <https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag>
 
-> Der Mobilfunker O2 Telefónica verzeichnet weiter zurückgehende Umsätze, nur im Festnetz gibt es noch Wachstum. Um Kosten zu senken, baut der Konzern Jobs ab.
-
-### US-Regulierungsbehörde genehmigt Ausnahmen vom Router-Verbot
-
-- ✅ belegfähig · Herausgeber: heise online · 2026-11-14T18:07
-- Quelle: <https://www.heise.de/news/US-Regulierungsbehoerde-genehmigt-Ausnahmen-vom-Router-Verbot-11525357.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag>
-
-> Für das im März in den USA verhängte Verbot für im Ausland hergestellte Router verteilt die Regulierungsbehörde FCC weitere Ausnahmegenehmigungen.
+> Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (gemini:gemini-3-flash-preview); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Die anfängliche Bindung darf bei Internetverträgen nicht länger als 24 Monate sein ([§ 56 TKG]) (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Ein Tarif mit höchstens zwölf Monaten Laufzeit muss dir ebenfalls angeboten werden ([§ 56 Absatz 1 TKG]) (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Der Wechsel soll den Anschluss nicht länger als einen Arbeitstag unterbrechen. Das regelt § 59 Absatz 2 TKG. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Meist nichts. Der neue Anbieter übernimmt die Portierung. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
 
 ## Offene GEO-Punkte
 

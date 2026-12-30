@@ -1,33 +1,31 @@
 {
   "slug": "2026-11-13-tagesgeld-und-zinsen-so-parkst-du-dein-geld-sicher",
   "titel": "Tagesgeld und Zinsen: So parkst du dein Geld sicher",
-  "erzeugt": "2026-11-15 12:12 UTC",
+  "erzeugt": "2026-12-30 12:13 UTC",
   "faellig": {
     "faellig": true,
-    "prio": 0,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "Erstrecherche – noch nie faktengeprüft",
-    "alter_tage": null,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
-    "frist": null,
-    "restlaufzeit": null
+    "frist": "2026-12-30",
+    "restlaufzeit": 0
   },
   "geo": {
-    "punkte": 3,
+    "punkte": 5,
     "maximum": 6,
-    "prozent": 50,
+    "prozent": 83,
     "offen": [
-      "Kurzantwort-Box (direkte Antwort für AI Overviews)",
-      "Belegkette im Frontmatter (`quellen:` → citation-Schema)",
-      "Sichtbares Prüfdatum (`faktencheck:`)"
+      "Belegkette im Frontmatter (`quellen:` → citation-Schema)"
     ],
     "treffer": {
-      "kurzantwort": false,
+      "kurzantwort": true,
       "faq": true,
       "quellen": false,
       "zahlen": true,
       "tabelle": true,
-      "faktencheck": false
+      "faktencheck": true
     }
   },
   "treffer": [
@@ -37,7 +35,7 @@
       "datum": "",
       "quelle": "bundesbank.de",
       "kanal": "web",
-      "auszug": "URL Source: https://www.bundesbank.de/de/presse/pressenotizen\n\nFinal URL: https://www.bundesbank.de/de/presse/pressemitteilungen\n\nMarkdown Content:\n*   [Hauptnavigation](https://www.bundesbank.de/de/presse/pressemitteilungen#main-navigation \" Sprung zur Hauptnavigation\")\n*   [Suche](https://www.bundesbank.de/de/presse/pressemitteilungen#header-search \"Sprung zur Suche\")\n*   [Inhaltsbereich](https://www.bundesbank.de/de/presse/pressemitteilungen#main-content \"Sprung zum Inhaltsbereich\")\n\n*   [Kontakt](https://www.bundesbank.de/de/startseite/kontakt \"Kontakt\")\n*   [Glossar](https://www.bundesbank.de/de/startseite/glossar \"Glossar\")\n*   [Gebärdensprache](https://www.bundesbank.de/de/startseite/gebaerdensprache \"Gebärdensprache\")\n*   [Leichte Sprache](https://publikationen.bundesbank.de/publikationen-de/die-bundes-bank-in-leichter-sprache)\n*   [EN](https://www.bundesbank.de/en)\n\nSuche\n*   Suche\n*   Bankleitzahlen\n\n*   [Anmelden](https://www.bundesbank.de/de/startseite/anmelden \"Anmelden\")\n\n[![Image 1: Deutsche Bundesbank](https://www.bundesbank.de/resource/crblob/722082/6a4e8cec477af9daea8b48e194795928/472B63F073F071307366337C94F8C870/logo-data.svg)](https://www.bundesbank.de/de \"Deutsche Bundesbank\")\n\nNavigation anzeigen  Suche anzeigen \n*   [en](https://www.bundesbank.de/en \"Englisch\")\n\n*   Bundesbank\n\n![Image 2: Ein Wald mit Birkenbäumen von unten fotografiert ©smallredgirl / Fotolia](https://www.bundesbank.de/resource/image/805446/ratio16x9/200/112/3fccbccc44a034100aa1efb86d9cb250/596993BD12C7EECAB46FFEC124C39005/AD5D49A215827A28B0A618B149FFEC04/baum-gruen.jpg)© smallredgirl / Fotolia   Green Finance   Der Klimawandel stellt auch den Finanzsektor vor große Herausforderungen.Die Bundesbank unterstützt den Wandel hin zu einer kohlenstoffarmen Wirtschaft.  [Green Finance](",
+      "auszug": "#  Pressemitteilungen \nSuche nach Pressemitteilungen der Deutschen Bundesbank\n  * Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 % \n22.12.2026 Pressemitteilung  Deutsche Bundesbank \nDie Deutsche Bundesbank berechnet nach den gesetzlichen Vorgaben den Basiszinssatz und veröffentlicht seinen aktuellen Stand im Bundesanzeiger.\n[Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710)\n  * Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung Staatsausgaben stützen Konjunktur – Inflation bleibt erhöht\n18.12.2026 Pressemitteilung  Deutsche Bundesbank \nDie Deutsche Bundesbank erwartet in ihrer aktuellen Deutschland-Prognose einen anhaltenden Aufschwung. \"Die Konjunktur zeigte sich stärker als in der Juni-Prognose erwartet\", erklärte Bundesbankpräsident Joachim Nagel. \"Der Aufschwung wird in den kommenden Jahren von drei Triebkräften getragen: Höhere Staatsausgaben, steigende Exporte sowie eine sich nach und nach erholende private Binnennachfrage.\" Entgegen den Erwartungen aus dem Juni bleibe die Inflation aber vor allem wegen der gestiegenen Energiepreise und deren Wirkungen auf andere Güterpreise noch längere Zeit erhöht, so Nagel.\n[Deutschland-Prognose der Bundesbank: Deutsche Wirtschaft im Aufschwung](https://www.bundesbank.de/de/presse/pressemitteilungen/deutschland-prognose-der-bundesbank-deutsche-wirtschaft-im-aufschwung-1019294)\n  * Moderater Nettoabsatz deutscher Rentenpapiere im Oktober 2026 \n11.12.2026 Pressemitteilung  Deutsche Bundesbank \nIm Oktober 2026 lag das Emissionsvolumen am deutschen Rentenmarkt mit",
       "score": 1,
       "belegfaehig": true,
       "herausgeber": "Deutsche Bundesbank",
@@ -45,42 +43,9 @@
       "zitierbar": true
     }
   ],
-  "befunde": [
-    {
-      "typ": "luecke",
-      "text": "Durch die gesetzliche Einlagensicherung ist dein Geld bis zu einem hohen Betrag geschützt.",
-      "stelle": "Durch die gesetzliche Einlagensicherung ist dein Geld bis zu einem hohen Betrag geschützt.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
-    },
-    {
-      "typ": "luecke",
-      "text": "Neukunden‑Zins – Oft 6‑12 Monate, danach Rückkehr zum Basissatz.",
-      "stelle": "Neukunden‑Zins | Höhe und Laufzeit des Sonderzinses | Oft 6‑12 Monate, danach Rückkehr zum Basissatz",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
-    },
-    {
-      "typ": "luecke",
-      "text": "Mindesteinlage – manchmal 1 000 €, häufig aber keine Mindestgrenze.",
-      "stelle": "Mindesteinlage | Mindestbetrag, den du anlegen musst | Manchmal 1 000 €, häufig aber keine Mindestgrenze",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
-    },
-    {
-      "typ": "luecke",
-      "text": "Auszahlungsgebühr – selten, aber bei manchen Anbietern möglich.",
-      "stelle": "Auszahlungsgebühr | Kosten beim Geld abheben | Selten, aber bei manchen Anbietern möglich",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
-    },
-    {
-      "typ": "luecke",
-      "text": "Kündigungsfrist – in der Regel sofort, bei Sonderkonditionen kann es Einschränkungen geben.",
-      "stelle": "Kündigungsfrist | Wie schnell du das Konto schließen kannst | In der Regel sofort, bei Sonderkonditionen kann es Einschränkungen geben",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
-    }
-  ],
-  "fehler": [
-    "Deutsche Bundesbank – Pressenotizen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)"
-  ],
-  "fassung_sha256": "665edb8e744f7b3432da1b2840f7055157440703b90c302e01a898a8f426817b",
-  "text_sha256": "b69ec1f564c23b6586f62599bfd3a467952c5c6ace97c85dded7064896fb410a",
-  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
+  "befunde": [],
+  "fehler": [],
+  "fassung_sha256": "71fd2cbde583b5fa5a019c169a37fa1e1ac167daca9883200d44ffd81543abe9",
+  "text_sha256": "c905f4f493252fe958ea0e0ddd3f4ef10240c61ca3a01be852cc2d450514a6ac",
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
 }

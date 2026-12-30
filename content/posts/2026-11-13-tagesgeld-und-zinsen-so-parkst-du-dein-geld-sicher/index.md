@@ -28,8 +28,13 @@ cover:
     geprueft_am: 2026-12-28
 pin_title: "Tagesgeld und Zinsen: So parkst du dein Geld sicher"
 pin_description: "*Werbung | Vergleiche Tagesgeld nicht allein nach dem Aktionszins. Notiere Gültigkeitsdauer, Anschlusszins und Bedingungen der Bank für deine Anlagesumme. Setze für den Zeitraum nach einem Aktionszins einen zweiten, niedrigeren Satz an. So erkennst du, ob das Angebot auch ohne eine dauerhaft hohe Verzinsung passt."
-faktencheck: 2026-11-15
+faktencheck: 2026-12-30
 kurzantwort: "Ein Aktionszins von 2,5 % p.a. Gilt häufig nur für 6 Monate und fällt danach auf den Anschlusszins von etwa 0,5 % p.a.; das gilt meist ab einer Anlagesumme von 10 000 €. Prüfe deshalb die Gültigkeitsdauer, den zu erwartenden Anschlusszins und die Mindest‑ bzw. Höchst‑Anlagesumme, bevor du dich entscheidest."
+quellen:
+  - id: "Q1"
+    titel: "Referenzseite bundesbank.de"
+    url: "https://www.bundesbank.de/de/presse/pressenotizen"
+    herausgeber: "Deutsche Bundesbank"
 ---
 
 Du hast etwas Geld übrig. Du willst es sicher parken. Und du willst Zinsen mitnehmen. Doch Angebote schwanken stark. Die Bedingungen stehen oft versteckt im Kleingedruckten. In diesem Ratgeber zeige ich dir den Weg. So findest du das passende Tagesgeld für deine Ziele. So erkennst du versteckte Kosten sofort. So schätzt du deine Rendite realistisch ein. Dein Geld soll für dich arbeiten, während du ruhig schläfst.

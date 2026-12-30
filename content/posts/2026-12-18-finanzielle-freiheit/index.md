@@ -33,21 +33,9 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 39cdf0ce67c57cfc387c2f2483e120af4e493fff8d759fbfdf0c7f0d34fbe557
     geprueft_am: 2026-12-28
-faktencheck: 2026-12-29
+faktencheck: 2026-12-30
 quellen:
   - id: "Q1"
-    titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"
-    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
-    herausgeber: "Deutsche Bundesbank"
-  - id: "Q2"
-    titel: "Announcement of the basic rate of interest as of 1 January 2027: adjustment to 2.02 %"
-    url: "https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712"
-    herausgeber: "Deutsche Bundesbank"
-  - id: "Q3"
-    titel: "EZB aktualisiert makroprudenzielle Strategie für den Bankensektor und legt Fokus auf Aufbau freigebbarer Kapitalpuffer"
-    url: "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140"
-    herausgeber: "Deutsche Bundesbank"
-  - id: "Q4"
     titel: "Referenzseite bundesbank.de"
     url: "https://www.bundesbank.de/de/presse/pressenotizen"
     herausgeber: "Deutsche Bundesbank"

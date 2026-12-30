@@ -39,7 +39,7 @@ quellen:
     url: "https://www.heise.de/news/O2-mit-maessigen-Geschaeftszahlen-11525319.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     herausgeber: "heise online"
     datum: "2026-11-14"
-faktencheck: 2026-11-15
+faktencheck: 2026-12-30
 kurzantwort: "Vergleiche beim DSL-Wechsel den gesamten Preis, die Vertragslaufzeit, den Router und den Termin der Umstellung. Prüfe zuerst deinen Vertrag und beauftrage den neuen Anbieter mit der Koordination des Wechsels. Bewahre alle Bestätigungen auf."
 ---
 

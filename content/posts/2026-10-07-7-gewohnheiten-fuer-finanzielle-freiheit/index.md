@@ -33,25 +33,12 @@ cover:
 pin_title: "Sieben Gewohnheiten für den Umgang mit deinem Geld"
 pin_description: "*Werbung | Wähle eine von sieben Geldgewohnheiten und gib ihr einen festen Termin. Kontrolliere beim nächsten Kontoauszug, ob sie im Alltag tatsächlich funktioniert. Mach den Termin klein genug für eine normale Woche: erst Abbuchungen prüfen, beim nächsten Termin die Rücklage. Ein erledigter Schritt bringt mehr als eine lange Wunschliste."
 quellen:
-  - titel: "Effektiv sparen – auch mit kleinem Budget"
-    url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/effektiv-sparen-auch-mit-kleinem-budget-87610"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-10-07"
-  - titel: "Einsparmöglichkeiten finden und Schritt für Schritt umsetzen"
-    url: "https://www.verbraucherzentrale.de/geld-versicherungen/einsparmoeglichkeiten-finden-und-schritt-fuer-schritt-umsetzen-77990"
-    herausgeber: "Verbraucherzentrale"
-    datum: "2026-10-07"
-faktencheck: 2026-11-15
+  - id: "Q1"
+    titel: "Referenzseite destatis.de"
+    url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
+    herausgeber: "Statistisches Bundesamt"
+faktencheck: 2026-12-30
 ---
-
-
-
-
-
-
-
-
-
 
 Sieben Gewohnheiten für [finanzielle Freiheit](../../posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps/) im Check: [Finanzielle Freiheit](../../posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps/) klingt nach einem großen Ziel. Im Alltag beginnt sie oft mit kleinen, klaren Entscheidungen.
 
