@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "erzeugt": "2026-12-30 17:19 UTC",
+  "erzeugt": "2026-12-30 20:54 UTC",
   "uebersicht": {
     "gesamt": 188,
     "ratgeber": 6,
-    "faellig": 3,
+    "faellig": 2,
     "vorlauf": 0,
-    "bearbeitet": 3,
+    "bearbeitet": 2,
     "budget": 27,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 91,
-    "befunde": 771,
-    "befunde_im_lauf": 2,
+    "befunde": 769,
+    "befunde_im_lauf": 0,
     "fachbefunde": [
       {
         "typ": "praezision",
@@ -518,12 +518,45 @@
       },
       {
         "typ": "luecke",
+        "text": "Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung werden in den bereitgestellten Quellen nicht behandelt.",
+        "stelle": "Steigt der Preis einseitig, hast du ein Sonderkündigungsrecht: Du kannst zum Zeitpunkt der Änderung kündigen.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "58c4402b0ff3bc45d5cc",
+        "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "fassung_sha256": "390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc",
+        "text_sha256": "d60f76438eb03b47b7335662fad20b1cddc7dc1fcd06305221f3a11af7f8ddfa",
+        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur ein‑monatigen Vorabinformation bei Preisänderungen für Haushaltskunden.",
+        "stelle": "Bei einer Preisänderung müssen Lieferanten Haushaltskunden grundsätzlich mindestens einen Monat vorher verständlich informieren; in der Grundversorgung gelten weitere Pflichten.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "5a33a73fefff74aa0a57",
+        "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "fassung_sha256": "390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc",
+        "text_sha256": "d60f76438eb03b47b7335662fad20b1cddc7dc1fcd06305221f3a11af7f8ddfa",
+        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Die im Artikel genannte Ersparnis-Berechnung der Bundesnetzagentur für Januar 2026 (360 €) wird durch die allgemeine Übersichtsseite der Behörde nicht gestützt.",
         "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
         "id": "c583efe1ce02df3ca2d7",
         "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
         "fassung_sha256": "17a0305ffcc14a51833aa7d16cfcef85c7d0b8ecdf1f03dd67df176eede114af",
         "zuletzt_gesehen": "2026-11-01 11:29 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen und die mögliche Verfall‑Risiken bei Unterverbrauch.",
+        "stelle": "Bei Pakettarifen kaufst du eine feste Energiemenge. Verbrauchst du weniger, verfällt womöglich ein Teil.",
+        "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+        "id": "d6ae25dfbe5a1b2f622d",
+        "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+        "fassung_sha256": "390a96ae5c3815d55e3fd4c39eed250ec59174bc40a9b51fff211d7b8b43a6dc",
+        "text_sha256": "d60f76438eb03b47b7335662fad20b1cddc7dc1fcd06305221f3a11af7f8ddfa",
+        "zuletzt_gesehen": "2026-12-02 11:56 UTC"
       },
       {
         "typ": "luecke",
@@ -1226,6 +1259,17 @@
         "fassung_sha256": "e08b6e61e4a9499d725785fb800202179452b36ea7e69b11f6f2f96544f6bce6",
         "text_sha256": null,
         "zuletzt_gesehen": "2026-11-04 12:30 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Einsparungen werden als Fakten ('Typische Ersparnis') statt als Modellannahmen deklariert; die zugrunde liegenden Referenzwerte fehlen in der genannten Quelle.",
+        "stelle": "Summe Ersparnis | – | 380,00 € / Monat | 4.560,00 € / Jahr",
+        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+        "id": "efa222efbc6799636a7f",
+        "slug": "2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps",
+        "fassung_sha256": "3e8b8c297bba51a260c5f5272f57b34c454d691aa782f0ab00f978b315ce72ff",
+        "text_sha256": "8682302a6f780812611bf876e0a7c99bc2c034f95567aae266922953d932c5de",
+        "zuletzt_gesehen": "2026-12-22 10:50 UTC"
       },
       {
         "typ": "luecke",
@@ -2580,66 +2624,6 @@
       },
       {
         "typ": "luecke",
-        "text": "Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)",
-        "stelle": "Ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden.",
-        "beleg": "",
-        "id": "0d3a66e46cf1582223b3",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt",
-        "stelle": "Eine Familie mit vier Köpfen zahlt für Geschenke, Essen, Baum und Fahrt schnell mehrere hundert Euro.",
-        "beleg": "",
-        "id": "1b5e7d775f46dd8c289b",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "58f03a64adaaf8125959",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis",
-        "stelle": "Wer im November kauft, zahlt den normalen Preis. Wer am 22. Dezember durch die Läden hetzt, zahlt den Preis der Eile.",
-        "beleg": "",
-        "id": "762d9fca4959597198f7",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
-        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
-        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
-      },
-      {
-        "typ": "praezision",
-        "text": "Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "a7f5f01ef15a38839a0d",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "luecke",
-        "text": "Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.",
-        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "bcc2bdf06220d5097133",
-        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
-        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
-        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
-      },
-      {
-        "typ": "luecke",
         "text": "Keine Quelle für die 800 €‑Grenze (netto) als GWG‑Schwelle angegeben",
         "stelle": "800 € netto (rund 952 € brutto) ist die entscheidende Grenze: Bis dahin wirkt der Kauf sofort im Anschaffungsjahr im Modellfall.",
         "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
@@ -2716,11 +2700,11 @@
         "zuletzt_gesehen": "2026-11-15 12:15 UTC"
       },
       {
-        "typ": "luecke",
-        "text": "Der Ratgeber empfiehlt die Prüfung von Stromverträgen, vernachlässigt aber den massiven Preistrend bei Energie von +12,2 %, der die Kalkulation der Fixkosten aktuell dominiert.",
-        "stelle": "Bei Strom, Telefon, Versicherungen und Konten gelten unterschiedliche Bedingungen.",
+        "typ": "praezision",
+        "text": "Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen die Planungssicherheit der 'festen Kosten' kontinuierlich untergraben.",
+        "stelle": "Ein ehrlicher Überblick ist nützlicher als ein strenger Sparplan.",
         "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-        "id": "3693b612533c24dcd1ea",
+        "id": "c877eeff8842942c0071",
         "slug": "2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit",
         "fassung_sha256": "7a8ef19ef6673b38064e7b5da75a52c3f1c871c374fc1d835a7330f06de435d6",
         "text_sha256": "94414f51b91f933634cdfdb3a9bd9c53eeb87eb450ff35c6b59deff8ba580788",
@@ -8016,7 +8000,7 @@
         "slug": "2026-12-30-billig-fliegen-im-winter-10-geheimtipps",
         "fassung_sha256": "2c43b7086ca9c3e245c2f93f87884e7c114f938fd9a81447c1cb670d9552fbe1",
         "text_sha256": "048b9348f0ca2b7092ed9c6ebe224cc14e9f3a7ec987b272f6c83a809978e2d5",
-        "zuletzt_gesehen": "2026-12-30 14:34 UTC"
+        "zuletzt_gesehen": "2026-12-30 17:19 UTC"
       },
       {
         "typ": "praezision",
@@ -8027,7 +8011,7 @@
         "slug": "2026-12-30-billig-fliegen-im-winter-10-geheimtipps",
         "fassung_sha256": "2c43b7086ca9c3e245c2f93f87884e7c114f938fd9a81447c1cb670d9552fbe1",
         "text_sha256": "048b9348f0ca2b7092ed9c6ebe224cc14e9f3a7ec987b272f6c83a809978e2d5",
-        "zuletzt_gesehen": "2026-12-30 14:34 UTC"
+        "zuletzt_gesehen": "2026-12-30 17:19 UTC"
       },
       {
         "typ": "luecke",
@@ -8361,7 +8345,7 @@
       "Belegkette im Frontmatter (`quellen:` → citation-Schema)": 45,
       "Kurzantwort-Box (direkte Antwort für AI Overviews)": 9,
       "FAQ-Abschnitt (FAQPage-Schema, Antwortmaschinen-Futter)": 4,
-      "Sichtbares Prüfdatum (`faktencheck:`)": 3
+      "Sichtbares Prüfdatum (`faktencheck:`)": 2
     },
     "deckung_prozent": 595.6,
     "bedarf_je_woche": 31.7,
@@ -19909,7 +19893,7 @@
       "slug": "2026-12-30-billig-fliegen-im-winter-10-geheimtipps",
       "fassung_sha256": "2c43b7086ca9c3e245c2f93f87884e7c114f938fd9a81447c1cb670d9552fbe1",
       "text_sha256": "048b9348f0ca2b7092ed9c6ebe224cc14e9f3a7ec987b272f6c83a809978e2d5",
-      "zuletzt_gesehen": "2026-12-30 14:34 UTC"
+      "zuletzt_gesehen": "2026-12-30 17:19 UTC"
     },
     {
       "typ": "praezision",
@@ -19920,7 +19904,7 @@
       "slug": "2026-12-30-billig-fliegen-im-winter-10-geheimtipps",
       "fassung_sha256": "2c43b7086ca9c3e245c2f93f87884e7c114f938fd9a81447c1cb670d9552fbe1",
       "text_sha256": "048b9348f0ca2b7092ed9c6ebe224cc14e9f3a7ec987b272f6c83a809978e2d5",
-      "zuletzt_gesehen": "2026-12-30 14:34 UTC"
+      "zuletzt_gesehen": "2026-12-30 17:19 UTC"
     },
     {
       "typ": "luecke",
@@ -20253,7 +20237,7 @@
     "basis": "2026-12-30",
     "projiziert": false,
     "artikel": 188,
-    "faellig": 13,
+    "faellig": 12,
     "ueberfaellig": 10,
     "ueberfaellig_max_tage": 16,
     "naechste_frist": {
@@ -20388,36 +20372,6 @@
   "offen": [],
   "vorlauf": [],
   "laeufe": [
-    {
-      "slug": "2026-12-30-billig-fliegen-im-winter-10-geheimtipps",
-      "titel": "Billig fliegen im Winter: 10 Geheimtipps",
-      "fassung_sha256": "2c43b7086ca9c3e245c2f93f87884e7c114f938fd9a81447c1cb670d9552fbe1",
-      "text_sha256": "048b9348f0ca2b7092ed9c6ebe224cc14e9f3a7ec987b272f6c83a809978e2d5",
-      "bereich": "artikel",
-      "grund": "Erstrecherche – noch nie faktengeprüft",
-      "treffer": 4,
-      "quellen": 1,
-      "befunde": [
-        {
-          "typ": "praezision",
-          "text": "Die Formulierung „Die besten Tarife findest du über unseren Partner‑Vergleich“ ist ein unbelegtes Superlativ‑Versprechen ohne Angabe von Auswahlkriterien oder Messgrößen.",
-          "stelle": "Die besten Tarife findest du über unseren Partner-Vergleich: Jetzt Fixkosten auf CHECK24 prüfen",
-          "beleg": ""
-        },
-        {
-          "typ": "luecke",
-          "text": "Die Aussage, dass kleine Anpassungen im Konsumverhalten zu einer „beachtlichen Ersparnis“ führen, wird nicht durch Daten oder eine Modellrechnung belegt.",
-          "stelle": "bereits kleine Anpassungen im Konsumverhalten und regelmäßige Vertragsprüfungen summieren sich über das Jahr zu einer beachtlichen Ersparnis",
-          "beleg": ""
-        }
-      ],
-      "geo": 33,
-      "fehler": [],
-      "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen",
-      "aenderungen": [
-        "faktencheck: 2026-12-30"
-      ]
-    },
     {
       "slug": "2026-12-30-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
