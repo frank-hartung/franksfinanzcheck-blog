@@ -1,20 +1,13 @@
 {
- "stand": "2026-12-30T13:11:14Z",
+ "stand": "2026-12-30T16:06:14Z",
  "modus": "fix · Bestand · +Pinterest-Plan",
- "dateien": 1,
+ "dateien": 0,
  "gepruefte_dateien": 193,
- "woerter": 345542,
- "erkannte_befunde": 1,
+ "woerter": 345730,
+ "erkannte_befunde": 0,
  "befunde": 0,
  "hart": 0,
- "gefixt": 1,
+ "gefixt": 0,
  "geparkt": [],
- "dateien_liste": [
-  {
-   "pfad": "content/posts/2026-12-30-billig-fliegen-im-winter-10-geheimtipps/index.md",
-   "erkannte_befunde": 1,
-   "befunde": 0,
-   "woerter": 166
-  }
- ]
+ "dateien_liste": []
 }

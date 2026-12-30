@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-23",
+  "stand": "2026-12-30",
   "hinweis": "Sperrklinke: nur abwärts. Erzeugt von scripts/titel_klinke.py --seed.",
   "schwellen": {
     "T1_max_zeichen": 60,
@@ -682,48 +682,80 @@
       "titel": "Campingurlaub 2026: So hältst du die Kosten im Rahmen",
       "schwere": 0
     },
-    "content/posts/2026-12-22-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus/index.md": {
+    "content/posts/2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate/index.md": {
+      "titel": "Strom sparen im Sommer: 10 Tipps für heiße Monate",
+      "schwere": 0
+    },
+    "content/posts/2026-12-25-smart-home-diese-geraete-sparen-wirklich-strom/index.md": {
+      "titel": "Smart Home: Diese Geräte sparen wirklich Strom",
+      "schwere": 0
+    },
+    "content/posts/2026-12-25-tagesgeld-co-clever-nutzen-wohin-mit-dem-notgroschen/index.md": {
+      "titel": "Tagesgeld & Co. clever nutzen: Wohin mit dem Notgroschen?",
+      "schwere": 0
+    },
+    "content/posts/2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaengerung/index.md": {
+      "titel": "Handyvertrag kündigen",
+      "schwere": 0
+    },
+    "content/posts/2026-12-28-heizung-fit-fuer-den-winter-sparen-beginnt-im-spaetsommer/index.md": {
+      "titel": "Heizung fit für den Winter: Sparen beginnt im Spätsommer",
+      "schwere": 0
+    },
+    "content/posts/2026-12-30-billig-fliegen-im-winter-10-geheimtipps/index.md": {
+      "titel": "Billig fliegen im Winter: 10 Geheimtipps",
+      "schwere": 0
+    },
+    "content/posts/2026-12-30-essensplan-woche-weniger-spontankaeufe-mehr-geld/index.md": {
+      "titel": "Essensplan Woche: Weniger Spontankäufe, mehr Geld",
+      "schwere": 0
+    },
+    "content/posts/2026-12-30-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus/index.md": {
       "titel": "Homeoffice zu zweit: Reicht deine Leitung wirklich aus?",
       "schwere": 0
     },
-    "content/posts/2026-12-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch/index.md": {
+    "content/posts/2026-12-30-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch/index.md": {
       "titel": "Kleidertausch: So klappt dein Tausch – Secondhand tauschen",
       "schwere": 0
     },
-    "content/posts/2026-12-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026/index.md": {
+    "content/posts/2026-12-30-kreditkarte-ohne-fremdwaehrungsgebuehr-2026/index.md": {
       "titel": "Kreditkarte: Ohne Fremdwährungsgebühr 2026",
       "schwere": 0
     },
-    "content/posts/2026-12-22-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen/index.md": {
+    "content/posts/2026-12-30-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen/index.md": {
       "titel": "Lebensmittel retten: Clever planen statt teuer wegwerfen",
       "schwere": 0
     },
-    "content/posts/2026-12-22-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage/index.md": {
+    "content/posts/2026-12-30-so-gross-sollte-dein-notgroschen-wirklich-sein/index.md": {
+      "titel": "So groß sollte dein Notgroschen wirklich sein",
+      "schwere": 0
+    },
+    "content/posts/2026-12-30-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage/index.md": {
       "titel": "Strom sparen Sommer: 10 smarte Tipps für heiße Tage",
       "schwere": 0
     },
-    "content/posts/2026-12-22-stromspar-apps-so-findest-du-stromfresser-im-haushalt/index.md": {
+    "content/posts/2026-12-30-stromspar-apps-so-findest-du-stromfresser-im-haushalt/index.md": {
       "titel": "Stromspar-Apps: So findest du Stromfresser im Haushalt",
       "schwere": 0
     },
-    "content/posts/2026-12-22-vorrat-planen-leicht-gemacht-so-sparst-du-beim/index.md": {
+    "content/posts/2026-12-30-vorrat-planen-leicht-gemacht-so-sparst-du-beim/index.md": {
       "titel": "Vorrat planen: Wann lohnt sich ein größerer Einkauf?",
       "schwere": 0
     },
-    "content/posts/2026-12-22-waeschetrockner-kosten-im-vergleich/index.md": {
+    "content/posts/2026-12-30-waeschetrockner-kosten-im-vergleich/index.md": {
       "titel": "Wäschetrockner Kosten: Im Vergleich",
       "schwere": 0
     },
-    "content/posts/2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden/index.md": {
+    "content/posts/2026-12-30-wasserkosten-senken-die-groessten-lecks-im-alltag-finden/index.md": {
       "titel": "Wasserkosten senken: Die größten Lecks im Alltag finden",
       "schwere": 0
     },
-    "content/posts/2026-12-22-wlan-verbessern-verstaerker-oder-mesh-was-passt/index.md": {
-      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
+    "content/posts/2026-12-30-wlan-repeater-vs-powerline/index.md": {
+      "titel": "WLAN Repeater: Vs. Powerline",
       "schwere": 0
     },
-    "content/posts/2026-12-23-strom-sparen-im-sommer-10-tipps-fuer-heisse-monate/index.md": {
-      "titel": "Strom sparen im Sommer: 10 Tipps für heiße Monate",
+    "content/posts/2026-12-30-wlan-verbessern-verstaerker-oder-mesh-was-passt/index.md": {
+      "titel": "WLAN verbessern: Verstärker oder Mesh – was passt?",
       "schwere": 0
     }
   }
