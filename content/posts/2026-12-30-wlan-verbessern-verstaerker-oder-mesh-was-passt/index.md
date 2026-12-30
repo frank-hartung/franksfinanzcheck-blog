@@ -64,15 +64,15 @@ faktenfrische_aliases:
 faktencheck: 2026-12-24
 ---
 
-Der Film startet, das Bild ruckelt, das WLAN‑Symbol flackert – das nervt.  
+Der Film soll laufen, doch das Bild ruckelt und das WLAN‑Symbol flackert.  
 Der Router steht im Arbeitszimmer, das Wohnzimmer liegt weit entfernt.  
-Du überlegst, ob ein einzelner Verstärker reicht oder ein Mesh‑System nötig ist.  
-So verbesserst du dein WLAN.
+Du fragst dich, ob ein einzelner Verstärker reicht oder ein Mesh‑System nötig ist.  
+Hier erfährst du, wie du dein WLAN verbesserst.
 
-Du willst dein WLAN verbessern, ohne gleich die ganze Infrastruktur zu erneuern.  
-Ein Verstärker genügt, wenn nur ein kleiner Bereich schwach ist.  
+Du willst dein WLAN verbessern, ohne die gesamte Infrastruktur zu erneuern.  
+Ein Verstärker reicht, wenn nur ein kleiner Bereich schwach ist.  
 Ein Mesh‑Netz wirkt, wenn du flächendeckend stabile Verbindungen brauchst.  
-Beide Optionen lassen sich schnell testen.
+Beide Optionen lässt du schnell testen.
 
 **Das Wichtigste in Kürze**  
 - Ein Verstärker erweitert das Signal nur in eine Richtung.
@@ -114,9 +114,9 @@ Ein Mesh‑Netz sorgt für gleichmäßige Performance.
 ## Kosten‑Vergleich (Modellrechnung)
 
 *Annahmen (Modellrechnung):*  
-- Verstärker‑Preis = 200 € (einmalig, Modellrechnung).
-- Mesh‑Set‑Preis = 400 € (zwei Knoten, Modellrechnung).
-- Lebensdauer beider Lösungen = 5 Jahre (Modellrechnung).
+- Verstärker‑Preis = 200 € (einmalig).
+- Mesh‑Set‑Preis = 400 € (zwei Knoten).
+- Lebensdauer beider Lösungen = 5 Jahre.
 
 **Formel:** Gesamtkosten = Preis ÷ Lebensdauer.
 
@@ -165,7 +165,7 @@ Beobachte die Nutzung und entscheide danach.
 DSL Hacks helfen dir, das Beste aus deinem Anschluss herauszuholen.  
 Ein starkes Signal reicht nur, wenn die Leitung nicht limitierend ist – prüfe regelmäßig, ob dein DSL‑Tarif noch zu deinem Verbrauch passt.  
 Nutze das Jahresende für einen Anbieterwechsel, um Sonderkonditionen zu sichern.  
-Achte darauf, dass das Modem die aktuelle VDSL‑ oder G. Fast‑Version unterstützt.  
+Achte darauf, dass das Modem die aktuelle VDSL‑ oder G. Fast‑Version unterstützt.  
 Nur ein starkes Signal reicht nicht – du brauchst auch **schnelles Internet zu Hause**.
 
 ## Mesh‑Netz im Alltag

@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 9e666cc3c96aab563425a7b0f4161e863496a3b7b8045faa45490732d32ad65a
+    sha256: f9b4fe2af38d7c3e9940a77b22f6dd70b85c59e09b8327d66f180b56d0e772f4
     geprueft_am: 2026-12-30
 faktenfrische_aliases:
   - "2026-12-26-essensplan-woche-weniger-spontankaeufe-mehr-geld"
@@ -40,7 +40,7 @@ faktencheck: 2026-12-30
 
 Du stehst oft vor leerem Kühlschrank und greifst zu teurem Take‑Away.  
 Ein klarer **Essensplan Woche** ändert das.  
-Du sparst Geld, Zeit und Lebensmittel.
+Du sparst Geld, Zeit und Lebensmittel.  
 
 Hier beantworte ich deine drei wichtigsten Fragen:  
 
@@ -54,18 +54,16 @@ Hier beantworte ich deine drei wichtigsten Fragen:
 - Wöchentliche Kostenkontrolle zeigt sofortige Einsparungen.
 - Eine einfache Checkliste hält dich beim Einkauf auf Kurs.
 
-
-
 ---
 
-💡 **Schnell-Tipp von FranksFinanzcheck:** Die besten Tarife findest du über unseren Partner-Vergleich: [**Jetzt Stromtarife vergleichen**](/go/strom/)
-_(Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_
+💡 **Schnell‑Tipp von FranksFinanzcheck:** Die besten Tarife findest du über unseren Partner‑Vergleich: [**Jetzt Stromtarife vergleichen**](/go/strom/)  
+_(Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.)_  
 
 ## Warum lohnt sich ein Essensplan Woche?
 
 Ein strukturierter Plan gibt dir Klarheit, bevor du den Supermarkt betrittst.  
 Du weißt exakt, welche Zutaten du brauchst und kaufst nur das Nötige.  
-Das verhindert das typische „Ich nehme noch etwas“ – ein großer Geldfresser.  
+So vermeidest du das typische „Ich nehme noch etwas“ – ein großer Geldfresser.  
 Einmal pro Woche zu planen spart Geld und reduziert Stress.  
 
 ## Wie planst du den Einkauf Schritt für Schritt?
@@ -89,17 +87,14 @@ Jeder Schritt ist kurz und lässt sich leicht in den Alltag integrieren.
 | Unklare Mengenangaben     | Zu viel gekauft           | Portionen kalkulieren          |
 | Fehlende Budget‑Kontrolle | Überschreitung des Limits | Wöchentliche Kosten prüfen    |
 
-**Typische Fehler**
+**Typische Fehler**  
 - *Spontankauf am Kassenrand* – verlockende Snacks erhöhen die Rechnung.
 - *Ungefähre Mengen* – zu große Packungen führen zu Ablagerungen.
 - *Keine Flexibilität* – starres Menü verhindert kreative Resteverwertung.
 
 Vermeide diese Stolperfallen, indem du dich konsequent an die Checkliste hältst.  
 
-
-
-> 💶 **Spar-Tipp zwischendurch:** faire Konditionen gibt es online in Minuten: [**Jetzt Stromtarife vergleichen**](/go/strom/)
-
+> 💶 **Spar‑Tipp zwischendurch:** Faire Konditionen gibt es online in Minuten: [**Jetzt Stromtarife vergleichen**](/go/strom/)
 
 ## Faustregel für die Portionenplanung
 
@@ -108,17 +103,17 @@ Damit bestimmst du die benötigte Menge, ohne zu viel zu kaufen.
 
 ## Modellrechnung: Wie viel kannst du sparen?
 
-**Annahmen**
+**Annahmen**  
 - 3 Impulskäufe pro Woche, durchschnittlich 5 € pro Stück.
 - 4 € pro Woche für unnötige Doppelkäufe.
 
-**Formel**
+**Formel**  
 Ersparnis = (Anzahl × Preis Impuls) + Doppelkäufe  
 
-**Rechnung**
+**Rechnung**  
 Ersparnis = (3 × 5 €) + 4 € = 19 € pro Woche  
 
-**Ergebnis** Im Jahresverlauf entspricht das rund 1 000 € gesparte Ausgaben.
+**Ergebnis** Im Jahresverlauf entspricht das rund 1 000 € gesparte Ausgaben.  
 Die Rechnung ist als Modellrechnung gekennzeichnet und dient nur zur Orientierung.  
 
 ## Checkliste für den wöchentlichen Einkauf
@@ -133,8 +128,8 @@ Mit dieser Checkliste verlierst du beim Einkauf nie den Überblick.
 
 ## Wie kontrollierst du deine Fortschritte?
 
-Ein einfacher Wochen‑Review reicht aus.
-Nimm dir 15 Minuten nach dem Einkauf und notiere:  
+Ein einfacher Wochen‑Review reicht aus.  
+Nimm dir 15 Minuten nach dem Einkauf und notiere:  
 
 * Was hast du tatsächlich gekauft?
 * Welche Produkte blieben ungenutzt?
@@ -144,17 +139,18 @@ Der Vergleich zeigt sofort, wo Optimierungsbedarf besteht.
 
 ## Was kostet ein Essensplan Woche wirklich?
 
-Der eigentliche Aufwand ist Zeit – etwa eine halbe Stunde pro Woche. Finanziell entstehen keine zusätzlichen Kosten, solange du bereits vorhandene Lebensmittel nutzt.
+Der eigentliche Aufwand ist Zeit – etwa eine halbe Stunde pro Woche.  
+Finanziell entstehen keine zusätzlichen Kosten, solange du bereits vorhandene Lebensmittel nutzt.  
 Der Nutzen misst sich an den vermiedenen **Spontankäufen** und Resten.  
 
-
-
 **Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/)
-**Lesetipp:** [Secondhand-Kleidung kaufen: So prüfst du Stoff, Nähte](../../posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/)
+**Lesetipp:** [Secondhand‑Kleidung kaufen: So prüfst du Stoff, Nähte](../../posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/)
 
 ## Fazit: Essensplan Woche – Weniger Spontankäufe, mehr Geld
 
-Der Hebel bei **Essensplan Woche: Weniger Spontankäufe, mehr Geld** sitzt nicht im Verzicht, sondern im Nachrechnen. Indem du die Tarife vergleichst und regelmäßig wechselst, holst du ohne Komfortverzicht das Maximum aus deinem Haushaltsbudget heraus. Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.
+Der Hebel liegt nicht im Verzicht, sondern im Nachrechnen.  
+Indem du die Tarife vergleichst und regelmäßig wechselst, holst du ohne Komfortverzicht das Maximum aus deinem Haushaltsbudget heraus.  
+Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.  
 
 ## Häufige Fragen
 
@@ -181,4 +177,4 @@ Starte noch heute, halte dich an die Checkliste und beobachte, wie dein Geldbeut
 
 👉 **Jetzt vergleichen und sparen:** [**→ Jetzt Stromtarife vergleichen**](/go/strom/)
 
-*Dieser Artikel enthält Affiliate-Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*
+*Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*

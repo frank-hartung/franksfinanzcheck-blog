@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: f39a4dbaa8d3f2e6c3b3eb184146896b1905e95707ccd25905efba52ccceee37
+    sha256: 28186afc0d710d081ed6f450e1c29e2544de31635aa130dfae7e4011f576ba26
     geprueft_am: 2026-12-30
 faktenfrische_aliases:
   - "2026-11-22-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch"
