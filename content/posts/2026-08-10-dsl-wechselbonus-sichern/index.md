@@ -203,7 +203,7 @@ Cashback kommt selten von allein. Ohne Termin im Kalender wird aus dem Bonus ein
 Ein Sicherheitspaket mit Gratis-Phase wird danach oft kostenpflichtig. Bestell es ab, bevor es kostet.
 
 ### Fehler 4: Zu viel Tempo buchen
-Mehr [Bandbreite](../../posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/) hebt die Grundgebühr jeden Monat. Wie viel du brauchst, zeigt der Ratgeber [DSL-Tarif für dein Zuhause](../../posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zu Hause/).
+Mehr [Bandbreite](../../posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/) hebt die Grundgebühr jeden Monat. Wie viel du brauchst, zeigt der Ratgeber [DSL-Tarif für dein Zuhause](../../posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/).
 
 ### Fehler 5: Doppelt kündigen
 Kündigst du selbst und der neue Anbieter gleichzeitig, geraten Termine durcheinander. Kläre vorher, wer es tut.
