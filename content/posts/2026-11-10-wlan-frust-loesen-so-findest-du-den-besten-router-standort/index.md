@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: c6e973c9a10c647d3eebfb8837407f3840bc6ccb23c05f5451bc74729f6f5ed7
-    geprueft_am: 2026-12-28
+    sha256: 40f7a96b92310d15dd3e7e4dcac0c0845f109e18136b1abdba871304f497a231
+    geprueft_am: 2026-12-30
 quellen:
   - id: "Q1"
     titel: "WLAN-Router und Repeater richtig platzieren"
@@ -41,15 +41,6 @@ faktenfrische_aliases:
   - "2026-11-09-wlan-frust-loesen-so-findest-du-den-besten-router-standort"
 kurzantwort: "Stelle den Router möglichst zentral und frei auf, statt ihn im Schrank zu verstecken. Wände, Metall und andere Funkquellen können das Signal schwächen oder stören. Teste mehrere Standorte: Welche Position am besten funktioniert, hängt von Wohnung und Geräten ab."
 ---
-
-
-
-
-
-
-
-
-
 
 Router Standort im Check: Stell dir vor, du sitzt abends auf dem Sofa. Du möchtest deine Lieblingsserie streamen. Doch das Bild stockt plötzlich. Der Ladekreis dreht sich endlos auf dem Bildschirm.
 
