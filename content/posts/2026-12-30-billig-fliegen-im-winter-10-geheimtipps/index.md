@@ -45,7 +45,7 @@ Bedeutet **Billig fliegen im Winter: 10 Geheimtipps** für dich vor allem eines:
 
 ## FAQ – die wichtigsten Fragen kurz beantwortet
 
-### Was bringt Billig fliegen im Winter: 10 Geheimtipps konkret?
+### Was bringt billig fliegen im Winter: 10 Geheimtipps konkret?
 
 <!-- TODO(KI-REDAKTION/claude): kurze, ehrliche Antwort. -->
 
