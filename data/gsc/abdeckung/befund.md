@@ -1,6 +1,6 @@
 # Befund Abdeckung
 
-## Abdeckung (Search Console, Stand 2026-10-19, 67 Tage alt)
+## Abdeckung (Search Console, Stand 2026-10-19, 72 Tage alt)
 
 **Gesamtbild: 🟢 GRÜN** · Quelle: `google-search-console (Abdeckungsbericht, CSV-Export)` · Gegenprobe: `content/ (Näherung, kein Build gemessen)`
 
@@ -24,8 +24,8 @@
 
 ### Widersprüche
 
-- ℹ️ **W8** Der Abdeckungsbericht ist 67 Tage alt (Stand 2026-10-19). Die Search Console liefert ihn nur als CSV – ohne neuen Export misst dieser Befund die Vergangenheit.
-- ℹ️ **W9** Detail-Listen sind 60 Tage alt (`data/gsc/abdeckung/details/`). Ohne sie lassen sich die gemeldeten URLs nicht triagieren – die Summen bleiben Summen.
+- ℹ️ **W8** Der Abdeckungsbericht ist 72 Tage alt (Stand 2026-10-19). Die Search Console liefert ihn nur als CSV – ohne neuen Export misst dieser Befund die Vergangenheit.
+- ℹ️ **W9** Detail-Listen sind 65 Tage alt (`data/gsc/abdeckung/details/`). Ohne sie lassen sich die gemeldeten URLs nicht triagieren – die Summen bleiben Summen.
 - ℹ️ **W11** 17 Linkziel(e) im Inhalt werden nicht gebaut (Entwurf oder gelöscht). Das Rendering zeigt dort nur Text – die Verlinkung ist wirkungslos: veröffentlichen oder entlinken.
 
 ### Vertrag: noindex-Bestand und Gateways — 🟢 in Ordnung
@@ -67,16 +67,16 @@
 
 | Score | Seite | Impressionen | Inlinks | Grund |
 |---|---|---|---|---|
-| 13.22 | `/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/` | 71 | 3 | verlinkt |
-| 13.12 | `/posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/` | 62 | 5 | verlinkt |
-| 12.46 | `/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/` | 107 | 4 | verlinkt |
-| 12.1 | `/pillar/versicherungen/` | 39 | 7 | verlinkt |
-| 11.54 | `/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/` | 52 | 3 | verlinkt |
-| 11.07 | `/pillar/konto-karten/` | 111 | 12 | verlinkt |
-| 11.0 | `/pillar/internet-dsl/` | 54 | 20 | verlinkt |
-| 11.0 | `/posts/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel/` | 98 | 5 | verlinkt |
-| 11.0 | `/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/` | 65 | 2 | verlinkt |
-| 9.41 | `/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/` | 19 | 6 | verlinkt |
+| 13.24 | `/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/` | 30 | 3 | verlinkt |
+| 13.11 | `/posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/` | 63 | 6 | verlinkt |
+| 12.59 | `/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/` | 96 | 4 | verlinkt |
+| 12.48 | `/pillar/versicherungen/` | 36 | 7 | verlinkt |
+| 11.93 | `/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/` | 45 | 3 | verlinkt |
+| 11.86 | `/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/` | 26 | 6 | verlinkt |
+| 11.49 | `/pillar/konto-karten/` | 89 | 12 | verlinkt |
+| 11.0 | `/posts/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel/` | 80 | 5 | verlinkt |
+| 11.0 | `/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/` | 51 | 2 | verlinkt |
+| 10.33 | `/pillar/internet-dsl/` | 28 | 20 | verlinkt |
 
 ### Sprünge im Verlauf
 
@@ -89,7 +89,7 @@
 | Kriterium | Ziel | Status | Messung |
 |---|---|---|---|
 | Gate grün (kein Rückschritt, kein Widerspruch) | sofort | ✅ | Gate: gruen |
-| Abdeckungsbefund nicht älter als 14 Tage | laufend | 🛑 | Stand 2026-10-19 (67 Tage alt) |
+| Abdeckungsbefund nicht älter als 14 Tage | laufend | 🛑 | Stand 2026-10-19 (72 Tage alt) |
 | 404er mit Nachfrage triagiert | sofort | 🛑 | 191 ohne Erklärung im Bestand |
 | Indexquote steigt | 14 Tage | ❔ | 26.8 % bei 1 Momentaufnahme(n) |
 | Seiten ohne redaktionellen Inlink | 30 Tage | ✅ | 0 Seiten |
@@ -99,7 +99,7 @@
 | ID | Dringlichkeit | Maßnahme | Beleg |
 |---|---|---|---|
 | M1 | P1 | 404-Detail-Liste einlesen und triagieren | Übersicht: 223 × 404 · erklärbar 32 · offen 191 |
-| M10 | P1 | Neuen Abdeckungs-Export einlesen | Stand 2026-10-19 · 67 Tage alt |
+| M10 | P1 | Neuen Abdeckungs-Export einlesen | Stand 2026-10-19 · 72 Tage alt |
 | M2 | P1 | Crawl-Nachfrage für gefundene, nicht abgerufene Seiten | 69 „Gefunden – zurzeit nicht indexiert“ bei 128 indexierbaren Seiten |
 | M3 | P2 | Redaktions-Queue für „gecrawlt, nicht indexiert“ | 4 × „Gecrawlt – zurzeit nicht indexiert“ |
 | M7 | P2 | Sprung im Abdeckungsbericht erklären | Diagramm 2026-10-17: indexiert 138 → 117 |
