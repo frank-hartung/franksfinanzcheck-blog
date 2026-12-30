@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-30T06:48:31Z",
+  "erzeugt": "2026-12-30T08:01:06Z",
   "stichtag": "2026-12-30",
   "offen": 714,
   "seiten": 125,
@@ -4182,7 +4182,7 @@
       "typ": "praezision",
       "text": "Ein Tagesgeldkonto ist hier die beste Wahl.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -4193,7 +4193,7 @@
       "typ": "luecke",
       "text": "Ein voller Puffer schützt dich vor neuen Schulden.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -4204,7 +4204,7 @@
       "typ": "luecke",
       "text": "Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen sind oft hoch; das ist ein Modellwert.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -4215,7 +4215,7 @@
       "typ": "luecke",
       "text": "Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -4226,7 +4226,7 @@
       "typ": "luecke",
       "text": "Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -4237,7 +4237,7 @@
       "typ": "luecke",
       "text": "Achte bei der Wahl des Kontos auf die Einlagensicherung – es fehlt ein Hinweis auf den gesetzlichen Rahmen (Einlagensicherungsfonds, BaFin).",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "ueberholt",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7680,7 +7680,7 @@
       "typ": "luecke",
       "text": "Saisonales Gemüse ist in der Haupterntezeit oft ca. 40 % – 60 % günstiger als außerhalb der Saison; das ist ein Rechenbeispiel.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7691,7 +7691,7 @@
       "typ": "luecke",
       "text": "Entlüften – 5 min pro Heizkörper, spart bis zu 5 % des Verbrauchs; das ist ein Modellwert.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7702,7 +7702,7 @@
       "typ": "luecke",
       "text": "Nur bei Ablauf am 31. Dezember und einem Monat Kündigungsfrist ist der 30. November der reguläre Stichtag.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7713,7 +7713,7 @@
       "typ": "luecke",
       "text": "Bei angenommenen 2.000 € verbrauchsabhängigen Heizkosten im Jahr entsprechen 8 % weniger Verbrauch 160 €.",
       "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7724,7 +7724,7 @@
       "typ": "luecke",
       "text": "Die Verbraucherzentrale rät zu einem Schutz ohne Selbstbeteiligung.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7735,7 +7735,7 @@
       "typ": "luecke",
       "text": "Versichert ist nur, wer im Mietvertrag als Fahrer steht.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7746,7 +7746,7 @@
       "typ": "praezision",
       "text": "Aussage, sich ein Smart‑Home‑Gerät nach weniger als vier Jahren amortisiert, ohne Messgröße oder klare Annahmen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7757,7 +7757,7 @@
       "typ": "luecke",
       "text": "Angabe, smarte Thermostate sparen 10 % bis 25 % der Heizkosten – fehlt belegbare Quelle.",
       "beleg": "",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7768,7 +7768,7 @@
       "typ": "luecke",
       "text": "Aussage, dass bei normalem Einkommen Gebühren fast Null seien, ohne Evidenz.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7779,7 +7779,7 @@
       "typ": "luecke",
       "text": "Behauptet, ein Kontowechsel sei in der Regel komplett kostenlos, ohne Beleg.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7790,7 +7790,7 @@
       "typ": "luecke",
       "text": "Behauptet, ein kurzer Check spare mehrere hundert Euro im Jahr, ohne Quelle.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7801,7 +7801,7 @@
       "typ": "luecke",
       "text": "Fehlt Hinweis auf den gesetzlichen Kontowechselservice und die Aufsicht (BaFin/EU‑Aufsichtsrahmen).",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7812,7 +7812,7 @@
       "typ": "luecke",
       "text": "Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2).",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7823,7 +7823,7 @@
       "typ": "luecke",
       "text": "Die Behörde beaufsichtigt den Gasmarkt und legt die Regeln für den Wechsel fest. Die Preise für Haushalte genehmigt sie nicht.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7834,7 +7834,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die genannte Aktivierungsgebühr von 4,95 € angegeben.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7845,7 +7845,7 @@
       "typ": "luecke",
       "text": "Fehlende Belegangabe für die Aussage, dass eine Barauszahlung in der Regel nicht vorgesehen ist.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7856,7 +7856,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die gesetzliche Verjährungsfrist von drei Jahren für Gutscheine angegeben.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7867,7 +7867,7 @@
       "typ": "luecke",
       "text": "Keine Quelle für die Behauptung, dass Gutscheininhaber im Insolvenzfall ganz hinten stehen, angegeben.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7878,7 +7878,7 @@
       "typ": "luecke",
       "text": "Fehlende Belegangabe für die behauptete monatliche Servicegebühr bei Inaktivität.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7889,7 +7889,7 @@
       "typ": "luecke",
       "text": "Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen.",
       "beleg": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7900,7 +7900,7 @@
       "typ": "luecke",
       "text": "Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7911,7 +7911,7 @@
       "typ": "luecke",
       "text": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7922,7 +7922,7 @@
       "typ": "luecke",
       "text": "Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7933,7 +7933,7 @@
       "typ": "praezision",
       "text": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7944,7 +7944,7 @@
       "typ": "veraltet",
       "text": "Eine Kündigung per E‑Mail ist rechtlich nicht zulässig; das Gesetz verlangt Schriftform.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7955,7 +7955,7 @@
       "typ": "luecke",
       "text": "Kein Hinweis auf die gesetzliche Grundlage des Sonderkündigungsrechts bei Preiserhöhung.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7966,7 +7966,7 @@
       "typ": "luecke",
       "text": "Keine Quelle angegeben, die die allgemeine Angabe einer drei‑Wochen‑Frist belegt.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7977,7 +7977,7 @@
       "typ": "praezision",
       "text": "Pauschale Aussage, dass die meisten Verträge sich automatisch um 12 Monate verlängern, ohne Datenbasis.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7988,7 +7988,7 @@
       "typ": "veraltet",
       "text": "Die gesetzliche Kündigungsfrist für Mobilfunkverträge beträgt drei Monate, nicht drei Wochen.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -7999,7 +7999,7 @@
       "typ": "luecke",
       "text": "Kündigungsfrist von drei Monaten ohne Quelle",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""

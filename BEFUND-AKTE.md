@@ -49,8 +49,8 @@ Datei: `content/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/ind
 | `53c3fde8e986e6560890` | luecke | 61 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Behauptung, dass Flughafen‑Mietstationen 15 %‑25 % teurer sind, wird von der Verbraucherzentrale nicht bestätigt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `89adecebaae75c147402` | luecke | 61 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Aussage, dass eine „Zero‑Excess“-Option die Kaution komplett auf 0 € senkt und dafür 5 €‑12 € pro Tag kostet, wird von der Verbraucherzentrale nicht belegt. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `a1a269b73a1b9c2dfc88` | luecke | 61 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Der Hinweis, dass eine Vollkasko ohne Selbstbeteiligung nur 3 €‑8 € pro Tag mehr kostet, fehlt in den Angaben der Verbraucherzentrale. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `05e3dbf0f37f5fb46154` | luecke | 1 T | Text unverändert seit dem Befund | Die Verbraucherzentrale rät zu einem Schutz ohne Selbstbeteiligung. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `d7d9a3388c4986ef49b9` | luecke | 1 T | Text unverändert seit dem Befund | Versichert ist nur, wer im Mietvertrag als Fahrer steht. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `05e3dbf0f37f5fb46154` | luecke | 0 T | Text unverändert seit dem Befund | Die Verbraucherzentrale rät zu einem Schutz ohne Selbstbeteiligung. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `d7d9a3388c4986ef49b9` | luecke | 0 T | Text unverändert seit dem Befund | Versichert ist nur, wer im Mietvertrag als Fahrer steht. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 86eddc83fca5e493c162 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -356,8 +356,8 @@ Datei: `content/posts/2026-10-09-energiekosten-senken-smarte-helfer-fuer-den-hau
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `4d0125136c5b940946e4` | luecke | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Lichtsteuerung: Bedarfssteuerung – 2 bis 5 % des Stromverbrauchs. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `1636b5a333581ca6dfa1` | praezision | 1 T | Text unverändert seit dem Befund | Aussage, sich ein Smart‑Home‑Gerät nach weniger als vier Jahren amortisiert, ohne Messgröße oder klare Annahmen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `e1eb9c061c729a86c8c5` | luecke | 1 T | Text unverändert seit dem Befund | Angabe, smarte Thermostate sparen 10 % bis 25 % der Heizkosten – fehlt belegbare Quelle. | – |
+| `1636b5a333581ca6dfa1` | praezision | 0 T | Text unverändert seit dem Befund | Aussage, sich ein Smart‑Home‑Gerät nach weniger als vier Jahren amortisiert, ohne Messgröße oder klare Annahmen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `e1eb9c061c729a86c8c5` | luecke | 0 T | Text unverändert seit dem Befund | Angabe, smarte Thermostate sparen 10 % bis 25 % der Heizkosten – fehlt belegbare Quelle. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 4d0125136c5b940946e4 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -373,10 +373,10 @@ Datei: `content/posts/2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigere
 |---|---|---|---|---|---|
 | `04ae33652c1c5eb4e2b8` | luecke | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein kurzer Check spart dir oft mehrere hundert Euro im Jahr. | – |
 | `9800545ae945ec280b34` | luecke | 47 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Wechsel ist für dich in der Regel komplett kostenlos als Beispielwert. | – |
-| `1f7545c4430047a6f432` | luecke | 1 T | Text unverändert seit dem Befund | Aussage, dass bei normalem Einkommen Gebühren fast Null seien, ohne Evidenz. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `29b0e5039988b1e64fe6` | luecke | 1 T | Text unverändert seit dem Befund | Behauptet, ein Kontowechsel sei in der Regel komplett kostenlos, ohne Beleg. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `d9d0bdc39f071b10aec3` | luecke | 1 T | Text unverändert seit dem Befund | Behauptet, ein kurzer Check spare mehrere hundert Euro im Jahr, ohne Quelle. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `deb99c077490b30d718d` | luecke | 1 T | Text unverändert seit dem Befund | Fehlt Hinweis auf den gesetzlichen Kontowechselservice und die Aufsicht (BaFin/EU‑Aufsichtsrahmen). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `1f7545c4430047a6f432` | luecke | 0 T | Text unverändert seit dem Befund | Aussage, dass bei normalem Einkommen Gebühren fast Null seien, ohne Evidenz. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `29b0e5039988b1e64fe6` | luecke | 0 T | Text unverändert seit dem Befund | Behauptet, ein Kontowechsel sei in der Regel komplett kostenlos, ohne Beleg. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `d9d0bdc39f071b10aec3` | luecke | 0 T | Text unverändert seit dem Befund | Behauptet, ein kurzer Check spare mehrere hundert Euro im Jahr, ohne Quelle. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `deb99c077490b30d718d` | luecke | 0 T | Text unverändert seit dem Befund | Fehlt Hinweis auf den gesetzlichen Kontowechselservice und die Aufsicht (BaFin/EU‑Aufsichtsrahmen). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 04ae33652c1c5eb4e2b8 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -909,10 +909,10 @@ Datei: `content/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `663ba4fc43042b66ff99` | luecke | 1 T | Text unverändert seit dem Befund | Saisonales Gemüse ist in der Haupterntezeit oft ca. 40 % – 60 % günstiger als außerhalb der Saison; das ist ein Rechenbeispiel. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `82055525fc0132246299` | luecke | 1 T | Text unverändert seit dem Befund | Entlüften – 5 min pro Heizkörper, spart bis zu 5 % des Verbrauchs; das ist ein Modellwert. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `9f6952efebf7d8c6ab2e` | luecke | 1 T | Text unverändert seit dem Befund | Nur bei Ablauf am 31. Dezember und einem Monat Kündigungsfrist ist der 30. November der reguläre Stichtag. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
-| `ab9c935f979b868d8841` | luecke | 1 T | Text unverändert seit dem Befund | Bei angenommenen 2.000 € verbrauchsabhängigen Heizkosten im Jahr entsprechen 8 % weniger Verbrauch 160 €. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `663ba4fc43042b66ff99` | luecke | 0 T | Text unverändert seit dem Befund | Saisonales Gemüse ist in der Haupterntezeit oft ca. 40 % – 60 % günstiger als außerhalb der Saison; das ist ein Rechenbeispiel. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `82055525fc0132246299` | luecke | 0 T | Text unverändert seit dem Befund | Entlüften – 5 min pro Heizkörper, spart bis zu 5 % des Verbrauchs; das ist ein Modellwert. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `9f6952efebf7d8c6ab2e` | luecke | 0 T | Text unverändert seit dem Befund | Nur bei Ablauf am 31. Dezember und einem Monat Kündigungsfrist ist der 30. November der reguläre Stichtag. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
+| `ab9c935f979b868d8841` | luecke | 0 T | Text unverändert seit dem Befund | Bei angenommenen 2.000 € verbrauchsabhängigen Heizkosten im Jahr entsprechen 8 % weniger Verbrauch 160 €. | [Quelle](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 663ba4fc43042b66ff99 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -927,11 +927,11 @@ Datei: `content/posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wis
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `04475d72b6e87813b890` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Aktivierungsgebühr von 4,95 € angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `3b5b2135f91cdcc02949` | luecke | 1 T | Text unverändert seit dem Befund | Fehlende Belegangabe für die Aussage, dass eine Barauszahlung in der Regel nicht vorgesehen ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
-| `3f246c74c41dc0111081` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die gesetzliche Verjährungsfrist von drei Jahren für Gutscheine angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `9ecc1b160748ea851a9c` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass Gutscheininhaber im Insolvenzfall ganz hinten stehen, angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
-| `e479cdbd9c8e81a8f025` | luecke | 1 T | Text unverändert seit dem Befund | Fehlende Belegangabe für die behauptete monatliche Servicegebühr bei Inaktivität. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `04475d72b6e87813b890` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Aktivierungsgebühr von 4,95 € angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `3b5b2135f91cdcc02949` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Belegangabe für die Aussage, dass eine Barauszahlung in der Regel nicht vorgesehen ist. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `3f246c74c41dc0111081` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die gesetzliche Verjährungsfrist von drei Jahren für Gutscheine angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `9ecc1b160748ea851a9c` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Behauptung, dass Gutscheininhaber im Insolvenzfall ganz hinten stehen, angegeben. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
+| `e479cdbd9c8e81a8f025` | luecke | 0 T | Text unverändert seit dem Befund | Fehlende Belegangabe für die behauptete monatliche Servicegebühr bei Inaktivität. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 04475d72b6e87813b890 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -953,7 +953,7 @@ Seite: `versicherungen`
 | `c2de49121dea2b8b7cc6` | luecke | 61 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Empfehlung einer Mindestdeckungssumme von 50 Millionen Euro für Personen‑, Sach‑ und Vermögensschäden in der Privathaftpflicht wird nicht durch eine Quelle belegt. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 | `de9bc512fad04e99c1da` | praezision | 61 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Aussage, dass Elementarschäden bei Wohn‑ und Hausratversicherung „unverzichtbar“ seien, ist ein unqualifiziertes Superlativ ohne messbare Grundlage. | – |
 | `e7ab68c9e3b2f443c904` | luecke | 61 T | Altbestand ohne Fassungs-Hash – am heutigen Text prüfen | Die Behauptung, dass ein Kfz‑Wechsel zum 30. November jährlich 100 – 300 € spart, fehlt jede belegbare Marktinformation. | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
-| `9da741aab8f9f9f8d522` | luecke | 1 T | Text unverändert seit dem Befund | Kündigungsfrist von drei Monaten ohne Quelle | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
+| `9da741aab8f9f9f8d522` | luecke | 0 T | Text unverändert seit dem Befund | Kündigungsfrist von drei Monaten ohne Quelle | [Quelle](https://www.gdv.de/gdv/medien/medieninformationen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30d1471b67c834cdaf78 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1574,7 +1574,7 @@ Seite: `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen`
 | `5a80aa736af64379ecc4` | luecke | 7 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle belegt, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft zu attraktiven Zinsen führt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `ba39aa4b49607fc9bec3` | luecke | 5 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, fehlt jede Datenbasis. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `87bcf99dfc90fe1278ea` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Behauptung, dass ein regelmäßiger Tagesgeld‑Vergleich dauerhaft attraktive Zinsen liefert, ist nicht quantifiziert und unbelegt. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
-| `a3ccd6618613977db01d` | luecke | 1 T | Text unverändert seit dem Befund | Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `a3ccd6618613977db01d` | luecke | 0 T | Text unverändert seit dem Befund | Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3c35128816b9d6f7bde2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1619,9 +1619,9 @@ Seite: `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt`
 | `e5178dca2dfc0cc6a9ee` | luecke | 7 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Angabe, dass ein guter Schutz drei bis sechs volle Monatsausgaben umfassen soll. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
 | `56f2dbe6ea670a69b4fa` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Empfehlung, dass ein Notgroschen drei bis sechs volle Monatsausgaben betragen soll. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
 | `ed6e28ac0a392513c654` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle für die Aussage, dass ein Tagesgeldkonto die beste Wahl für den Notgroschen sei. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
-| `a244dde9f0211122e1d6` | praezision | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Tagesgeldkonto ist hier die beste Wahl. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `c6bf453bccf82072c610` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein voller Puffer schützt dich vor neuen Schulden. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
-| `dc48cd7fb278c1394649` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen sind oft hoch; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `a244dde9f0211122e1d6` | praezision | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Tagesgeldkonto ist hier die beste Wahl. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `c6bf453bccf82072c610` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein voller Puffer schützt dich vor neuen Schulden. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `dc48cd7fb278c1394649` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen sind oft hoch; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 17bcdecab3df3df6d4e6 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2004,9 +2004,9 @@ Seite: `2026-12-18-finanzielle-freiheit`
 | `b0d19be31d5cc34b0dc4` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Prozentangabe von zehn % Sparquote fehlt jede Quelle oder Modellkennzeichnung. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 | `d4a9b1f0f3d6a2f56708` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Tagesgeldkonto ist der beste Ort; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 | `fb097ff30d88f025804a` | praezision | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Superlativ „bester Ort“ für Tagesgeldkonto ohne messbare Daten oder Vergleichsgrundlage. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `8856161b7cfa1ccdc727` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. | – |
-| `8d9bfb51f3f1bc0420d3` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
-| `ffed18d084ad3f7192dd` | luecke | 1 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Achte bei der Wahl des Kontos auf die Einlagensicherung – es fehlt ein Hinweis auf den gesetzlichen Rahmen (Einlagensicherungsfonds, BaFin). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
+| `8856161b7cfa1ccdc727` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. | – |
+| `8d9bfb51f3f1bc0420d3` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
+| `ffed18d084ad3f7192dd` | luecke | 0 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Achte bei der Wahl des Kontos auf die Einlagensicherung – es fehlt ein Hinweis auf den gesetzlichen Rahmen (Einlagensicherungsfonds, BaFin). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9243b41c48d1048ff7ad --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2070,8 +2070,8 @@ Seite: `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug`
 | `848c097e9ab13629c832` | luecke | 2 T | Text unverändert seit dem Befund | Angabe der EU‑Einlagensicherung von 100.000 € ohne Quelle | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/eurosystem-veroeffentlicht-positionspapier-mit-konkreten-vorschlaegen-zur-bevorstehenden-reform-des-eu-aufsichtsrahmens-945100) |
 | `a426c93357bd96c7b2a1` | luecke | 2 T | Text unverändert seit dem Befund | Behauptung, Girokonto habe keine Verzinsung und sei deshalb ungeeignet | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `b5fe8d5a597c4c2e0a0b` | luecke | 2 T | Text unverändert seit dem Befund | Angabe des Sparer‑Pauschbetrags von 1.000 € (Stand 2024/2025/2026) ohne Quelle | [Quelle](https://www.bundesbank.de/en/press/press-releases/announcement-of-the-basic-rate-of-interest-as-of-1-january-2027-adjustment-to-2-02--1019712) |
-| `6dc9b7eb170fe8eb8f7c` | luecke | 1 T | Text unverändert seit dem Befund | Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `77fa6962027d9dd1776b` | luecke | 1 T | Text unverändert seit dem Befund | Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `6dc9b7eb170fe8eb8f7c` | luecke | 0 T | Text unverändert seit dem Befund | Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `77fa6962027d9dd1776b` | luecke | 0 T | Text unverändert seit dem Befund | Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8ec3a1fd5ce57398bcd7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2632,8 +2632,8 @@ Seite: `2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub`
 | `af3ee3a3128d79c2a00c` | luecke | 2 T | Text unverändert seit dem Befund | Wenn du konsequent drei Tage pro Woche auf kleine Spontankäufe von je 10 € verzichtest, sparst du im Monat 120 € (Modellrechnung). Auf das Jahr gerechnet sind das 1.440 € (Modellrechnung). | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `c4c73dc7d243a721abe9` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für die angenommene monatliche Ersparnis von 120 € durch No‑Spend‑Tage angegeben. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `f7cb9c9eeacd16696172` | praezision | 2 T | Text unverändert seit dem Befund | Leistungsversprechen ohne Mechanismus: „Ein Wechsel dauert heute oft nur wenige Minuten …“ | – |
-| `82fb41c70de68ce8d4ab` | luecke | 1 T | Text unverändert seit dem Befund | Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `e2803b338e7fe105f250` | praezision | 1 T | Text unverändert seit dem Befund | Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `82fb41c70de68ce8d4ab` | luecke | 0 T | Text unverändert seit dem Befund | Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `e2803b338e7fe105f250` | praezision | 0 T | Text unverändert seit dem Befund | Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 06d0ac273f32c241021d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2693,8 +2693,8 @@ Seite: `2026-10-26-gastarife-vergleichen-vor-dem-herbst`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `9722352fd50346b6dcef` | luecke | 1 T | Text unverändert seit dem Befund | Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `ebe0d7200afe364045c1` | luecke | 1 T | Text unverändert seit dem Befund | Die Behörde beaufsichtigt den Gasmarkt und legt die Regeln für den Wechsel fest. Die Preise für Haushalte genehmigt sie nicht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `9722352fd50346b6dcef` | luecke | 0 T | Text unverändert seit dem Befund | Beim Strom ist der technische Wechsel seit dem 6. Juni 2025 an Werktagen binnen 24 Stunden möglich (Q2). | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `ebe0d7200afe364045c1` | luecke | 0 T | Text unverändert seit dem Befund | Die Behörde beaufsichtigt den Gasmarkt und legt die Regeln für den Wechsel fest. Die Preise für Haushalte genehmigt sie nicht. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 9722352fd50346b6dcef --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2707,11 +2707,11 @@ Seite: `2026-12-28-handyvertrag-kuendigen-so-kommst-du-aus-der-vertragsverlaenge
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `19211b0974032436c2b1` | veraltet | 1 T | Text unverändert seit dem Befund | Eine Kündigung per E‑Mail ist rechtlich nicht zulässig; das Gesetz verlangt Schriftform. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `949b1d9e49be3e3c8d7c` | luecke | 1 T | Text unverändert seit dem Befund | Kein Hinweis auf die gesetzliche Grundlage des Sonderkündigungsrechts bei Preiserhöhung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `98f2a4305e502634053b` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle angegeben, die die allgemeine Angabe einer drei‑Wochen‑Frist belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `da5708e408c4f6ae4c7f` | praezision | 1 T | Text unverändert seit dem Befund | Pauschale Aussage, dass die meisten Verträge sich automatisch um 12 Monate verlängern, ohne Datenbasis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `fc30ba441081323295a6` | veraltet | 1 T | Text unverändert seit dem Befund | Die gesetzliche Kündigungsfrist für Mobilfunkverträge beträgt drei Monate, nicht drei Wochen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `19211b0974032436c2b1` | veraltet | 0 T | Text unverändert seit dem Befund | Eine Kündigung per E‑Mail ist rechtlich nicht zulässig; das Gesetz verlangt Schriftform. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `949b1d9e49be3e3c8d7c` | luecke | 0 T | Text unverändert seit dem Befund | Kein Hinweis auf die gesetzliche Grundlage des Sonderkündigungsrechts bei Preiserhöhung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `98f2a4305e502634053b` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle angegeben, die die allgemeine Angabe einer drei‑Wochen‑Frist belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `da5708e408c4f6ae4c7f` | praezision | 0 T | Text unverändert seit dem Befund | Pauschale Aussage, dass die meisten Verträge sich automatisch um 12 Monate verlängern, ohne Datenbasis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `fc30ba441081323295a6` | veraltet | 0 T | Text unverändert seit dem Befund | Die gesetzliche Kündigungsfrist für Mobilfunkverträge beträgt drei Monate, nicht drei Wochen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 19211b0974032436c2b1 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
