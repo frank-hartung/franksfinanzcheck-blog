@@ -1,5 +1,5 @@
-generated_at: '2026-12-29T11:39:10Z'
-day: '2026-12-29'
+generated_at: '2026-12-30T11:15:03Z'
+day: '2026-12-30'
 mode: deterministic
 teams:
   trending:
@@ -251,54 +251,54 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: Heizperiode vorbereiten im Spätsommer
+  - topic: 'Dispozinsen legal vermeiden: Die 3 besten Girokonten für den Kontowechsel'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Dispozinsen legal vermeiden: Die 3 besten Girokonten für den Kontowechsel'
+    score: 0.55
+    keywords:
+    - Girokonto Dispozins Vergleich
+    - Kontoführungsgebühren zurückfordern
+    - Kontowechsel Prämie
+    - Bestes Girokonto 2026
+  - topic: Günstige Gasanbieter für den Haushalt finden
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Heizperiode vorbereiten im Spätsommer
+    source: topics:Günstige Gasanbieter für den Haushalt finden
     score: 0.55
     keywords:
-    - Heizperiode vorbereiten im Spätsommer
-    - Gasrechnung senken
-    - Heizkosten sparen
-    - Herbst Vorbereitung
-    - Heizung prüfen
-  - topic: 'Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten was?'
-    pillar: internet-dsl
-    signal: niche_hook
-    source: 'topics:Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten
-      was?'
-    score: 0.55
-    keywords:
-    - Internetflat
-    - Hohe Geschwindigkeit
-    - Anbietervergleich
-  - topic: 'Kfz-Versicherung wechseln zum 1. Januar: Diese Fristen gelten'
+    - Gasanbieter
+    - Günstige Anbieter
+    - Haushalt
+  - topic: 'Rückstufung nach Unfall: Wann sich der Schadenrückkauf wirklich lohnt'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Kfz-Versicherung wechseln zum 1. Januar: Diese Fristen gelten'
+    source: 'topics:Rückstufung nach Unfall: Wann sich der Schadenrückkauf wirklich
+      lohnt'
     score: 0.55
     keywords:
-    - Kfz Versicherung Wechselsaison
-    - Kfz Versicherung kündigen Frist
-    - Kfz Versicherung wechseln Januar
-  - topic: 'Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    - Schadenrückkauf Kfz
+    - Rückstufung verhindern
+    - Schaden selbst zahlen oder Versicherung
+    - Rabattschutz sinnvoll
+  - topic: Urlaubskasse clever aufbessern
+    pillar: mietwagen
+    signal: niche_hook
+    source: topics:Urlaubskasse clever aufbessern
+    score: 0.55
+    keywords:
+    - Urlaub sparen
+    - Reisebudget Tipps
+    - Günstig reisen
+  - topic: Versicherungen für dein Fahrzeug und dich
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    source: topics:Versicherungen für dein Fahrzeug und dich
     score: 0.55
     keywords:
-    - Krankenzusatz
-    - Versicherung
-    - Zahnzusatz
-  - topic: 'Photovoltaik: Lohnt sich eine Solaranlage 2026?'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Photovoltaik: Lohnt sich eine Solaranlage 2026?'
-    score: 0.55
-    keywords:
-    - Photovoltaik
-    - Solaranlage Kosten
-    - Strom selbst erzeugen
+    - Versicherungen
+    - Fahrzeug
+    - Schutz
   - topic: Wie du mit einem Budget-App deine Ausgaben kontrollieren kannst
     pillar: frugalismus
     signal: niche_hook
