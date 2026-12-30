@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-29T16:05:52.253318+02:00",
+ "stand": "2026-12-30T15:18:03.087172+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Existenzgründer Versicherung",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -133,6 +123,16 @@
   },
   {
    "anfrage": "Finanzierung",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Fitnessstudio kündigen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
