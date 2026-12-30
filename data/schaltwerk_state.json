@@ -71,7 +71,6 @@
     "standby-erinnerung::standby:reddit": "2026-11-19T19:38:11+01:00",
     "standby-erinnerung::standby:telegram": "2026-11-19T19:38:11+01:00",
     "standby-erinnerung::standby:threads": "2026-11-19T02:27:29+01:00",
-    "stiller-kanal::stille:mastodon:2026-11-15": "2026-11-15T16:51:11+01:00",
     "stiller-kanal::stille:mastodon:2026-11-22": "2026-11-22T23:27:00+01:00",
     "stiller-kanal::stille:mastodon:2026-11-30": "2026-11-30T05:08:01+01:00",
     "stiller-kanal::stille:mastodon:2026-12-06": "2026-12-06T21:22:20+01:00",
@@ -92,6 +91,7 @@
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/finanzen/inflation-interview-bundesbankpraesident-nagel-100.html": "2026-11-18T11:39:37+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html": "2026-12-17T17:28:50+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html": "2026-12-02T05:56:51+01:00",
+    "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html": "2026-12-30T17:56:43+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/stahlgipfel-klimawandel-produktion-100.html": "2026-11-16T19:23:28+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/tarifabschluss-metall-elektroindustrie-100.html": "2026-11-27T01:31:30+01:00",
     "verbraucher-nachrichten::rss:https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html": "2026-12-02T05:56:51+01:00",
@@ -113,7 +113,7 @@
     "reach-signale-kuratieren": "2026-12-28T22:05:52+01:00",
     "standby-erinnerung": "2026-11-19T19:38:11+01:00",
     "stiller-kanal": "2026-12-28T11:18:37+01:00",
-    "verbraucher-nachrichten": "2026-12-29T13:20:47+01:00",
+    "verbraucher-nachrichten": "2026-12-30T17:56:43+01:00",
     "wochenbericht": "2026-12-27T19:00:07+01:00"
   },
   "marker": {
@@ -258,7 +258,8 @@
       "2026-12-17": 2,
       "2026-12-20": 1,
       "2026-12-28": 1,
-      "2026-12-29": 1
+      "2026-12-29": 1,
+      "2026-12-30": 1
     },
     "wochenbericht": {
       "2026-12-27": 1

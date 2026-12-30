@@ -9,6 +9,13 @@
 # ============================================================
 version: 1
 vorschlaege:
+- titel: 'Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?'
+  url: https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html
+  quelle: Tagesschau Wirtschaft (RSS)
+  erfasst: '2026-12-30T17:56:43'
+  brief: ''
+  status: offen
+  notiz: RSS-Trigger des Schaltwerks – Quellenprüfung erforderlich.
 - titel: 'Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed'
   url: https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html
   quelle: Tagesschau Wirtschaft (RSS)
@@ -618,4 +625,4 @@ vorschlaege:
   brief: 2026-09-28-internet-recherche.json
   status: offen
   notiz: Automatisch erfasst aus 2026-09-28-internet-recherche.json – Quellenprüfung erforderlich.
-zuletzt_ergaenzt: '2026-12-29T13:20:47'
+zuletzt_ergaenzt: '2026-12-30T17:56:43'
