@@ -2161,6 +2161,22 @@ history:
     #Gasrechnung #Heizkosten #GasabschlagBerechnen #GasAbschlagSenken'
   ref: '117875370951734918'
   ai: false
+- posted_at: '2026-12-30T21:18:19.898235+01:00'
+  channel: mastodon
+  slug: 2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss
+  title: 'Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich'
+  angle: nutzen
+  url: https://mastodon.social/@FranksFinanzcheck/117877106526006125
+  ok: true
+  text: '💶 Preiswert surfen: So findest du den optimalen DSL‑Anschluss
+
+    Prüfe zuerst, welche Anschlüsse an deiner Adresse verfügbar sind.
+
+    https://franksfinanzcheck.de/posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+    #WLAN #Internet #DSL #Handytarif'
+  ref: '117877106526006125'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2186,4 +2202,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-30T13:57:01.278399+01:00'
+updated_at: '2026-12-30T21:18:24.752827+01:00'

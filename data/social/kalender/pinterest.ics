@@ -8,24 +8,38 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:pinterest:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-30@fr
  anksfinanzcheck.de
-DTSTAMP:20261230T125707Z
+DTSTAMP:20261230T201827Z
 DTSTART:20261230T201500Z
 DTEND:20261230T203000Z
 SUMMARY:Pinterest: DSL-Wechselbonus sichern: So sparst du beim Interne
  tvertrag (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sich
- ern/
+DESCRIPTION:Status: Standby (Zugang fehlt)\nWinkel: nutzen\nKanal: Pin
+ terest\nArtikel: https://franksfinanzcheck.de/posts/2026-08-10-dsl-we
+ chselbonus-sichern/
 URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
  hern/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:pinterest:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
- utzen:2026-12-31@franksfinanzcheck.de
-DTSTAMP:20261230T125707Z
+UID:pinterest:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
+ ntie-gas:nutzen:2026-12-31@franksfinanzcheck.de
+DTSTAMP:20261230T201827Z
 DTSTART:20261231T091500Z
 DTEND:20261231T093000Z
+SUMMARY:Pinterest: Sicher heizen: Welche Kosten sind geschützt (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
+ : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
+ etzt-dich-eine-preisgarantie-gas/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
+ uetzt-dich-eine-preisgarantie-gas/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:pinterest:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:n
+ utzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20261230T201827Z
+DTSTART:20270102T091500Z
+DTEND:20270102T093000Z
 SUMMARY:Pinterest: Geld abheben im Ausland: Wo die Gebühren wirklich e
  ntstehen (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
@@ -36,38 +50,24 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:pinterest:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgara
- ntie-gas:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261230T125707Z
-DTSTART:20270102T091500Z
-DTEND:20270102T093000Z
-SUMMARY:Pinterest: Sicher heizen: Welche Kosten sind geschützt (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schu
- etzt-dich-eine-preisgarantie-gas/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
- uetzt-dich-eine-preisgarantie-gas/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:pinterest:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto
- -ohne-gebuehren:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261230T125707Z
+UID:pinterest:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
+ nbieterwechsel:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20261230T201827Z
 DTSTART:20270103T091500Z
 DTEND:20270103T093000Z
-SUMMARY:Pinterest: Kostenloses Girokonto: Ein Konto ohne Gebühren find
- en (nutzen)
+SUMMARY:Pinterest: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
+ ektivpreis (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokonto
- -so-findest-du-ein-konto-ohne-gebuehren/
-URL:https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokont
- o-so-findest-du-ein-konto-ohne-gebuehren/
+ : https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln
+ -praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstig
  e-tarife-fuer-2026:nutzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261230T125707Z
+DTSTAMP:20261230T201827Z
 DTSTART:20270105T091500Z
 DTEND:20270105T093000Z
 SUMMARY:Pinterest: Preisgarantie Gas: So sicherst du günstige Tarife (
@@ -80,24 +80,24 @@ URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:pinterest:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-a
- nbieterwechsel:nutzen:2027-01-07@franksfinanzcheck.de
-DTSTAMP:20261230T125707Z
+UID:pinterest:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
+ an:nutzen:2027-01-07@franksfinanzcheck.de
+DTSTAMP:20261230T201827Z
 DTSTART:20270107T091500Z
 DTEND:20270107T093000Z
-SUMMARY:Pinterest: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Eff
- ektivpreis (nutzen)
+SUMMARY:Pinterest: Abos und Verträge: Der stille Posten im Haushaltspl
+ an (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln
- -praxis-tipps-fuer-den-anbieterwechsel/
-URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
- n-praxis-tipps-fuer-den-anbieterwechsel/
+ : https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-st
+ iller-posten-haushaltsplan/
+URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
+ tiller-posten-haushaltsplan/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-verm
  eiden:nutzen:2027-01-09@franksfinanzcheck.de
-DTSTAMP:20261230T125707Z
+DTSTAMP:20261230T201827Z
 DTSTART:20270109T091500Z
 DTEND:20270109T093000Z
 SUMMARY:Pinterest: Gasrechnung senken: Welche Fehler lassen sich vor (
@@ -110,24 +110,24 @@ URL:https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-f
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:pinterest:2026-08-17-abos-und-vertraege-stiller-posten-haushaltspl
- an:nutzen:2027-01-10@franksfinanzcheck.de
-DTSTAMP:20261230T125707Z
+UID:pinterest:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto
+ -ohne-gebuehren:nutzen:2027-01-10@franksfinanzcheck.de
+DTSTAMP:20261230T201827Z
 DTSTART:20270110T091500Z
 DTEND:20270110T093000Z
-SUMMARY:Pinterest: Abos und Verträge: Der stille Posten im Haushaltspl
- an (nutzen)
+SUMMARY:Pinterest: Kostenloses Girokonto: Ein Konto ohne Gebühren find
+ en (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Pinterest\nArtikel
- : https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-st
- iller-posten-haushaltsplan/
-URL:https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-s
- tiller-posten-haushaltsplan/
+ : https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokonto
+ -so-findest-du-ein-konto-ohne-gebuehren/
+URL:https://franksfinanzcheck.de/posts/2026-08-17-kostenloses-girokont
+ o-so-findest-du-ein-konto-ohne-gebuehren/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:pinterest:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-inte
  rnet:nutzen:2027-01-12@franksfinanzcheck.de
-DTSTAMP:20261230T125707Z
+DTSTAMP:20261230T201827Z
 DTSTART:20270112T091500Z
 DTEND:20270112T093000Z
 SUMMARY:Pinterest: DSL-Vergleich: So findest du den günstigsten Intern

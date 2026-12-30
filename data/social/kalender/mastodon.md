@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 30.12.2026 13:57 (Europe/Berlin)  
+> Automatisch aktualisiert: 30.12.2026 21:18 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -45,6 +45,7 @@
 
 ## Zuletzt veröffentlicht
 
+- ✅ 30.12.2026 21:18 · Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich → https://mastodon.social/@FranksFinanzcheck/117877106526006125
 - ✅ 30.12.2026 13:56 · Gasabschlag berechnen: So prüfst du den monatlichen Betrag → https://mastodon.social/@FranksFinanzcheck/117875370951734918
 - ✅ 28.12.2026 15:32 · Last Minute Urlaub: So findest du echte Reiseschnäppchen → https://mastodon.social/@FranksFinanzcheck/117864421589083848
 - ✅ 28.12.2026 11:18 · WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich? → https://mastodon.social/@FranksFinanzcheck/117863424000071674
@@ -54,7 +55,6 @@
 - ✅ 23.12.2026 13:27 · Finanzieller Puffer: Der Rechenweg in fünf Minuten → https://mastodon.social/@FranksFinanzcheck/117835620355071926
 - ✅ 21.12.2026 14:13 · 50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum → https://mastodon.social/@FranksFinanzcheck/117824474849347306
 - ✅ 20.12.2026 20:59 · Heizkosten senken: Raumtemperatur, Lüften, Heizkörper → https://mastodon.social/@FranksFinanzcheck/117820410949295649
-- ✅ 18.12.2026 19:11 · DSL-Tarif für dein Zuhause: Das passende Angebot finden → https://mastodon.social/@FranksFinanzcheck/117808660876487411
 
 ## Zurückgestellt (Autopilot hat blockiert)
 
