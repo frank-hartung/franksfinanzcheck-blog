@@ -52,7 +52,7 @@ Dann entscheidest du, was du behalten und was du anpassen willst.
 
 **Das Wichtigste in Kürze**
 
-- Finanzielle Freiheit bedeutet mehr Wahlmöglichkeiten.
+- [Finanzielle Freiheit](../../posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps/) bedeutet mehr Wahlmöglichkeiten.
 - Ein ehrlicher Überblick schlägt einen strengen Sparplan.
 - Rücklagen bilden, [Verträge prüfen](../../posts/2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan/) und Ziele klar definieren.
 
@@ -103,7 +103,7 @@ Die Verbraucherzentrale rät, regelmäßige Kosten zu sichten und veränderliche
 Eine Rücklage schützt dich davor, jede Überraschung sofort über einen Kredit zu lösen.  
 Lege sie getrennt vom Alltagskonto ab, damit du ihren Zweck erkennst.  
 
-Die Verbraucherzentrale nennt zwei bis drei Netto‑Monatsgehälter als Orientierung für einen Notgroschen. Das ist ein Richtwert, kein Gesetz. Weitere Infos findest du in der [Einordnung der Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/effektiv-sparen-auch-mit-kleinem-budget-87610).  
+Die Verbraucherzentrale nennt zwei bis drei Netto‑Monatsgehälter als Orientierung für einen [Notgroschen](../../posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/). Das ist ein Richtwert, kein Gesetz. Weitere Infos findest du in der [Einordnung der Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/effektiv-sparen-auch-mit-kleinem-budget-87610).  
 
 Bestimme, wann du die Rücklage nutzen willst – zum Beispiel für eine notwendige Reparatur.  
 Spontane Käufe gehören nicht dazu.  
