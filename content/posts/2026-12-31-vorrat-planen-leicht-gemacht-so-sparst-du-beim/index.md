@@ -31,8 +31,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: b0106ee2a30f22cd07cc4f5d908a51c24470e313471fa9075eb2bf98aef8dfc2
-    geprueft_am: 2026-12-30
+    sha256: 259ce306d096b62f58f3698f105023f6f427a9ff729366faa022e8b7316004af
+    geprueft_am: 2026-12-31
 faktencheck: 2026-11-17
 faktenfrische_aliases:
   - "2026-11-17-vorrat-planen-leicht-gemacht-so-sparst-du-beim"

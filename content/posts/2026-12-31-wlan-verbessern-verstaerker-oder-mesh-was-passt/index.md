@@ -22,15 +22,15 @@ redaktionelle_pruefung:
 
 inspiration: "WLAN-Verstärker vs. Mesh-WLAN: Was brauchst du wirklich?"
 cover:
-  image: "images/covers/2026-12-30-wlan-verbessern-verstaerker-oder-mesh-was-passt.jpg"
+  image: "images/covers/2026-12-31-wlan-verbessern-verstaerker-oder-mesh-was-passt.jpg"
   alt: "WLAN verbessern: Verstärker oder Mesh – was passt?"
   caption: "Tipp von FranksFinanzcheck"
   ki_pruefung:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: f3c74420e6b85e8d76aebbe926bbff84bed838d358c5fee75937669d98c967bc
-    geprueft_am: 2026-12-30
+    sha256: 37ce1bebcc3d2eec6d4d11ac2f8302d3da6566e5927edbeecb872fb1109c8976
+    geprueft_am: 2026-12-31
 faktenfrische_aliases:
   - "2026-11-24-wlan-verbessern-verstaerker-oder-mesh-was-passt"
   - "2026-11-25-wlan-verbessern-verstaerker-oder-mesh-was-passt"
