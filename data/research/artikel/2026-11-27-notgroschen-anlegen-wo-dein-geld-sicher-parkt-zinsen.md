@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen/index.md`
@@ -29,10 +29,9 @@
 
 Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Die Liquidität ist entscheidend: Du musst innerhalb von 24 Stunden auf den vollen Betrag zugreifen können; das ist ein Modellwert.
-- **luecke** – Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen; das ist ein Modellwert.
-- **luecke** – Innerhalb der Europäischen Union sind Guthaben bis zu 100.000 € pro Bank und Person gesetzlich geschützt; das ist ein Rechenbeispiel.
-- **luecke** – Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt.
+- **luecke** – Keine Quelle belegt, dass das Geld innerhalb von 24 Stunden verfügbar ist. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Keine Quelle für die Empfehlung, drei bis sechs Netto‑Monatsgehälter zu sparen. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Keine Quelle, die die EU‑Einlagensicherung von 100.000 € pro Kunde bestätigt. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
 
 ## Offene GEO-Punkte
 

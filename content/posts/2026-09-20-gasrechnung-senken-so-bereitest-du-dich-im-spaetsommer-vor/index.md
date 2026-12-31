@@ -37,7 +37,7 @@ quellen:
     url: "https://www.bdew.de/service/daten-und-grafiken/bdew-gaspreisanalyse/"
     herausgeber: "BDEW Bundesverband der Energie- und Wasserwirtschaft"
     datum: "2026-08-24"
-faktencheck: 2026-12-02
+faktencheck: 2026-12-31
 ---
 
 Auf der Gasrechnung stehen drei verschiedene Größen: der am Zähler gemessene Verbrauch. Daneben stehen die abgerechneten Kilowattstunden und die bereits gezahlten Abschläge. Prüfe sie in dieser Reihenfolge.

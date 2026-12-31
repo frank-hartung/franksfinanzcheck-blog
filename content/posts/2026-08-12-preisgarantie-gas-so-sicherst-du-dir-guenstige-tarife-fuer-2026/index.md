@@ -40,7 +40,7 @@ quellen:
   - titel: "Referenzseite Bundesnetzagentur – Energie"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-12-02
+faktencheck: 2026-12-31
 ---
 
 Ein Tarifportal findet in Sekunden hunderte Gastarife. Danach kommt die echte Arbeit: Filter zurücksetzen, Bonus ausblenden und schauen, ob [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) und Laufzeit zueinander passen.

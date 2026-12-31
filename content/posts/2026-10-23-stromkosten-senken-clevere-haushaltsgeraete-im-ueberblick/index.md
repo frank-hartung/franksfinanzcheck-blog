@@ -40,7 +40,7 @@ quellen:
     titel: "Bundesnetzagentur - Energie"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-11-17
+faktencheck: 2026-12-31
 kurzantwort: "Ein niedrigerer Geräteverbrauch kann die laufenden Stromkosten senken. Ob sich ein Austausch für dein Budget lohnt, hängt auch von Kaufpreis, tatsächlichem Verbrauch und Nutzungsdauer ab. Die Beispielrechnung zeigt, wie du die mögliche Stromkostendifferenz überschlägst."
 ---
 

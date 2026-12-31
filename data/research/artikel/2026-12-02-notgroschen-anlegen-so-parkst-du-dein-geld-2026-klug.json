@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug",
   "titel": "Notgroschen anlegen: So parkst du dein Geld 2026 klug",
-  "erzeugt": "2026-12-30 12:13 UTC",
+  "erzeugt": "2026-12-31 12:41 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
     "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-12",
+    "frist": "2027-02-13",
     "restlaufzeit": 44
   },
   "geo": {
@@ -46,31 +46,25 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person.",
-      "stelle": "Du hast jedoch einen Sparer-Pauschbetrag von 1.000 € pro Person (Stand 2024/2025/2026); das ist eine Modellannahme.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Angabe, dass Einlagen bis 100.000 € gesetzlich geschützt sind.",
-      "stelle": "Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel.",
-      "beleg": ""
-    },
-    {
-      "typ": "praezision",
-      "text": "Pauschale Aussage, dass Tagesgeldkonten keine Kündigungsfristen haben, ist nicht belegt und kann irreführend sein.",
-      "stelle": "Es gibt keine Kündigungsfristen.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Behauptung, dass Girokonten keine Zinsen bieten und deshalb ungeeignet sind.",
+      "text": "Keine Quelle, dass Girokonten keine Zinsen bieten.",
       "stelle": "Das Girokonto ist aufgrund fehlender Verzinsung der falsche Ort für die dauerhafte Parkposition; das ist ein Modellwert.",
-      "beleg": ""
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die genannte Tagesgeld‑Zinshöhe von 3,5 % p.a.",
+      "stelle": "Ein attraktives Tagesgeldkonto bietet 3,5 % Zinsen pro Jahr.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle für die EU‑Einlagensicherung von 100.000 € pro Person und Bank.",
+      "stelle": "Innerhalb der EU sind Guthaben bis 100.000 € pro Person und Bank gesetzlich geschützt; das ist ein Rechenbeispiel.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
     }
   ],
   "fehler": [],
   "fassung_sha256": "98872fd8d226eeaa0ff78962c19906db514197c74b4993a39c4b94453cb850a3",
   "text_sha256": "e8d6da7b57ca1fccf815ed549e95887dfb4869f7acab70da16a234d1248be356",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

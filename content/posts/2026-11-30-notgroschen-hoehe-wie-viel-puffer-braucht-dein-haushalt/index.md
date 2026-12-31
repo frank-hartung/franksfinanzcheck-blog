@@ -50,7 +50,7 @@ quellen:
     titel: "Referenzseite bundesbank.de"
     url: "https://www.bundesbank.de/de/presse/pressenotizen"
     herausgeber: "Deutsche Bundesbank"
-faktencheck: 2026-12-30
+faktencheck: 2026-12-31
 ---
 
 Notgroschen höhe im Check: Stell dir vor, deine [Waschmaschine](../../posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/) geht am Montag kaputt. Am Dienstag macht der Auspuff deines Autos laute Geräusche. Solche Momente kosten Nerven und viel Geld. Ohne einen Plan nutzt du nun den Dispo, der häufig teuer ist; das ist ein Modellwert.

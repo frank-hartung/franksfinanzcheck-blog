@@ -1,11 +1,11 @@
 # Faktenfrische: E-Auto laden: So senkst du deine Stromkosten
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-16-e-auto-laden-so-senkst-du-deine-stromkosten/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** E-Auto Ladekosten, Stromtarif E-Auto, Wallbox sparen, E-Auto laden, E Auto laden, E-Auto, Stromkosten, Strompreis, Gaspreis, Energie, Heizkosten, Photovoltaik
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -36,7 +36,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 

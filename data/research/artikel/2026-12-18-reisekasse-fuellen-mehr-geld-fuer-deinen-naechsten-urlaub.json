@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub",
   "titel": "Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub",
-  "erzeugt": "2026-12-30 12:13 UTC",
+  "erzeugt": "2026-12-31 12:41 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 1 Tagen (Intervall 30 Tage)",
     "alter_tage": 1,
     "intervall": 30,
-    "frist": "2027-01-28",
+    "frist": "2027-01-29",
     "restlaufzeit": 29
   },
   "geo": {
@@ -85,21 +85,21 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die genannte Einsparung von 300 € jährlich durch Prüfung von Strom-, Gas- und Internetverträgen.",
+      "text": "Keine Quelle für die behauptete Ersparnis von 300 € jährlich durch Strom‑, Gas‑ und Internet‑Check",
       "stelle": "Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung).",
       "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Angabe, dass durch Anbieterwechsel 100‑200 € pro Jahr eingespart werden können.",
-      "stelle": "Dabei lassen sich so oft 100 bis 200 € pro Jahr einsparen (Modellrechnung).",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "text": "Keine Daten zu 5 % Cashback‑Rate bei 200 € Einkauf",
+      "stelle": "Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).",
+      "beleg": ""
     },
     {
-      "typ": "praezision",
-      "text": "Die Aussage, dass ein separates Urlaubskonto das Ausgeben des gesparten Geldes verhindert, ist nicht belegt und zu pauschal.",
+      "typ": "luecke",
+      "text": "Unbelegte Aussage, dass ein separates Urlaubskonto Ausgaben verhindert",
       "stelle": "Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird.",
-      "beleg": "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet"
+      "beleg": ""
     }
   ],
   "fehler": [],

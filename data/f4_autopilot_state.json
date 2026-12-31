@@ -218,11 +218,11 @@
    "zuletzt": "2026-12-23"
   },
   "e5178dca2dfc0cc6a9ee": {
-   "fassung": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
+   "fassung": "b9f65e080ec5db41ae49f16624ce12d8c627b9f72644100168bfeceeb566d36c",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-28"
+   "zuletzt": "2026-12-31"
   },
   "e7c56c7e5d7324a7324d": {
    "fassung": "1d00ce9cd5c33403f2bec0c06c0a6622a630da95d7061d17dfb804b1b0ba7829",
@@ -247,15 +247,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-30",
-  "artikel_geaendert": 1,
+  "am": "2026-12-31",
+  "artikel_geaendert": 0,
   "erledigt": 9,
-  "geprueft": 730,
-  "korrigiert": 1,
-  "offen": 720,
-  "offen_nachher": 759,
-  "offen_vorher": 758,
-  "unklar": 0
+  "geprueft": 772,
+  "korrigiert": 0,
+  "offen": 762,
+  "offen_nachher": 791,
+  "offen_vorher": 800,
+  "unklar": 1
  },
  "schema": 1
 }

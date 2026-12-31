@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen anlegen: So parkst du dein Geld 2026 klug
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug/index.md`
@@ -27,12 +27,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person.
-- **luecke** – Keine Quelle für die Angabe, dass Einlagen bis 100.000 € gesetzlich geschützt sind.
-- **praezision** – Pauschale Aussage, dass Tagesgeldkonten keine Kündigungsfristen haben, ist nicht belegt und kann irreführend sein.
-- **luecke** – Keine Quelle für die Behauptung, dass Girokonten keine Zinsen bieten und deshalb ungeeignet sind.
+- **luecke** – Keine Quelle, dass Girokonten keine Zinsen bieten. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Keine Quelle für die genannte Tagesgeld‑Zinshöhe von 3,5 % p.a. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Keine Quelle für die EU‑Einlagensicherung von 100.000 € pro Person und Bank. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
 
 ## Offene GEO-Punkte
 

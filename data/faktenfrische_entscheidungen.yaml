@@ -21970,3 +21970,170 @@ entscheidungen:
     Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
   folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: aba8726e1078874552a5
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  typ: luecke
+  beanstandung: Innerhalb der Europäischen Union sind Guthaben bis zu 100.000 € pro
+    Bank und Person gesetzlich geschützt; das ist ein Rechenbeispiel.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: false
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikel, jedoch wird die
+    genannte Summe ausdrücklich als Rechenbeispiel gekennzeichnet, sodass sie nicht
+    als verbindliche Marktinformation gilt. [KI-Autopilot (groq); Plausibilität: Zahl
+    im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 17bcdecab3df3df6d4e6
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: b9f65e080ec5db41ae49f16624ce12d8c627b9f72644100168bfeceeb566d36c
+  typ: luecke
+  beanstandung: Ein Dispokredit ist eine sehr teure Form der kurzfristigen Finanzierung.
+    Die Zinsen für geduldete Überziehungen liegen oft im zweistelligen Bereich.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Die beanstandete Aussage "Ein Dispokredit ist eine sehr
+    teure Form der kurzfristigen Finanzierung. Die Zinsen für geduldete Überziehungen
+    liegen oft im zweistelligen Bereich." steht nicht mehr im Artikeltext. Stattdessen
+    wird im Text nur allgemein erwähnt, dass ein Dispo häufig teuer sei und die Zinsen
+    hoch seien, wobei dies als Modellwert gekennzeichnet ist. Damit liegt kein falscher
+    Fakt mehr vor. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 1bf285fe86def2ae164a
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: b9f65e080ec5db41ae49f16624ce12d8c627b9f72644100168bfeceeb566d36c
+  typ: veraltet
+  beanstandung: Die Bundesbank prognostiziert im Dezember 2026 einen „anhaltenden
+    Aufschwung“, was der Darstellung einer aktuell schweren wirtschaftlichen Lage
+    widerspricht.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikeltext wird weder die Bundesbank noch eine Prognose
+    für einen "anhaltenden Aufschwung" im Dezember 2026 erwähnt. Die beanstandete
+    Aussage fehlt vollständig, daher ist keine Korrektur nötig. [KI-Autopilot (groq);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 58f03a64adaaf8125959
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die
+    Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich
+    +0,4 % und damit deutlich unter der allgemeinen Inflation.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-30 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: a7f5f01ef15a38839a0d
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt
+    nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten
+    im Vergleich zum Vorjahr massiv verteuern kann.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-30 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: bcc2bdf06220d5097133
+  befund_fassung: 7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle
+    Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate
+    im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr
+    fehlt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-30 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 0d3a66e46cf1582223b3
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-30 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 1b5e7d775f46dd8c289b
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: luecke
+  beanstandung: Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere
+    hundert Euro ausgibt
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-30 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true
+- slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_ursprung_slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  befund_id: 762d9fca4959597198f7
+  befund_fassung: 4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b
+  geprueft_fassung: 67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be
+  typ: praezision
+  beanstandung: Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember
+    ohne Datenbasis
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2026-12-31'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Fortgeltung: Seit der Entscheidung vom 2026-12-30 (KI-Autopilot)
+    wurde der Text nur typografisch oder betrieblich geändert (Groß-/Kleinschreibung,
+    Leerzeichen, Links, Betriebsflächen); der Wortlaut der Aussagen ist identisch.
+    Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
+  folgeentscheidung: true

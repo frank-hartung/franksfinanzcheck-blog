@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen aufbauen schritt für schritt: Sparplan
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-finanzielle-freiheit/index.md`
@@ -27,9 +27,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Keine Quelle belegt die Behauptung, dass Automatisierung der wichtigste Hebel für langfristigen Erfolg ist. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
 
 ## Offene GEO-Punkte
 

@@ -30,30 +30,8 @@ quellen:
     titel: "Referenzseite bundesnetzagentur.de"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-12-02
+faktencheck: 2026-12-31
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Heizungs-Check im Check: Ein Heizkörper bleibt kalt, ein anderer gluckert. Bei einem Probelauf vor dem ersten Frost bleibt Zeit, solche Beobachtungen an den zuständigen Fachbetrieb oder die Hausverwaltung weiterzugeben.
 

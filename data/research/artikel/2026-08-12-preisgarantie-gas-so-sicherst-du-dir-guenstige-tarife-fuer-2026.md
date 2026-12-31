@@ -1,11 +1,11 @@
 # Faktenfrische: Preisgarantie Gas: So sicherst du günstige Tarife
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** frisch geprüft vor 28 Tagen (Intervall 30 Tage) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 29 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Preisgarantie Gas 2026, Gastarife mit Preisgarantie, Gaspreise absichern, Gasanbieter Festpreis, Heizkosten 2026 senken, Preisgarantie Gas, Gasanbieter mit Preisgarantie, Gaspreisentwicklung 202, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
@@ -36,9 +36,10 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Der Artikel behauptet, es gebe eine Gaspreisgarantie 2026.
+- **luecke** – Empfehlungen der Verbraucherzentrale werden genannt, jedoch fehlt ein passender Beleg. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
 
 ## Offene GEO-Punkte
 

@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 39cdf0ce67c57cfc387c2f2483e120af4e493fff8d759fbfdf0c7f0d34fbe557
     geprueft_am: 2026-12-28
-faktencheck: 2026-12-30
+faktencheck: 2026-12-31
 quellen:
   - id: "Q1"
     titel: "Referenzseite bundesbank.de"

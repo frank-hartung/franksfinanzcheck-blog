@@ -33,7 +33,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: f35ceaad1d0c0db759f4ff146b7fcc10bbb747026ec9301aa0f9b3a2c6e826ab
     geprueft_am: 2026-12-28
-faktencheck: 2026-12-30
+faktencheck: 2026-12-31
 quellen:
   - id: "Q1"
     titel: "Bekanntgabe des Basiszinssatzes zum 1. Januar 2027: Anpassung auf 2,02 %"

@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-30 12:13 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/index.md`
@@ -27,13 +27,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b)
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Ein guter Schutz umfasst drei bis sechs volle Monatsausgaben. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **luecke** – In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich gesichert; (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **luecke** – Zinsen auf dem Tagesgeld helfen dir dabei, die Inflation auszugleichen; (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **luecke** – Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen sind oft hoch; (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **praezision** – Ein Tagesgeldkonto ist hier die beste Wahl. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Keine Quelle für die Angabe, dass Zinsen auf dem Konto der Kapitalertragsteuer unterliegen und ein Sparer‑Freibetrag existiert.
 
 ## Offene GEO-Punkte
 

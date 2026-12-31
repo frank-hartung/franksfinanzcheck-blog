@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-16-e-auto-laden-so-senkst-du-deine-stromkosten",
   "titel": "E-Auto laden: So senkst du deine Stromkosten",
-  "erzeugt": "2026-12-30 12:13 UTC",
+  "erzeugt": "2026-12-31 12:41 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-    "alter_tage": 44,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
     "frist": "2026-12-31",
-    "restlaufzeit": 1
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -71,5 +71,5 @@
   "fehler": [],
   "fassung_sha256": "f000b9af9e5fab77c9c5ae3d36966a51ac07fcd6d7ee4473074990c003b66262",
   "text_sha256": "db160aaff5ad881d72c935865fb4f88cbd366b1dbded4e5168b78c2d43cadf93",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat"
 }
