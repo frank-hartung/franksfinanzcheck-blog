@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 11:29:17 UTC",
+ "generated_at": "2026-12-31 11:49:44 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 188,
- "checked_links": 434,
+ "checked_articles": 189,
+ "checked_links": 436,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -32,7 +32,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 25,
+   "line": 28,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -43,7 +43,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 200,
+   "line": 203,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -471,7 +471,29 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-29-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "slug": "2026-12-30-billig-fliegen-im-winter-10-geheimtipps",
+   "line": 13,
+   "route": "allgemein",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Pauschalreisen mit Flug“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-30-billig-fliegen-im-winter-10-geheimtipps",
+   "line": 52,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „Pauschalreisen mit Flug“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2026-12-30-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
    "line": 17,
    "route": "reisen",
    "slot": "top",
@@ -482,7 +504,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-29-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-30-waeschetrockner-kosten-im-vergleich",
    "line": 12,
    "route": "strom",
    "slot": "top",
@@ -493,7 +515,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-29-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-30-waeschetrockner-kosten-im-vergleich",
    "line": 65,
    "route": "strom",
    "slot": "mid",
@@ -504,7 +526,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-29-waeschetrockner-kosten-im-vergleich",
+   "slug": "2026-12-30-waeschetrockner-kosten-im-vergleich",
    "line": 138,
    "route": "strom",
    "slot": "end",
@@ -515,7 +537,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-29-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2026-12-30-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 12,
    "route": "strom",
    "slot": "top",
@@ -526,8 +548,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-29-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-   "line": 72,
+   "slug": "2026-12-30-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "line": 70,
    "route": "strom",
    "slot": "mid",
    "owner": "human",
@@ -537,8 +559,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-29-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
-   "line": 156,
+   "slug": "2026-12-30-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "line": 154,
    "route": "strom",
    "slot": "end",
    "owner": "human",
