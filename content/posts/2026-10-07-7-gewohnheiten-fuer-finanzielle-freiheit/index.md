@@ -58,6 +58,9 @@ Dann entscheidest du, was du behalten und was du anpassen willst.
 
 ## Was bedeutet finanzielle Freiheit im Alltag?
 
+
+Darum geht es hier konkret: 7 Gewohnheiten für finanzielle Freiheit.
+
 Finanzielle Freiheit ist kein fixer Kontostand.  
 Für manche bedeutet sie, eine unerwartete Rechnung ohne Kredit zu bezahlen.  
 Andere planen eine berufliche Pause oder wollen weniger abhängig von einem einzigen Einkommen sein.  
@@ -189,6 +192,9 @@ Ein einzelner Monat muss nicht perfekt sein – eine klare Routine zählt mehr a
 **Für deinen nächsten Check:** Setze dir einen kleinen Termin für diese Woche – erst Abbuchungen prüfen, beim nächsten Termin die Rücklage anlegen. Ein erledigter Schritt bringt mehr als eine lange Wunschliste.
 
 **Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/) · [Finanzieller Puffer: Wie viel Notgroschen ist genug?](../../posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/) · [Sparen im Herbst](../../posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/)
+
+
+Genau das ist der Hebel: 7 Gewohnheiten für finanzielle Freiheit.
 
 ## Häufige Fragen
 
