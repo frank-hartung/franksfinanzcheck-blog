@@ -1706,7 +1706,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 |---|---|---|---|---|
 | `25d6b9a720f981e8e9df` | praezision | **neu** | nicht mehr im Text: 0,4 % | Bei der Bewertung flexibler Kosten sollte die moderate Preisentwicklung bei Nahrungsmitteln (+0,4 %) den stark steige… |
 | `3693b612533c24dcd1ea` | luecke | 2026-12-11 · 1. Entscheidung | nicht mehr im Text: 12,2 % | Der Ratgeber empfiehlt die Prüfung von Stromverträgen, vernachlässigt aber den massiven Preistrend bei Energie von +1… |
-| `c877eeff8842942c0071` | praezision | 2026-12-27 · 1. Entscheidung | 2,8 % in Zeile 100 ohne Kennzeichnung | Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen… |
+| `c877eeff8842942c0071` | praezision | 2026-12-27 · 1. Entscheidung | 2,8 % in Zeile 103 ohne Kennzeichnung | Die allgemeine Budget-Transparenz ist ohne Einbezug der Inflationsrate von 2,8 % unvollständig, da Preissteigerungen… |
 
 ### `25d6b9a720f981e8e9df`
 
@@ -1734,7 +1734,7 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 > Befund ueberholt: Die beanstandete Angabe einer Inflationsrate von 2,8 % in diesem Artikel steht nicht mehr im Text (grep 0 Treffer fuer diese Zahl im Artikel).
 
-- Heute in Zeile 100: 2,8 % – **ohne** Kennzeichnung
+- Heute in Zeile 103: 2,8 % – **ohne** Kennzeichnung
 
 ## `2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet`
 
