@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: dde8ecd49dfb67683d76d7d605027fa42daff0a3cbef6334a40408156bcd034d
+    sha256: e6e8791ac4d2ca858285a7d937e69f7365b814e2040573df50327063f1a9d7f2
     geprueft_am: 2026-12-31
 faktenfrische_aliases:
   - "2026-12-26-essensplan-woche-weniger-spontankaeufe-mehr-geld"
@@ -135,7 +135,7 @@ So erkennst du sofort, wo du zu viel ausgegeben hast.
 ## Was kostet ein Essensplan Woche wirklich?
 
 Der eigentliche Aufwand ist Zeit – etwa eine halbe Stunde pro Woche.  
-Finanziell entstehen keine zusätzlichen Kosten, solange du bereits vorhandene Lebensmittel nutzt.  
+Finanziell entstehen keine zusätzlichen Kosten, solange du bereits vorhandene Lebensmittel nutzt.
 Der Nutzen misst sich an den vermiedenen **Spontankäufen** und Resten.  
 
 **Weiterlesen:** [Ratgeber Frugalismus](../../pillar/frugalismus/)
@@ -143,8 +143,7 @@ Der Nutzen misst sich an den vermiedenen **Spontankäufen** und Resten.
 
 ## Fazit: Essensplan Woche – Weniger Spontankäufe, mehr Geld
 
-Der Hebel liegt nicht im Verzicht, sondern im Nachrechnen.  
-Indem du die Tarife vergleichst und regelmäßig wechselst, holst du ohne Komfortverzicht das Maximum aus deinem Haushaltsbudget heraus.  
+Der Hebel liegt nicht im Verzicht, sondern im Nachrechnen. Indem du die Tarife vergleichst und regelmäßig wechselst, holst du ohne Komfortverzicht das Maximum aus deinem Haushaltsbudget heraus.
 Prüfe einmal deine aktuellen Konditionen, halte den Unterschied schriftlich fest und wiederhole den Check jährlich – ein kurzer Abgleich reicht.  
 
 ## Häufige Fragen

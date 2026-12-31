@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 25fd1e00c14a75b79614354d7adcc49515736f3c558e9966a75309a6fa2d240b
+    sha256: 139fca1cb7121b4a778fe752b919582f458eadd8ce6034bad78a1fc23f79b4a1
     geprueft_am: 2026-12-31
 faktenfrische_aliases:
   - "2026-12-22-wasserkosten-senken-die-groessten-lecks-im-alltag-finden"
@@ -67,7 +67,7 @@ Werte über dem Schnitt deuten meist auf ein Leck oder ein ineffizientes Gerät 
 ### Undichte Armaturen
 
 Ein tropfender Wasserhahn verliert bis zu 15 Liter pro Stunde (Modellrechnung).  
-Bei 24 Stunden im Monat summiert das fast 400 Liter – das entspricht mehreren Euro an Nebenkosten (Modellrechnung).  
+Bei 24 Stunden im Monat summiert das fast 400 Liter – das entspricht mehreren Euro an Nebenkosten (Modellrechnung).  
 Ein Tropfen kann deine Rechnung stark erhöhen.  
 Prüfe deshalb jeden Hahn regelmäßig.  
 
@@ -106,7 +106,7 @@ Hier sind fünf wirksame Schritte.
 
 1. **Lecksuche** – Schließe das Hauptventil, fülle einen Eimer und beobachte, ob noch Wasser austritt.
 2. **Durchflussmesser** – Montiere ein Messgerät am Hauptwasseranschluss, um den Tagesverbrauch zu erfassen.
-3. **Sparduschkopf** – Ersetze jeden Duschkopf, der mehr als 8 L/min liefert (Modellrechnung).
+3. **Sparduschkopf** – Ersetze jeden Duschkopf, der mehr als 8 L/min liefert (Modellrechnung).
 4. **Toiletten‑Check** – Drücke den Spülknopf mehrmals hintereinander; bleibt das Geräusch, ist das Ventil defekt.
 5. **Warmwasser‑Speicher isolieren** – Eine Schaumstoffhülle reduziert Wärmeverlust um bis zu 30 % (Modellrechnung).
 
@@ -120,7 +120,7 @@ Folge den Schritten und erkenne Abweichungen früh.
 
 1. **Rechnung sammeln** – Hol dir die letzte Wasserabrechnung und notiere den Gesamtverbrauch.
 2. **Zählerstand ablesen** – Schreibe den aktuellen Stand auf, notiere das Datum.
-3. **Monatlicher Vergleich** – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.
+3. **Monatlicher Vergleich** – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.
 4. **Abweichungen analysieren** – Mehr als 10 % Unterschied zum Vorjahr weist auf ein Leck hin (Modellrechnung).
 5. **Maßnahmen umsetzen** – Nutze die Checkliste unten, um gezielt zu handeln.
 
@@ -137,11 +137,11 @@ Ersparnis = (Personen × Dauer × ΔDurchfluss) × 365 Tage
 
 **Rechenweg**  
 ΔDurchfluss = 10 L/min − 6 L/min = 4 L/min (Modellrechnung).  
-Ersparnis = 2 × 5 Minuten × 4 L/min × 365 Tage (Modellrechnung).  
-Ersparnis = 14 600 L/Jahr (Modellrechnung).  
+Ersparnis = 2 × 5 Minuten × 4 L/min × 365 Tage (Modellrechnung).  
+Ersparnis = 14 600 L/Jahr (Modellrechnung).  
 
 **Ergebnis**  
-Du sparst 14 600 Liter Wasser pro Jahr.  
+Du sparst 14 600 Liter Wasser pro Jahr.  
 Bei einem durchschnittlichen Preis von 0,002 €/Liter (Modellrechnung) reduziert sich deine Jahresrechnung um etwa 29 € (Beispielrechnung).  
 
 ## Checkliste für deinen Wasser‑Check
@@ -156,7 +156,7 @@ So behältst du den Überblick.
 - [ ] Warmwasser‑Speicher isolieren
 - [ ] Zählerstand notieren und monatlich vergleichen
 
-**Faustregel:** Jeder tropfende Hahn, der länger als 30 Sekunden läuft, kostet mindestens 5 € pro Monat (Modellrechnung).
+**Faustregel:** Jeder tropfende Hahn, der länger als 30 Sekunden läuft, kostet mindestens 5 € pro Monat (Modellrechnung). Das entspricht spürbaren Mehrkosten in deinen Nebenkosten Wasser. Prüfe regelmäßig, um solche Verluste zu vermeiden.
 
 **Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)
 **Lesetipp:** [Gaspreisgarantie nutzen: So sicherst du dir stabile Tarife](../../posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/)
@@ -170,30 +170,29 @@ Ein kurzer jährlicher Check reicht, um dein Haushaltsbudget zu entlasten.
 ## Häufige Fragen
 
 ### Wie schnell erkenne ich ein Leck?
+
 Ein leises Tropfen lässt sich oft erst nach mehreren Stunden hören.
 Schau nach, wenn du das Haus über Nacht verlässt.
 Vergleiche den Wasserzähler vor und nach deiner Abwesenheit.
 
 ### Welche Geräte verbrauchen am meisten?
+
 Duschen, Spülen und die Waschmaschine stehen an erster Stelle.
 Ein effizientes Modell kann den Verbrauch um bis zu 30 % senken (Modellrechnung).
 Achte beim Kauf auf das Energielabel und den Wasserverbrauch.
 
 ### Lohnt sich ein neuer Warmwasserboiler?
+
 Nur, wenn der alte Boiler mehr als zehn Jahre alt ist und häufig nachheizt.
 Eine Isolierhülle ist günstiger und erzielt ähnliche Einsparungen.
 Eine professionelle Wartung verlängert die Lebensdauer ebenfalls.
 
 ### Wie oft sollte ich den Wasserverbrauch prüfen?
+
 Mindestens einmal im Quartal.
 Bei auffälligen Preissteigerungen prüfe monatlich.
 Bei ungewöhnlichen Schwankungen sofort kontrollieren.
 
 ### Was mache ich, wenn die Rechnung trotz Maßnahmen nicht sinkt?
-Vergleiche den verbrauchten Betrag mit dem Vorjahr.
-Bleibt die Differenz unverändert, kontaktiere den Versorger und fordere eine Zählerprüfung an.
-Manchmal liegt ein Messfehler vor, den der Versorger korrigieren kann.
 
-👉 **Jetzt vergleichen und sparen:** [**→ Stromanbieter vergleichen & wechseln**](/go/strom/)
-
-*Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über einen Link erhalten wir eine Provision – für dich entstehen keine Mehrkosten.*
+Vergleiche den verbrauchten Betrag mit dem Vorjahr. Bleibt die Differenz unverändert, kontaktiere den Versorger und fordere eine Zählerprüfung an

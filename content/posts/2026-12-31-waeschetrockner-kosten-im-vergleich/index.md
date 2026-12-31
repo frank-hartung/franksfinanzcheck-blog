@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 562635c2d8bf9269e96a4bf32f2baf3e36d4eb782f1722d313c67ccb56a7ec1a
+    sha256: 275383222fdd7560e3e6f24ed26f0e2f6ed7c710166259a6c78c02540455b202
     geprueft_am: 2026-12-31
 faktenfrische_aliases:
   - "2026-12-22-waeschetrockner-kosten-im-vergleich"
@@ -57,7 +57,7 @@ _(Dieser Artikel enthält Affiliate‑Links (Werbung). Beim Abschluss über eine
 
 ## Was bestimmen die Wäschetrockner Kosten?
 
-Die Kosten ergeben sich aus Stromverbrauch, Gerätetechnik und Lebensdauer.  
+Die Kosten setzen sich aus Stromverbrauch, Gerätetechnik und Lebensdauer zusammen.  
 Ein moderner Kondensationstrockner verbraucht zwischen 1,5 kWh und 3,5 kWh pro Durchlauf (Beispielrechnung).  
 Der aktuelle Strompreis liegt bei etwa 40 ¢ / kWh (Beispielrechnung) – Quelle [CHECK24](/go/allgemein/).  
 Damit entstehen pro Trockenvorgang Kosten von 0,60 € – 1,40 € (Beispielrechnung).  
@@ -73,23 +73,26 @@ Der einzige Aufwand ist das Auf‑ und Abhängen.
 Der Verbrauch hängt von drei Faktoren ab.  
 
 1. **Maschinenleistung** (kW) – höhere Leistung bedeutet mehr Energie pro Minute.
-2. **Programmlänge** – ein Baumwoll‑Standardprogramm dauert 45 Minuten.
+2. **Programmlänge** – ein Baumwoll‑Standardprogramm dauert 45 Minuten.
 3. **Wäschemenge** – mehr Kilogramm erhöhen den Energiebedarf proportional.
 
 ### Modellrechnung
 
-**Annahmen** – Gerät leistet 2,2 kW (Beispielrechnung).  
-**Programmdauer** – 45 Minuten = 0,75 h (Beispielrechnung).  
-**Strompreis** – 0,40 €/kWh (Beispielrechnung).  
+Wir gehen von einem Gerät aus, das 2,2 kW leistet (Beispielrechnung).  
+Das Programm läuft 45 Minuten, also 0,75 h (Beispielrechnung).  
+Der Strompreis beträgt 0,40 €/kWh (Beispielrechnung).  
 
 **Formel**  
-Energie = Leistung × Zeit → 2,2 kW × 0,75 h = 1,65 kWh (Beispielrechnung).  
+Energie = Leistung × Zeit → 2,2 kW × 0,75 h = 1,65 kWh (Beispielrechnung).  
+Damit berechnen wir den Verbrauch pro Durchlauf.  
 
 **Kosten**  
-1,65 kWh × 0,40 €/kWh = 0,66 € (Beispielrechnung).  
+1,65 kWh × 0,40 €/kWh = 0,66 € (Beispielrechnung).  
+Das ist der Preis für einen Trockenvorgang.  
 
 **Ergebnis** (Modellrechnung)  
 Ein Trockenvorgang kostet etwa 0,66 € (Beispielrechnung).  
+Damit kannst du die Kosten mit dem Aufhängen vergleichen.  
 
 ## Welche Vor‑ und Nachteile hat jede Methode?
 
@@ -119,12 +122,12 @@ Ein Trockenvorgang kostet etwa 0,66 € (Beispielrechnung).
 
 ## So prüfst du deine eigene Situation
 
-Um deine Kosten zu prüfen, folge vier Schritten.  
+Gehe die folgenden Punkte durch.  
 
 1. **Messung** – Notiere den Stromverbrauch deines Trockners (kWh pro Zyklus).
 2. **Preis‑Check** – Rufe deinen aktuellen Stromtarif ab.
 3. **Vergleich** – Berechne die Kosten pro Trockenvorgang (siehe Modellrechnung).
-4. **Zeit‑Analyse** – Schätze die Trockenzeit an deiner Leine (typisch 4‑6 h bei 20 °C) (Beispielrechnung).
+4. **Zeit‑Analyse** – Schätze die Trockenzeit an deiner Leine (typisch 4‑6 h bei 20 °C) (Beispielrechnung).
 5. **Entscheidung** – Wenn die Kosten pro Zyklus höher sind als dein Aufwand, hänge auf.
 
 ## Faustregel für die Entscheidung
@@ -153,32 +156,37 @@ Ein genauer Vergleich berücksichtigt sowohl Strom‑ als auch Heizkosten.
 
 ## Fazit: Wäschetrockner Kosten – Im Vergleich
 
-Der Hebel liegt nicht im Verzicht, sondern im Nachrechnen.  
-Vergleiche deine Tarife und wechsle regelmäßig.  
-So holst du ohne Komfortverlust das Maximum aus deinem Haushaltsbudget.  
-Prüfe deine aktuellen Konditionen, notiere den Unterschied und wiederhole den Check jährlich – ein kurzer Abgleich reicht.  
+Der entscheidende Hebel liegt im Nachrechnen, nicht im Verzicht.  
+Prüfe regelmäßig deine Stromtarife und passe das Nutzungsverhalten an.  
+So erhältst du Komfort, ohne das Budget zu belasten.  
+Ein jährlicher Check reicht, um die Kosten im Griff zu behalten.  
 
 ## Häufige Fragen
 
 ### Wie viel Strom verbraucht ein durchschnittlicher Trockner pro Jahr?
 
-Ein Gerät mit 1,8 kWh pro Zyklus und 200 Zyklen im Jahr verbraucht etwa 360 kWh jährlich (Beispielrechnung).
+Ein Gerät mit 1,8 kWh pro Zyklus und 200 Zyklen im Jahr verbraucht etwa 360 kWh jährlich (Beispielrechnung).
+Damit kannst du die jährlichen Stromkosten abschätzen.
 
 ### Lohnt sich das Aufhängen bei kaltem Wetter?
 
 Ja, wenn du die Luftfeuchtigkeit senkst und die Heizung nicht zusätzlich belastest.
+Achte darauf, die Wäsche nicht in ungeheizten Räumen zu trocknen.
 
 ### Kann ich den Stromverbrauch meines Trockners selbst messen?
 
 Ja, ein einfacher Stromzähler liefert den genauen Verbrauch pro Zyklus.
+Schließe das Gerät an den Zähler an und notiere den Wert.
 
 ### Wie viel Zeit spare ich mit einem Trockner gegenüber dem Aufhängen?
 
-Ein Standardprogramm dauert 45 Minuten, während Leinen 4‑6 Stunden benötigen (Beispielrechnung).
+Ein Standardprogramm dauert 45 Minuten, während Leinen 4‑6 Stunden benötigen (Beispielrechnung).
+Der Zeitgewinn kann bei häufigem Waschen entscheidend sein.
 
 ### Was ist der größte Kostenfaktor beim Trocknen?
 
 Der Strompreis ist der dominante Faktor; Heizenergie kann bei Innenaufhängung folgen.
+Beide Kosten solltest du in deine Entscheidung einbeziehen.
 
 👉 **Jetzt vergleichen und sparen:** [**→ Jetzt Stromtarife vergleichen**](/go/strom/)
 

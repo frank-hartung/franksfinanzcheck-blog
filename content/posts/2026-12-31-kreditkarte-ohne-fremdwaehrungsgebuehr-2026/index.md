@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: fc19e779a15275db46aaa3fcef6470cf2d3646f89d61527d16385e30c210ea7d
+    sha256: 20449392c29939cc6b515d99518742d1ff475fbea59877fcc073efcacce0ea73
     geprueft_am: 2026-12-31
 faktenfrische_aliases:
   - "2026-11-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
@@ -67,13 +67,11 @@ faktenfrische_aliases:
 faktencheck: 2026-12-24
 ---
 
-Du stehst am Gate und freust dich auf den Urlaub.  
-Nach der Rückkehr trübt die Kreditkartenabrechnung oft deine Stimmung.  
-Gebühren für Zahlungen in Dollar oder Baht schmälern deine Reisekasse.  
-
+Du stehst am Gate, das Flugzeug rollt, und fragst dich, wie viel Geld du nach dem Urlaub noch hast.  
+Gebühren für Zahlungen in Dollar, Baht oder anderen Währungen fressen deine Reisekasse.  
 Eine **Kreditkarte ohne Fremdwährungsgebühr** lässt mehr Geld für Erlebnisse übrig.  
 
-Der Check warnt dich vor teuren Kostenfallen im Ausland.  
+Der Check warnt vor teuren Kostenfallen im Ausland.  
 Er zeigt, wie du eine Karte für wirklich kostenloses Geldabheben findest.  
 Außerdem lernst du, welche Fehler dein Budget am meisten belasten.  
 
@@ -109,7 +107,7 @@ Nutze die Karte ohne offene Salden, um maximal zu profitieren.
 
 Viele Karten versprechen **Geld abheben im Ausland kostenlos**.  
 Oft gilt das nur bis zu einem Limit von 200 EUR pro Monat – das ist ein Modellwert.  
-Überschreitest du das Limit, steigt die Gebühr auf 1,5 % des Betrags – das ist ein Rechenbeispiel.  
+Überschreitest du das Limit, steigt die Gebühr auf 1,5&nbsp% des Betrags – das ist ein Rechenbeispiel.  
 Achte deshalb auf das Freilimit, bevor du am Automaten stehst.  
 
 ### 2. Dynamische Währungsumrechnung (DCC)

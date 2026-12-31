@@ -31,7 +31,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 259ce306d096b62f58f3698f105023f6f427a9ff729366faa022e8b7316004af
+    sha256: 914c28bfabc70740f7f73e94409819048962cbc7861fc31c00fcaca7a7162d71
     geprueft_am: 2026-12-31
 faktencheck: 2026-11-17
 faktenfrische_aliases:
@@ -77,10 +77,10 @@ faktenfrische_aliases:
 Vorrat planen im Check: Du stehst vor dem Regal, die XXL‑Packung Nudeln lockt mit rotem Rabatt.  
 Zu Hause stapeln sich bereits angebrochene Tüten in der hintersten Ecke deines Schranks.  
 Dein tatsächlicher Verbrauch entscheidet, ob du am Ende wirklich Geld sparst.  
-Gute Planung ersetzt spontane Käufe und gibt dir die volle Kontrolle über dein Budget zurück.  
+Gute Planung ersetzt spontane Käufe und gibt dir die volle Kontrolle über dein Budget.  
 
 Der Preis am Regal verrät wenig über deine echte Ersparnis.  
-Nur ein gut geführter Bestand liefert dir einen echten finanziellen Nutzen.  
+Nur ein gut geführter Bestand liefert dir finanziellen Nutzen.  
 Ein strukturierter Vorrat spart Zeit und schützt dich vor teuren Notkäufen an der Tankstelle.  
 Du behältst den Überblick über deine Ausgaben und vermeidest unnötige Abfälle.  
 
