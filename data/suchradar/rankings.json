@@ -1,18 +1,8 @@
 {
- "stand": "2026-12-30T15:18:03.087172+02:00",
+ "stand": "2026-12-31T15:36:09.902088+02:00",
  "rankings": [
   {
    "anfrage": "DSL Anbieter Vergleich",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Fahranfänger",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -183,6 +173,16 @@
   },
   {
    "anfrage": "Kündigungsfristen Strom",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
+   "anfrage": "Mietwagen günstig buchen",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
