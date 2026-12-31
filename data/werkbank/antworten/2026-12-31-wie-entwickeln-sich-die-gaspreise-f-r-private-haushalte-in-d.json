@@ -1,0 +1,351 @@
+{
+  "frage": "Wie entwickeln sich die Gaspreise für private Haushalte in Deutschland aktuell?",
+  "zeitpunkt": "2026-12-31T13:26:34Z",
+  "abrufdatum": "2026-12-31",
+  "begriffe": [
+    "entwickeln",
+    "gaspreise",
+    "private",
+    "haushalte"
+  ],
+  "suche": {
+    "anbieter": "searxng",
+    "versuche": [
+      {
+        "anbieter": "searxng",
+        "ergebnis": "treffer",
+        "hinweis": "12 Ergebnisse"
+      }
+    ],
+    "anzahl": 12
+  },
+  "belege": [
+    {
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Erdgas-Strom-DurchschnittsPreise/_inhalt.html",
+      "titel": "Erdgas- und Stromdurchschnittspreise - Statistisches Bundesamt",
+      "domain": "destatis.de",
+      "herausgeber": "Statistisches Bundesamt",
+      "rang": 1,
+      "leseweg": "urllib",
+      "abgerufen_am": "2026-12-31",
+      "passagen": [
+        {
+          "satz": "Halbjahr 2021, dem Vergleichszeitraum vor dem russischen Angriff auf die Ukraine in 2022 und der sich verstärkenden Energiekrise, stiegen die Gaspreise für private Haushalte um 80,7 %.",
+          "punkte": 41,
+          "deckung": 3
+        },
+        {
+          "satz": "Für eine verbrauchs- und größengerechtere Vergleichbarkeit innerhalb des Kundentyps der Privathaushalte und innerhalb der Nichthaushalte berechnen wir aktuelle Gaspreise je kWh und Strompreise je kWh , das heißt (mengengewichtete) Durchschnittspreise für definierte Verbrauchsgruppen.",
+          "punkte": 30,
+          "deckung": 3
+        },
+        {
+          "satz": "Halbjahr 2026 gesunken Die privaten Haushalte in Deutschland haben im 1.",
+          "punkte": 25,
+          "deckung": 2
+        },
+        {
+          "satz": "Hierfür ermitteln wir fortlaufend die Preise für Erdgas und die Preise für Strom als halbjährliche, durchschnittliche Gesamtverkaufspreise ausgewählter Energieversorger an private Haushalte und Nichthaushaltskunden.",
+          "punkte": 20,
+          "deckung": 2
+        }
+      ],
+      "browser_belegt": true
+    },
+    {
+      "url": "https://www.bdew.de/energie/gaspreise/",
+      "titel": "Gaspreise in Deutschland – Entwicklung & Hintergründe | BDEW",
+      "domain": "bdew.de",
+      "herausgeber": "BDEW Bundesverband der Energie- und Wasserwirtschaft",
+      "rang": 2,
+      "leseweg": "urllib",
+      "abgerufen_am": "2026-12-31",
+      "passagen": [
+        {
+          "satz": "Im Jahr 2024 entfielen bei Haushalten in Einfamilienhäusern mit einem Jahresverbrauch von 20.000 Kilowattstunden 54 Prozent des Gaspreises auf Beschaffung und Vertrieb, 18 Prozent auf Netzentgelte und 28 Prozent auf Steuern und Abgaben.",
+          "punkte": 32,
+          "deckung": 2
+        },
+        {
+          "satz": "Steuern und Abgaben, einschließlich CO2-Preis Im Jahr 2024 machen Steuern und Abgaben durchschnittlich 28 Prozent des Gaspreises bei einem Jahresverbrauch von 20.000 kWh (Einfamilienhaus) und 29 Prozent bei 80.000 kWh (Mehrfamilienhaus) aus.",
+          "punkte": 22,
+          "deckung": 1
+        },
+        {
+          "satz": "Zusammenfassung des Beitrages Die Gaspreise für Haushalte in Deutschland setzen sich aus Beschaffung und Vertrieb, Netzentgelten sowie Steuern und Abgaben einschließlich des CO2-Preises zusammen.",
+          "punkte": 21,
+          "deckung": 2
+        },
+        {
+          "satz": "Der Energieträger Gas wird in Privathaushalten zum Beispiel zum Heizen oder Kochen eingesetzt.",
+          "punkte": 20,
+          "deckung": 2
+        }
+      ],
+      "browser_belegt": true
+    },
+    {
+      "url": "https://www.bdew.de/service/daten-und-grafiken/gaspreis-strompreis-aktuell/",
+      "titel": "Gas- und Strompreise aktuell 2026: Trends im Überblick - BDEW",
+      "domain": "bdew.de",
+      "herausgeber": "BDEW Bundesverband der Energie- und Wasserwirtschaft",
+      "rang": 2,
+      "leseweg": "urllib",
+      "abgerufen_am": "2026-12-31",
+      "passagen": [
+        {
+          "satz": "Gaspreis für Haushalte aktuell: Entwicklung neuer Tarife Dargestellt ist die Preisentwicklung für neu abgeschlossene Haushaltskundentarife.",
+          "punkte": 20,
+          "deckung": 2
+        },
+        {
+          "satz": "Gaspreis aktuell im Großhandel: Entwicklung im Überblick Die Grafik zeigt die aktuelle Entwicklung der Großhandelspreise für Gas im Vergleich zur Energiekrise 2021 bis 2023.",
+          "punkte": 18,
+          "deckung": 1
+        },
+        {
+          "satz": "Dezember 2026) 3 Links zu diesem Dokument Ausblenden Anzeigen BDEW-Strompreisanalyse BDEW-Gaspreisanalyse Aktuelle Gasversorgung und Füllstand der Gasspeicher Suche",
+          "punkte": 15,
+          "deckung": 1
+        },
+        {
+          "satz": "Vertiefende Analysen zu Preisbestandteilen und langfristigen Entwicklungen finden Sie in der BDEW-Strompreisanalyse und der BDEW-Gaspreisanalyse . print Tags Grafiken Preise Handel Statistik Gas Daten/Grafiken/MaFo Energie Strompreise Gaspreise Daten und Analysen Strom 1 Dokument zum Download Anzeigen Ausblenden PDF BDEW Quick-Check Gas- und Strompreise (22.",
+          "punkte": 13,
+          "deckung": 1
+        }
+      ],
+      "browser_belegt": true
+    },
+    {
+      "url": "https://www.test.de/Hohe-Gaspreise-Gasvertrag-pruefen-6287348-0/",
+      "titel": "Steigende Gaspreise: Wer jetzt den Gasvertrag wechseln sollte",
+      "domain": "test.de",
+      "herausgeber": "Stiftung Warentest",
+      "rang": 2,
+      "leseweg": "urllib",
+      "abgerufen_am": "2026-12-31",
+      "passagen": [
+        {
+          "satz": "Start weiter Steigende Gaspreise Steigende Gaspreise Wer jetzt den Gasvertrag wechseln sollte Datum: 17.12.2026 • Text: Marion Weitemeier 3 117 Merken Link führt zum Login.",
+          "punkte": 22,
+          "deckung": 1
+        },
+        {
+          "satz": "Preise für Privatkunden ebenfalls gestiegen Inzwischen sind die Preissteigerungen auch bei den privaten Haushalten ange­kommen: Nach Angaben des Vergleichsportals Verivox lag der Durch­schnitts­preis für eine Kilowatt­stunde (kWH) Gas für Neukunden am 15.",
+          "punkte": 22,
+          "deckung": 2
+        },
+        {
+          "satz": "Hätte sich derselbe Haushalt Mitte Februar mit einem güns­tigen Jahres­vertrag einge­deckt, würde er im Vergleich zu den heutigen Neukunden­preisen rund 1 146 Euro weniger im Jahr bezahlen.",
+          "punkte": 14,
+          "deckung": 1
+        },
+        {
+          "satz": "Der Preis­anstieg der Groß­handels­preise kommt inzwischen auch bei den Haushalten an – ein guter Zeit­punkt, den eigenen Tarif zu über­prüfen. © Getty Images / Astrid Tschuden Der Iran-Krieg geht weiter.",
+          "punkte": 10,
+          "deckung": 1
+        }
+      ],
+      "browser_belegt": true
+    }
+  ],
+  "verworfen": [
+    {
+      "url": "https://www.finanztip.de/gaspreisvergleich/gaspreis-gaskosten/",
+      "grund": "nicht belegfähig (Sperrliste/Allowlist)"
+    },
+    {
+      "url": "https://www.ndr.de/nachrichten/info/Gaspreis-aktuell-wie-viel-kostet-Kilowattstunde,gaspreis142.html",
+      "grund": "nicht belegfähig (Sperrliste/Allowlist)"
+    },
+    {
+      "url": "https://www.verivox.de/gas/gaspreisentwicklung/",
+      "grund": "nicht belegfähig (Sperrliste/Allowlist)"
+    },
+    {
+      "url": "https://www.adac.de/news/gasspeicherumlage/",
+      "grund": "nicht belegfähig (Sperrliste/Allowlist)"
+    },
+    {
+      "url": "https://www.mein-eigenheim.de/heizen/gaspreisentwicklung.html",
+      "grund": "nicht belegfähig (Sperrliste/Allowlist)"
+    },
+    {
+      "url": "https://www.evm.de/privatkunden/gas/gaspreise/",
+      "grund": "nicht belegfähig (Sperrliste/Allowlist)"
+    },
+    {
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/senkung-energiepreise-haushalt-2358526",
+      "grund": "nicht belegfähig (Sperrliste/Allowlist)"
+    },
+    {
+      "url": "https://www.energiefluss24.de/waermepumpe/gasverbrauch-einfamilienhaus",
+      "grund": "nicht belegfähig (Sperrliste/Allowlist)"
+    }
+  ],
+  "antwort": {
+    "weg": "groq",
+    "text": "Die Gaspreise für private Haushalte haben seit dem starken Anstieg von 80,7 % im ersten Halbjahr 2021 – vor dem russischen Angriff auf die Ukraine – bis zum ersten Halbjahr 2026 wieder nachgelassen [1]. Gleichzeitig zeigen aktuelle Analysen, dass die Großhandelspreise für Gas seit 2021 bis 2023 stark schwankten und neue Haushalts‑Tarife die jüngste Preisentwicklung widerspiegeln [3]. Ein Bericht vom 17. Dezember 2026 weist jedoch darauf hin, dass die Preise für Neukunden wieder steigen und der Anstieg der Großhandels­preise bereits bei privaten Haushalten ankommt [4]. Damit lässt sich feststellen, dass die Entwicklung derzeit von einer rückläufigen Tendenz bis 2026 zu einer erneuten Preissteigerung bei neuen Verträgen übergeht.",
+    "hinweis": "Freier Groq-Zugang, streng an die Belege gebunden.",
+    "beleglage": {
+      "weg": "extraktiv",
+      "text": "- Halbjahr 2021, dem Vergleichszeitraum vor dem russischen Angriff auf die Ukraine in 2022 und der sich verstärkenden Energiekrise, stiegen die Gaspreise für private Haushalte um 80,7 %. [1]\n- Im Jahr 2024 entfielen bei Haushalten in Einfamilienhäusern mit einem Jahresverbrauch von 20.000 Kilowattstunden 54 Prozent des Gaspreises auf Beschaffung und Vertrieb, 18 Prozent auf Netzentgelte und 28 Prozent auf Steuern und Abgaben. [2]\n- Für eine verbrauchs- und größengerechtere Vergleichbarkeit innerhalb des Kundentyps der Privathaushalte und innerhalb der Nichthaushalte berechnen wir aktuelle Gaspreise je kWh und Strompreise je kWh , das heißt (mengengewichtete) Durchschnittspreise für definierte Verbrauchsgruppen. [1]\n- Halbjahr 2026 gesunken Die privaten Haushalte in Deutschland haben im 1. [1]\n- Steuern und Abgaben, einschließlich CO2-Preis Im Jahr 2024 machen Steuern und Abgaben durchschnittlich 28 Prozent des Gaspreises bei einem Jahresverbrauch von 20.000 kWh (Einfamilienhaus) und 29 Prozent bei 80.000 kWh (Mehrfamilienhaus) aus. [2]\n- Start weiter Steigende Gaspreise Steigende Gaspreise Wer jetzt den Gasvertrag wechseln sollte Datum: 17.12.2026 • Text: Marion Weitemeier 3 117 Merken Link führt zum Login. [4]\n- Preise für Privatkunden ebenfalls gestiegen Inzwischen sind die Preissteigerungen auch bei den privaten Haushalten ange­kommen: Nach Angaben des Vergleichsportals Verivox lag der Durch­schnitts­preis für eine Kilowatt­stunde (kWH) Gas für Neukunden am 15. [4]\n- Zusammenfassung des Beitrages Die Gaspreise für Haushalte in Deutschland setzen sich aus Beschaffung und Vertrieb, Netzentgelten sowie Steuern und Abgaben einschließlich des CO2-Preises zusammen. [2]",
+      "aussagen": [
+        {
+          "satz": "Halbjahr 2021, dem Vergleichszeitraum vor dem russischen Angriff auf die Ukraine in 2022 und der sich verstärkenden Energiekrise, stiegen die Gaspreise für private Haushalte um 80,7 %.",
+          "beleg": 1,
+          "punkte": 41
+        },
+        {
+          "satz": "Im Jahr 2024 entfielen bei Haushalten in Einfamilienhäusern mit einem Jahresverbrauch von 20.000 Kilowattstunden 54 Prozent des Gaspreises auf Beschaffung und Vertrieb, 18 Prozent auf Netzentgelte und 28 Prozent auf Steuern und Abgaben.",
+          "beleg": 2,
+          "punkte": 32
+        },
+        {
+          "satz": "Für eine verbrauchs- und größengerechtere Vergleichbarkeit innerhalb des Kundentyps der Privathaushalte und innerhalb der Nichthaushalte berechnen wir aktuelle Gaspreise je kWh und Strompreise je kWh , das heißt (mengengewichtete) Durchschnittspreise für definierte Verbrauchsgruppen.",
+          "beleg": 1,
+          "punkte": 30
+        },
+        {
+          "satz": "Halbjahr 2026 gesunken Die privaten Haushalte in Deutschland haben im 1.",
+          "beleg": 1,
+          "punkte": 25
+        },
+        {
+          "satz": "Steuern und Abgaben, einschließlich CO2-Preis Im Jahr 2024 machen Steuern und Abgaben durchschnittlich 28 Prozent des Gaspreises bei einem Jahresverbrauch von 20.000 kWh (Einfamilienhaus) und 29 Prozent bei 80.000 kWh (Mehrfamilienhaus) aus.",
+          "beleg": 2,
+          "punkte": 22
+        },
+        {
+          "satz": "Start weiter Steigende Gaspreise Steigende Gaspreise Wer jetzt den Gasvertrag wechseln sollte Datum: 17.12.2026 • Text: Marion Weitemeier 3 117 Merken Link führt zum Login.",
+          "beleg": 4,
+          "punkte": 22
+        },
+        {
+          "satz": "Preise für Privatkunden ebenfalls gestiegen Inzwischen sind die Preissteigerungen auch bei den privaten Haushalten ange­kommen: Nach Angaben des Vergleichsportals Verivox lag der Durch­schnitts­preis für eine Kilowatt­stunde (kWH) Gas für Neukunden am 15.",
+          "beleg": 4,
+          "punkte": 22
+        },
+        {
+          "satz": "Zusammenfassung des Beitrages Die Gaspreise für Haushalte in Deutschland setzen sich aus Beschaffung und Vertrieb, Netzentgelten sowie Steuern und Abgaben einschließlich des CO2-Preises zusammen.",
+          "beleg": 2,
+          "punkte": 21
+        }
+      ],
+      "hinweis": "Wörtliche Passagen, nach Relevanz geordnet. Keine Umformulierung."
+    }
+  },
+  "browser_beweis": [
+    {
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Erdgas-Strom-DurchschnittsPreise/_inhalt.html",
+      "endstand_url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Erdgas-Strom-DurchschnittsPreise/_inhalt.html",
+      "status": 200,
+      "titel": "Erdgas- und Stromdurchschnittspreise - Statistisches Bundesamt",
+      "text_laenge": 5085,
+      "auszug": "Einwilligung zur Verwendung von Cookies und ähnlichen Technologien Um Ihre Nutzendenaktivität auf unserer Webseite zu messen und die Funktionen unserer Webseite zu verbessern, verwenden wir mit Ihrer Einwilligung den Dienst Matomo. Hierzu speichern wir Informationen wie z.B. Cookies auf Ihrem Endgerät und greifen ausschließlich auf für den Zweck erforderliche Informationen auf Ihrem Endgerät zu. Die erhobenen Daten werden nicht mit Dritten geteilt und maximal 30 Tage in pseudonymisierter Form gespeichert. Ihre Einwilligung können Sie mit Wirkung für die Zukunft jederzeit unter „Datenschutzeins",
+      "treffer": [
+        {
+          "begriff": "entwickeln",
+          "gefunden": false
+        },
+        {
+          "begriff": "gaspreise",
+          "gefunden": true
+        },
+        {
+          "begriff": "private",
+          "gefunden": true
+        }
+      ],
+      "belegt": true,
+      "konsolenfehler": [
+        "Failed to load resource: the server responded with a status of 403 ()"
+      ],
+      "gemessen_am": "2026-12-31T13:26:44.995Z",
+      "zustand": "bereit"
+    },
+    {
+      "url": "https://www.bdew.de/energie/gaspreise/",
+      "endstand_url": "https://www.bdew.de/energie/gaspreise/",
+      "status": 200,
+      "titel": "Gaspreise in Deutschland – Entwicklung & Hintergründe | BDEW",
+      "text_laenge": 6327,
+      "auszug": "Verband Energie Wasser/Abwasser Presse Magazin Service Suche Mitgliederbereich 29.10.2026 Dossier: Gaspreise Diese Übersicht zeichnet die Entwicklung der Gaspreise der vergangenen Jahre nach und erklärt, wie sich der Gaspreis zusammensetzt. Listen to this article: 00:00 / 11:35 1X AI Voice by BotTalk Zusammenfassung des Beitrages Gas­preis­ent­wick­lung: Was kostet Gas im Schnitt für Endkunden? Die in­ter­ak­ti­ve Grafik zeigt die durch­schnitt­li­che Preis­ent­wick­lung für Heiz­kun­den in Ein­fa­mi­li­en­häu­sern mit einem Jah­res­ver­brauch von 20.000 Ki­lo­watt­stun­den. Die Kosten für Be­",
+      "treffer": [
+        {
+          "begriff": "entwickeln",
+          "gefunden": false
+        },
+        {
+          "begriff": "gaspreise",
+          "gefunden": true
+        },
+        {
+          "begriff": "private",
+          "gefunden": false
+        }
+      ],
+      "belegt": true,
+      "konsolenfehler": [
+        "Cannot read properties of null (reading 'addEventListener')"
+      ],
+      "gemessen_am": "2026-12-31T13:26:49.061Z",
+      "zustand": "bereit"
+    },
+    {
+      "url": "https://www.bdew.de/service/daten-und-grafiken/gaspreis-strompreis-aktuell/",
+      "endstand_url": "https://www.bdew.de/service/daten-und-grafiken/gaspreis-strompreis-aktuell/",
+      "status": 200,
+      "titel": "Gas- und Strompreise aktuell 2026: Trends im Überblick | BDEW",
+      "text_laenge": 2861,
+      "auszug": "Verband Energie Wasser/Abwasser Presse Magazin Service Suche Mitgliederbereich Service Daten und Grafiken Gas- und Strompreise aktuell: Überblick & Entwicklung November 2026 15.12.2026 Drucken Gas- und Strom­prei­se aktuell: Überblick & Ent­wick­lung November 2026 Aktuelle Ent­wick­lung der Gas- und Strom­prei­se im Groß­han­del und für neue Haus­halts-Ta­ri­fe – kompakt im Überblick. © Swen Gottschall / BDEW Zusammenfassung des Beitrages Die Folgen des Konflikts im Nahen und Mittleren Osten sind an den Groß­han­dels­märk­ten für Gas und Strom weiterhin spürbar. In den letzten Monaten sind die",
+      "treffer": [
+        {
+          "begriff": "entwickeln",
+          "gefunden": false
+        },
+        {
+          "begriff": "gaspreise",
+          "gefunden": true
+        },
+        {
+          "begriff": "private",
+          "gefunden": false
+        }
+      ],
+      "belegt": true,
+      "konsolenfehler": [
+        "Cannot read properties of null (reading 'getAttribute')",
+        "Cannot read properties of null (reading 'addEventListener')"
+      ],
+      "gemessen_am": "2026-12-31T13:26:52.918Z",
+      "zustand": "bereit"
+    },
+    {
+      "url": "https://www.test.de/Hohe-Gaspreise-Gasvertrag-pruefen-6287348-0/",
+      "endstand_url": "https://www.test.de/Hohe-Gaspreise-Gasvertrag-pruefen-6287348-0/",
+      "status": 200,
+      "titel": "Steigende Gaspreise: Wer jetzt den Gasvertrag wechseln sollte | Stiftung Warentest",
+      "text_laenge": 13117,
+      "auszug": "Direkt zum Inhalt Hauptnavigation Suchen Newsletter Jetzt kostenlos abonnieren Warenkorb Anzahl Artikel: Tests & Themen Haushalt rückwärts Zurück Haushalt Saugroboter Matratzen Staubsauger Airfryer Waschmaschinen Wäschetrockner Haushalt Haus­halts­geräte Insektenschutzmittel Kaffeezubereitung Küchengeräte Küchenzubehör Reinigungs­mittel & Putzen Freizeit & Leben CSR Fitness- und Outdoor-Ausrüstung Gartengeräte & Gartenpflege Gesunder Schlaf Grills & Grillzubehör Nachhaltig leben Rund ums Haus Einbruchschutz & Brandschutz Energie Heizung & Tarife Raumklima & Luftqualität Solaranlagen Multimedia",
+      "treffer": [
+        {
+          "begriff": "entwickeln",
+          "gefunden": true
+        },
+        {
+          "begriff": "gaspreise",
+          "gefunden": true
+        },
+        {
+          "begriff": "private",
+          "gefunden": true
+        }
+      ],
+      "belegt": true,
+      "konsolenfehler": [],
+      "gemessen_am": "2026-12-31T13:26:56.094Z",
+      "zustand": "bereit"
+    }
+  ]
+}
