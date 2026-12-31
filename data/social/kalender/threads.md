@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Threads
 
-> Automatisch aktualisiert: 30.12.2026 21:18 (Europe/Berlin)  
+> Automatisch aktualisiert: 31.12.2026 14:15 (Europe/Berlin)  
 > Profil: https://www.threads.net/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `threads.ics`
 
@@ -13,9 +13,9 @@
 ## Kommende Beiträge
 
 ### Do, 31. Dezember 2026
-- **09:15** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
+- **16:15** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
-- **16:15** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
+- **20:30** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
 ### Fr, 01. Januar 2027
 - **09:15** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
@@ -82,6 +82,11 @@
   https://franksfinanzcheck.de/posts/2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen/
 - **16:15** ⏳ Umzug mit Internet: Anschluss und Rufnummer mitnehmen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen/
+### Do, 14. Januar 2027
+- **09:15** ⏳ Frugalismus für Einsteiger: Mit kleinen Schritten sparen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/
+- **16:15** ⏳ Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/
 
 ## Zuletzt veröffentlicht
 
