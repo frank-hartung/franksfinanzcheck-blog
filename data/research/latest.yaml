@@ -1,5 +1,5 @@
-generated_at: '2026-12-30T11:15:03Z'
-day: '2026-12-30'
+generated_at: '2026-12-31T11:34:07Z'
+day: '2026-12-31'
 mode: deterministic
 teams:
   trending:
@@ -251,60 +251,62 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'Dispozinsen legal vermeiden: Die 3 besten Girokonten für den Kontowechsel'
-    pillar: konto-karten
+  - topic: DSL-Tarife mit hoher Geschwindigkeit vergleichen
+    pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:Dispozinsen legal vermeiden: Die 3 besten Girokonten für den Kontowechsel'
+    source: topics:DSL-Tarife mit hoher Geschwindigkeit vergleichen
     score: 0.55
     keywords:
-    - Girokonto Dispozins Vergleich
-    - Kontoführungsgebühren zurückfordern
-    - Kontowechsel Prämie
-    - Bestes Girokonto 2026
-  - topic: Günstige Gasanbieter für den Haushalt finden
+    - DSL-Tarif
+    - Internetgeschwindigkeit
+    - Tarife vergleichen
+  - topic: Die besten Tarife für ein günstiges Handy-Abonnement
+    pillar: internet-dsl
+    signal: niche_hook
+    source: topics:Die besten Tarife für ein günstiges Handy-Abonnement
+    score: 0.55
+    keywords:
+    - günstiges Handy-Abonnement
+    - Tarifvergleich
+    - Mobilfunk
+  - topic: Energieeffizienz zu Hause verbessern
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Günstige Gasanbieter für den Haushalt finden
+    source: topics:Energieeffizienz zu Hause verbessern
     score: 0.55
     keywords:
-    - Gasanbieter
-    - Günstige Anbieter
-    - Haushalt
-  - topic: 'Rückstufung nach Unfall: Wann sich der Schadenrückkauf wirklich lohnt'
-    pillar: versicherungen
+    - Energie
+    - Effizienz
+    - Zuhause
+  - topic: 'Smart Home: Diese Geräte sparen wirklich Strom'
+    pillar: strom-sparen
     signal: niche_hook
-    source: 'topics:Rückstufung nach Unfall: Wann sich der Schadenrückkauf wirklich
-      lohnt'
+    source: 'topics:Smart Home: Diese Geräte sparen wirklich Strom'
     score: 0.55
     keywords:
-    - Schadenrückkauf Kfz
-    - Rückstufung verhindern
-    - Schaden selbst zahlen oder Versicherung
-    - Rabattschutz sinnvoll
-  - topic: Urlaubskasse clever aufbessern
-    pillar: mietwagen
+    - Smart Home
+    - Energie sparen
+    - Smarte Steckdosen
+  - topic: 'Weihnachtsgeld clever umschulden: So nutzt du die Prämie für eine Sondertilgung'
+    pillar: konto-karten
     signal: niche_hook
-    source: topics:Urlaubskasse clever aufbessern
+    source: 'topics:Weihnachtsgeld clever umschulden: So nutzt du die Prämie für eine
+      Sondertilgung'
     score: 0.55
     keywords:
-    - Urlaub sparen
-    - Reisebudget Tipps
-    - Günstig reisen
-  - topic: Versicherungen für dein Fahrzeug und dich
-    pillar: versicherungen
+    - Weihnachtsgeld Sondertilgung
+    - Ratenkredit umschulden Jahresende
+    - Schuldenfrei ins neue Jahr
+    - Vorfälligkeitsentschädigung umgehen
+  - topic: 'Ökostrom wechseln: Günstig und seriös im Vergleich'
+    pillar: strom-sparen
     signal: niche_hook
-    source: topics:Versicherungen für dein Fahrzeug und dich
+    source: 'topics:Ökostrom wechseln: Günstig und seriös im Vergleich'
     score: 0.55
     keywords:
-    - Versicherungen
-    - Fahrzeug
-    - Schutz
-  - topic: Wie du mit einem Budget-App deine Ausgaben kontrollieren kannst
-    pillar: frugalismus
-    signal: niche_hook
-    source: topics:Wie du mit einem Budget-App deine Ausgaben kontrollieren kannst
-    score: 0.55
-    keywords: []
+    - Ökostrom Anbieter wechseln
+    - grüner Strom günstig
+    - Ökostrom Tarife vergleichen
 live_web:
   enabled: false
   findings: []
