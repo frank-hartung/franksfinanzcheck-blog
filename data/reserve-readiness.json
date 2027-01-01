@@ -2,18 +2,18 @@
   "target": 6,
   "ready": 0,
   "pool_size": 12,
-  "generated_at": "2026-12-31T17:17:07Z",
+  "generated_at": "2027-01-01T12:10:55Z",
   "candidates": [
     {
-      "slug": "2026-12-31-essensplan-woche-weniger-spontankaeufe-mehr-geld",
+      "slug": "2027-01-01-essensplan-woche-weniger-spontankaeufe-mehr-geld",
       "ready": false,
-      "sha256": "c672635ceaf0fc474f9d31698a9fb381a633108c559b7bb66bbd0d06513627cd",
-      "flesch": 60.8,
-      "measured_at": "2026-12-31T17:14:46Z",
+      "sha256": "2a7bd1cc6fe8581fee8d929091140b91615d0f9c112ba791f54957ffefda38bb",
+      "flesch": 60.2,
+      "measured_at": "2027-01-01T12:08:32Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Rezeptauswahl – Wähle Gerichte für sieben Tage, die Zutaten teilen.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Rezeptauswahl – Wähle Gerichte für sieben Tage, die Zutaten teilen.",
-        "Umfang: 805 Wörter / 6219 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 801 Wörter / 6203 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
       "score": 0.911,
       "parts": {
@@ -27,14 +27,14 @@
       }
     },
     {
-      "slug": "2026-12-31-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+      "slug": "2027-01-01-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
       "ready": false,
-      "sha256": "264ba04020bf6ad18ce34a54b7f30ee34cb483293e4be341d8f9d8f4090a6db5",
+      "sha256": "f21816d59ec797a54b5abc179996ae9ad0db1aa22897eaa80c7764214e3bda7a",
       "flesch": 61.1,
-      "measured_at": "2026-12-31T17:15:16Z",
+      "measured_at": "2027-01-01T12:09:03Z",
       "reason": "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen:   Reiseangebote vergleichen.“ – Keyword in eine fertige Satzscha",
       "details": [
-        "🛑 2026-12-31-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2027-01-01-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Textverständnis-Gate nicht bestanden: R17-KEYWORD-DOPPEL: Verb „vergleichen“ steht zweimal im selben Satz: „Wer jetzt seine Kosten prüfen möchte, kann hier direkt vergleichen:   Reiseangebote vergleichen.“ – Keyword in eine fertige Satzschablone gestanzt, bitte neu formulieren",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
@@ -51,14 +51,14 @@
       }
     },
     {
-      "slug": "2026-12-31-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
+      "slug": "2027-01-01-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch",
       "ready": false,
-      "sha256": "0485daf7c10e6f5d44cec802b180e3f1820c98f10475faff964b6fe16c42cf40",
+      "sha256": "adb44f7f9a1b05792c31867f782470c172da643237ec4ed193342d20f2eb4018",
       "flesch": 60.2,
-      "measured_at": "2026-12-31T17:15:51Z",
+      "measured_at": "2027-01-01T12:09:38Z",
       "reason": "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
       "details": [
-        "🛑 2026-12-31-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
+        "🛑 2027-01-01-kleiderkreislauf-im-freundeskreis-so-klappt-dein-tausch: FAKTENFRISCHE-HOLD → Entwurf bleibt erhalten, keine Veröffentlichung",
         "Faktenfrische nicht bestanden: Erstrecherche – noch nie faktengeprüft – keine Veröffentlichung ohne aktuellen Beleg",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (0 verworfen, 1 → draft)."
@@ -75,18 +75,18 @@
       }
     },
     {
-      "slug": "2026-12-31-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
+      "slug": "2027-01-01-kreditkarte-ohne-fremdwaehrungsgebuehr-2026",
       "ready": false,
-      "sha256": "2157710d341cc96f9cf407795a4b6ed679326d16b1835e86a7a4d0aacc65dac8",
+      "sha256": "f1f5274dda5ce33fbac8dd2b81bb6856f754d738361586443ccf7044dee57e6f",
       "flesch": 61.3,
-      "measured_at": "2026-12-31T17:15:53Z",
-      "reason": "Reserve-Qualitäts-Gate: Umfang: 1208 Wörter / 8913 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+      "measured_at": "2027-01-01T12:09:40Z",
+      "reason": "Reserve-Qualitäts-Gate: Umfang: 1207 Wörter / 8909 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
-        "Umfang: 1208 Wörter / 8913 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 1207 Wörter / 8909 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
-      "score": 0.958,
+      "score": 0.962,
       "parts": {
-        "spelling": 0.84,
+        "spelling": 0.86,
         "meta": 1.0,
         "structure": 1.0,
         "typography": 1.0,
@@ -96,14 +96,14 @@
       }
     },
     {
-      "slug": "2026-12-31-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
+      "slug": "2027-01-01-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen",
       "ready": false,
-      "sha256": "d939631e461860cd4c42e04c42749a3b657198b02ad48f14b3cf24297154574e",
+      "sha256": "4d0a805d781d9e55218f5b296b8f2a1986c3308c625ca396dc18913815fd04fc",
       "flesch": 66.5,
-      "measured_at": "2026-12-31T17:16:25Z",
+      "measured_at": "2027-01-01T12:10:12Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-31-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2027-01-01-lebensmittel-retten-clever-planen-statt-teuer-wegwerfen: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
@@ -119,14 +119,14 @@
       }
     },
     {
-      "slug": "2026-12-31-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
+      "slug": "2027-01-01-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage",
       "ready": false,
-      "sha256": "c93ffa83f05f1ab41264d9e36a50d366697bb00da628b0be032aae96f9f013c7",
-      "flesch": 60.4,
-      "measured_at": "2026-12-31T17:16:27Z",
-      "reason": "Reserve-Qualitäts-Gate: Umfang: 912 Wörter / 6564 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+      "sha256": "c6605691747f4c5a1129be9e518881eed3e894182b4141f2f6ed8e0073d3cbb0",
+      "flesch": 60.6,
+      "measured_at": "2027-01-01T12:10:15Z",
+      "reason": "Reserve-Qualitäts-Gate: Umfang: 900 Wörter / 6525 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
-        "Umfang: 912 Wörter / 6564 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 900 Wörter / 6525 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
       "score": 0.931,
       "parts": {
@@ -140,14 +140,14 @@
       }
     },
     {
-      "slug": "2026-12-31-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
+      "slug": "2027-01-01-stromspar-apps-so-findest-du-stromfresser-im-haushalt",
       "ready": false,
-      "sha256": "2d2f1943f7733d5898190a5134282321219e8fcde75c2a7e0956d16f9cdb48d3",
+      "sha256": "27f6ae3dd4b69e437ffda0257c96088c58c7e89973fe68b5489517d27231185e",
       "flesch": 61.1,
-      "measured_at": "2026-12-31T17:16:59Z",
+      "measured_at": "2027-01-01T12:10:46Z",
       "reason": "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
       "details": [
-        "🛑 2026-12-31-stromspar-apps-so-findest-du-stromfresser-im-haushalt: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
+        "🛑 2027-01-01-stromspar-apps-so-findest-du-stromfresser-im-haushalt: WIRD VERWORFEN (kein Artefakt, nächster Lauf versucht neues Thema)",
         "Quellen-Gate nicht bestanden: Quellenbasis fehlt – veröffentlichte Ratgeber brauchen einen nicht-leeren `quellen:`-Block im Frontmatter (M4, #1146–#1204)",
         "Ergebnis: 1/1 Artikel am Gate scheitern (1 verworfen, 0 → draft)."
       ],
@@ -163,14 +163,14 @@
       }
     },
     {
-      "slug": "2026-12-31-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
+      "slug": "2027-01-01-vorrat-planen-leicht-gemacht-so-sparst-du-beim",
       "ready": false,
-      "sha256": "2200a5c7a5ecdc7860507cd35e9a414435ef3509caad0a117606eb2343d6c1c3",
-      "flesch": 63.2,
-      "measured_at": "2026-12-31T17:17:00Z",
-      "reason": "Reserve-Qualitäts-Gate: Umfang: 1024 Wörter / 6935 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+      "sha256": "bdda9d84871a15b84f336e9ddf9ccf131e283b153b6403c7ffd0d4a98f71e65e",
+      "flesch": 62.4,
+      "measured_at": "2027-01-01T12:10:48Z",
+      "reason": "Reserve-Qualitäts-Gate: Umfang: 1018 Wörter / 6934 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
-        "Umfang: 1024 Wörter / 6935 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
+        "Umfang: 1018 Wörter / 6934 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
         "FAQ: nur 3 Fragen (Premium verlangt 4)"
       ],
       "score": 0.929,
@@ -185,15 +185,15 @@
       }
     },
     {
-      "slug": "2026-12-31-waeschetrockner-kosten-im-vergleich",
+      "slug": "2027-01-01-waeschetrockner-kosten-im-vergleich",
       "ready": false,
-      "sha256": "bab6137d7c9215aa22ab92fb1d3f88e0509769a440bb6fcb78be0810e5b8a788",
-      "flesch": 64.6,
-      "measured_at": "2026-12-31T17:17:02Z",
+      "sha256": "9259d8a83f23c7d7cd27eb8ed23f6a9021107958b6ea1c4e690212cb0a621ce9",
+      "flesch": 63.8,
+      "measured_at": "2027-01-01T12:10:50Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
       "details": [
         "RS5: 1 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Programmlänge – ein Baumwoll‑Standardprogramm dauert 45 Minuten.",
-        "Umfang: 891 Wörter / 6867 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 874 Wörter / 6763 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
       "score": 0.929,
       "parts": {
@@ -207,15 +207,15 @@
       }
     },
     {
-      "slug": "2026-12-31-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+      "slug": "2027-01-01-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
       "ready": false,
-      "sha256": "df5be875a062a4bdf9020bcf08484324d350823892c13acec92e72c099402d95",
+      "sha256": "bf50206831ad9ded58a265c6c8b65b8f0527d31b274d897445914d331245afca",
       "flesch": 60.7,
-      "measured_at": "2026-12-31T17:17:03Z",
+      "measured_at": "2027-01-01T12:10:51Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Monatlicher Vergleich – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Monatlicher Vergleich – Setze den neuen Stand nach 30 Tagen wieder ein, berechne die Differenz.",
-        "Umfang: 972 Wörter / 7408 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
+        "Umfang: 972 Wörter / 7409 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
       ],
       "score": 0.929,
       "parts": {
@@ -229,11 +229,11 @@
       }
     },
     {
-      "slug": "2026-12-31-wlan-repeater-vs-powerline",
+      "slug": "2027-01-01-wlan-repeater-vs-powerline",
       "ready": false,
-      "sha256": "af6c672448f7f613f2bed88449b59664111b5be507a35aa364d08ec27ff90f42",
+      "sha256": "fdba895cdca817fdc3063db48b7946af58148d63559a59e6129447a3762fe1f7",
       "flesch": 59.4,
-      "measured_at": "2026-12-31T17:17:05Z",
+      "measured_at": "2027-01-01T12:10:53Z",
       "reason": "Reserve-Qualitäts-Gate: RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Koppeln – Drücke den Pair‑Knopf an beiden Powerline‑Adaptern innerhalb von 2 Minuten.",
       "details": [
         "RS5: 2 Zahlenbehauptung(en) ohne Satzbeleg oder klare Modellannahme: Koppeln – Drücke den Pair‑Knopf an beiden Powerline‑Adaptern innerhalb von 2 Minuten.",
@@ -251,11 +251,11 @@
       }
     },
     {
-      "slug": "2026-12-31-wlan-verbessern-verstaerker-oder-mesh-was-passt",
+      "slug": "2027-01-01-wlan-verbessern-verstaerker-oder-mesh-was-passt",
       "ready": false,
-      "sha256": "8e50b5747a08e1369f2d618fde72ffc61aa5c8d8337c7c9f461c55589d91f483",
+      "sha256": "d0726811aaa8131eb757f74577500c6ae5c793d9f7ce1e333cfc4f0a6ca73bcd",
       "flesch": 62.3,
-      "measured_at": "2026-12-31T17:17:07Z",
+      "measured_at": "2027-01-01T12:10:55Z",
       "reason": "Reserve-Qualitäts-Gate: Umfang: 1039 Wörter / 7511 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen",
       "details": [
         "Umfang: 1039 Wörter / 7511 Zeichen; Premium verlangt mindestens 1.400 Wörter und 10.000 Zeichen"
@@ -274,7 +274,7 @@
   ],
   "measurement": {
     "kind": "full",
-    "run_id": "53001729435",
+    "run_id": "53132628056",
     "run_attempt": "1"
   }
 }
