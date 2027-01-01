@@ -28,6 +28,7 @@ cover:
     sha256: dd6e8a02842e8b6077507b03693c3440e0c54d1a8ada8f1336b6f0b29dc583a8
     geprueft_am: 2026-12-28
 faktencheck: 2026-12-17
+kurzantwort: "Du kannst Ausgaben für Büromöbel, Computer, Software, Drucker, Telefon‑ und Internetanschlüsse sowie das Arbeitszimmer in der Steuer geltend machen. Geringwertige Wirtschaftsgüter bis 800 € kannst du im Jahr der Anschaffung vollständig abschreiben; teurere Geräte werden über 3 Jahre linear abgeschrieben. Auch laufende Kosten wie Büromaterial oder Reinigungspauschalen sind abzugsfähig."
 ---
 
 Du hast dir ein Home-Office eingerichtet. Ein neuer Tisch steht im Raum. Du sitzt auf einem guten Stuhl. Dein Laptop arbeitet schnell. Doch welche Kosten mindern deine Steuer? Wo lauern teure Fallen beim Amt? Dieser Ratgeber führt dich sicher durch das Thema. Du erfährst, welche Käufe du absetzen kannst. Wir zeigen dir, wie du Fehler vermeidest. Am Ende hast du einen klaren Plan. Du kennst deine nächsten Schritte für die Steuer.

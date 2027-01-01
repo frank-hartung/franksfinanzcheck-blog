@@ -1,5 +1,5 @@
 ---
-title: "Router-Standort: So findest du einen guten Platz – WLAN"
+title: "Router-Standort: So findest du einen guten Platz"
 description: "Stelle den Router probeweise höher und frei von Hindernissen auf. Vergleiche die Signalqualität vorher und nachher am selben Platz in der Wohnung."
 date: 2026-11-11T06:30:46Z
 draft: false
@@ -28,7 +28,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 688fba6c132f69a47bb653f3f60181b45572f054c55f34a14bb4de229fefb5b0
+    sha256: 98437568b7f967ff788442b6b698c0f09a18937299a33bdf0cda74f26ff66ab2
     geprueft_am: 2027-01-01
 quellen:
   - id: "Q1"
@@ -41,6 +41,7 @@ faktenfrische_aliases:
   - "2026-11-09-wlan-frust-loesen-so-findest-du-den-besten-router-standort"
 kurzantwort: "Stelle den Router möglichst zentral und frei auf, statt ihn im Schrank zu verstecken. Wände, Metall und andere Funkquellen können das Signal schwächen oder stören. Teste mehrere Standorte: Welche Position am besten funktioniert, hängt von Wohnung und Geräten ab."
 ---
+
 
 
 
