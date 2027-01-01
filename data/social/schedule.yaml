@@ -1,20 +1,8 @@
 version: 1
-generated_at: '2026-12-31T21:35:57.781016+01:00'
+generated_at: '2027-01-01T10:39:06.856586+01:00'
 horizon_days: 14
 timezone: Europe/Berlin
 items:
-- id: mastodon:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum:zahl:2026-12-02
-  channel: mastodon
-  slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
-  angle: zahl
-  kind: evergreen
-  pillar: frugalismus
-  date: '2026-12-02'
-  time: 07:30
-  scheduled_at: '2026-12-02T07:30:00+01:00'
-  status: published
-  attempts: 1
-  reason: ''
 - id: mastodon:2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten:nutzen:2026-12-02
   channel: mastodon
   slug: 2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten
@@ -353,18 +341,6 @@ items:
   status: published
   attempts: 1
   reason: ''
-- id: pinterest:2026-08-10-dsl-wechselbonus-sichern:nutzen:2026-12-31
-  channel: pinterest
-  slug: 2026-08-10-dsl-wechselbonus-sichern
-  angle: nutzen
-  kind: launch
-  pillar: internet-dsl
-  date: '2026-12-31'
-  time: '21:15'
-  scheduled_at: '2026-12-31T21:15:00+01:00'
-  status: standby
-  attempts: 0
-  reason: kein lebender Pinterest-Token (pinterest_token.py)
 - id: mastodon:2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage:nutzen:2027-01-01
   channel: mastodon
   slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
@@ -389,15 +365,27 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:nutzen:2027-01-01
+- id: instagram:2026-08-10-dsl-wechselbonus-sichern:mythos:2027-01-01
+  channel: instagram
+  slug: 2026-08-10-dsl-wechselbonus-sichern
+  angle: mythos
+  kind: launch
+  pillar: internet-dsl
+  date: '2027-01-01'
+  time: '11:45'
+  scheduled_at: '2027-01-01T11:45:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: linkedin:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:frage:2027-01-01
   channel: linkedin
   slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
-  angle: nutzen
+  angle: frage
   kind: launch
   pillar: mietwagen
   date: '2027-01-01'
-  time: 07:45
-  scheduled_at: '2027-01-01T07:45:00+01:00'
+  time: '11:45'
+  scheduled_at: '2027-01-01T11:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
@@ -408,87 +396,39 @@ items:
   kind: launch
   pillar: mietwagen
   date: '2027-01-01'
-  time: 08:15
-  scheduled_at: '2027-01-01T08:15:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: x:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:nutzen:2027-01-01
-  channel: x
-  slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
-  angle: nutzen
-  kind: launch
-  pillar: mietwagen
-  date: '2027-01-01'
-  time: 08:45
-  scheduled_at: '2027-01-01T08:45:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: threads:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:nutzen:2027-01-01
-  channel: threads
-  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
-  angle: nutzen
-  kind: launch
-  pillar: strom-sparen
-  date: '2027-01-01'
-  time: 09:15
-  scheduled_at: '2027-01-01T09:15:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: facebook:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-01
-  channel: facebook
-  slug: 2026-08-10-dsl-wechselbonus-sichern
-  angle: nutzen
-  kind: launch
-  pillar: internet-dsl
-  date: '2027-01-01'
-  time: 09:45
-  scheduled_at: '2027-01-01T09:45:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: bluesky:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:nutzen:2027-01-01
-  channel: bluesky
-  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
-  angle: nutzen
-  kind: launch
-  pillar: internet-dsl
-  date: '2027-01-01'
   time: '12:15'
   scheduled_at: '2027-01-01T12:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:nutzen:2027-01-01
+- id: x:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:takeaway:2027-01-01
   channel: x
-  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
-  angle: nutzen
+  slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
+  angle: takeaway
   kind: launch
-  pillar: internet-dsl
+  pillar: mietwagen
   date: '2027-01-01'
   time: '13:15'
   scheduled_at: '2027-01-01T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:nutzen:2027-01-01
+- id: facebook:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:vergleich:2027-01-01
   channel: facebook
-  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
-  angle: nutzen
+  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
+  angle: vergleich
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-01'
   time: '15:15'
   scheduled_at: '2027-01-01T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-01
+- id: threads:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:frage:2027-01-01
   channel: threads
-  slug: 2026-08-10-dsl-wechselbonus-sichern
-  angle: nutzen
+  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
+  angle: frage
   kind: launch
   pillar: internet-dsl
   date: '2027-01-01'
@@ -497,10 +437,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:nutzen:2027-01-01
+- id: bluesky:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:zitat:2027-01-01
+  channel: bluesky
+  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
+  angle: zitat
+  kind: launch
+  pillar: strom-sparen
+  date: '2027-01-01'
+  time: '18:15'
+  scheduled_at: '2027-01-01T18:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: x:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:takeaway:2027-01-01
   channel: x
   slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: strom-sparen
   date: '2027-01-01'
@@ -509,10 +461,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-02
+- id: facebook:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:vergleich:2027-01-01
+  channel: facebook
+  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  angle: vergleich
+  kind: launch
+  pillar: strom-sparen
+  date: '2027-01-01'
+  time: '19:45'
+  scheduled_at: '2027-01-01T19:45:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: threads:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:zahl:2027-01-01
+  channel: threads
+  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  angle: zahl
+  kind: launch
+  pillar: strom-sparen
+  date: '2027-01-01'
+  time: '20:30'
+  scheduled_at: '2027-01-01T20:30:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: telegram:2026-08-10-dsl-wechselbonus-sichern:vergleich:2027-01-02
   channel: telegram
   slug: 2026-08-10-dsl-wechselbonus-sichern
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: internet-dsl
   date: '2027-01-02'
@@ -521,10 +497,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:nutzen:2027-01-02
+- id: bluesky:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:vergleich:2027-01-02
   channel: bluesky
   slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: mietwagen
   date: '2027-01-02'
@@ -545,10 +521,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich:nutzen:2027-01-02
+- id: threads:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich:zahl:2027-01-02
   channel: threads
   slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
-  angle: nutzen
+  angle: zahl
   kind: launch
   pillar: mietwagen
   date: '2027-01-02'
@@ -557,10 +533,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:nutzen:2027-01-02
+- id: facebook:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:takeaway:2027-01-02
   channel: facebook
   slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: mietwagen
   date: '2027-01-02'
@@ -569,22 +545,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: pinterest:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:nutzen:2027-01-02
+- id: pinterest:2026-08-10-dsl-wechselbonus-sichern:vergleich:2027-01-02
   channel: pinterest
-  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
-  angle: nutzen
+  slug: 2026-08-10-dsl-wechselbonus-sichern
+  angle: vergleich
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-02'
   time: '10:15'
   scheduled_at: '2027-01-02T10:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: instagram:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:nutzen:2027-01-02
+- id: instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:mythos:2027-01-02
   channel: instagram
-  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
-  angle: nutzen
+  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  angle: mythos
   kind: launch
   pillar: strom-sparen
   date: '2027-01-02'
@@ -593,22 +569,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:nutzen:2027-01-02
+- id: bluesky:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:zitat:2027-01-02
   channel: bluesky
-  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
-  angle: nutzen
+  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
+  angle: zitat
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-02'
   time: '12:15'
   scheduled_at: '2027-01-02T12:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-02
+- id: x:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:mythos:2027-01-02
   channel: x
-  slug: 2026-08-10-dsl-wechselbonus-sichern
-  angle: nutzen
+  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
+  angle: mythos
   kind: launch
   pillar: internet-dsl
   date: '2027-01-02'
@@ -617,24 +593,24 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:nutzen:2027-01-02
+- id: facebook:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:nutzen:2027-01-02
   channel: facebook
-  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
+  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
   angle: nutzen
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-02'
   time: '15:15'
   scheduled_at: '2027-01-02T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:nutzen:2027-01-02
+- id: threads:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:takeaway:2027-01-02
   channel: threads
-  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
-  angle: nutzen
+  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
+  angle: takeaway
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-02'
   time: '16:15'
   scheduled_at: '2027-01-02T16:15:00+01:00'
@@ -653,10 +629,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: telegram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:nutzen:2027-01-03
+- id: telegram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:zahl:2027-01-03
   channel: telegram
   slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
-  angle: nutzen
+  angle: zahl
   kind: launch
   pillar: mietwagen
   date: '2027-01-03'
@@ -665,15 +641,87 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-03
+- id: bluesky:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:vergleich:2027-01-03
   channel: bluesky
-  slug: 2026-08-10-dsl-wechselbonus-sichern
-  angle: nutzen
+  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  angle: vergleich
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-03'
   time: 08:15
   scheduled_at: '2027-01-03T08:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: x:2026-08-10-dsl-wechselbonus-sichern:thread:2027-01-03
+  channel: x
+  slug: 2026-08-10-dsl-wechselbonus-sichern
+  angle: thread
+  kind: launch
+  pillar: internet-dsl
+  date: '2027-01-03'
+  time: 08:45
+  scheduled_at: '2027-01-03T08:45:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: threads:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:mythos:2027-01-03
+  channel: threads
+  slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
+  angle: mythos
+  kind: launch
+  pillar: mietwagen
+  date: '2027-01-03'
+  time: 09:15
+  scheduled_at: '2027-01-03T09:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: facebook:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich:frage:2027-01-03
+  channel: facebook
+  slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
+  angle: frage
+  kind: launch
+  pillar: mietwagen
+  date: '2027-01-03'
+  time: 09:45
+  scheduled_at: '2027-01-03T09:45:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: pinterest:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:vergleich:2027-01-03
+  channel: pinterest
+  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  angle: vergleich
+  kind: launch
+  pillar: strom-sparen
+  date: '2027-01-03'
+  time: '10:15'
+  scheduled_at: '2027-01-03T10:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: instagram:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich:karussell:2027-01-03
+  channel: instagram
+  slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
+  angle: karussell
+  kind: launch
+  pillar: mietwagen
+  date: '2027-01-03'
+  time: '11:45'
+  scheduled_at: '2027-01-03T11:45:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: bluesky:2026-08-10-dsl-wechselbonus-sichern:frage:2027-01-03
+  channel: bluesky
+  slug: 2026-08-10-dsl-wechselbonus-sichern
+  angle: frage
+  kind: launch
+  pillar: internet-dsl
+  date: '2027-01-03'
+  time: '12:15'
+  scheduled_at: '2027-01-03T12:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
@@ -684,87 +732,15 @@ items:
   kind: launch
   pillar: konto-karten
   date: '2027-01-03'
-  time: 08:45
-  scheduled_at: '2027-01-03T08:45:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: threads:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:nutzen:2027-01-03
-  channel: threads
-  slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
-  angle: nutzen
-  kind: launch
-  pillar: mietwagen
-  date: '2027-01-03'
-  time: 09:15
-  scheduled_at: '2027-01-03T09:15:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: facebook:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich:nutzen:2027-01-03
-  channel: facebook
-  slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
-  angle: nutzen
-  kind: launch
-  pillar: mietwagen
-  date: '2027-01-03'
-  time: 09:45
-  scheduled_at: '2027-01-03T09:45:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: pinterest:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:2027-01-03
-  channel: pinterest
-  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
-  angle: nutzen
-  kind: launch
-  pillar: konto-karten
-  date: '2027-01-03'
-  time: '10:15'
-  scheduled_at: '2027-01-03T10:15:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: instagram:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich:nutzen:2027-01-03
-  channel: instagram
-  slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
-  angle: nutzen
-  kind: launch
-  pillar: mietwagen
-  date: '2027-01-03'
-  time: '11:45'
-  scheduled_at: '2027-01-03T11:45:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: bluesky:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:nutzen:2027-01-03
-  channel: bluesky
-  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
-  angle: nutzen
-  kind: launch
-  pillar: strom-sparen
-  date: '2027-01-03'
-  time: '12:15'
-  scheduled_at: '2027-01-03T12:15:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: x:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:nutzen:2027-01-03
-  channel: x
-  slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
-  angle: nutzen
-  kind: launch
-  pillar: strom-sparen
-  date: '2027-01-03'
   time: '13:15'
   scheduled_at: '2027-01-03T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:nutzen:2027-01-03
+- id: facebook:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:zahl:2027-01-03
   channel: facebook
-  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
-  angle: nutzen
+  slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  angle: zahl
   kind: launch
   pillar: strom-sparen
   date: '2027-01-03'
@@ -773,24 +749,24 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:nutzen:2027-01-03
+- id: threads:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:frage:2027-01-03
   channel: threads
-  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
-  angle: nutzen
+  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  angle: frage
   kind: launch
-  pillar: strom-sparen
+  pillar: konto-karten
   date: '2027-01-03'
   time: '16:15'
   scheduled_at: '2027-01-03T16:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:nutzen:2027-01-03
+- id: x:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:mythos:2027-01-03
   channel: x
-  slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
-  angle: nutzen
+  slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  angle: mythos
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-03'
   time: '19:15'
   scheduled_at: '2027-01-03T19:15:00+01:00'
@@ -821,22 +797,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:nutzen:2027-01-04
+- id: linkedin:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:vergleich:2027-01-04
   channel: linkedin
-  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
-  angle: nutzen
+  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
+  angle: vergleich
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-04'
   time: 07:45
   scheduled_at: '2027-01-04T07:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:2027-01-04
+- id: bluesky:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:frage:2027-01-04
   channel: bluesky
   slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
-  angle: nutzen
+  angle: frage
   kind: launch
   pillar: konto-karten
   date: '2027-01-04'
@@ -845,34 +821,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nutzen:2027-01-04
+- id: x:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:frage:2027-01-04
   channel: x
-  slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
-  angle: nutzen
+  slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
+  angle: frage
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-04'
   time: 08:45
   scheduled_at: '2027-01-04T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:2027-01-04
+- id: threads:2026-08-10-dsl-wechselbonus-sichern:zahl:2027-01-04
   channel: threads
-  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
-  angle: nutzen
+  slug: 2026-08-10-dsl-wechselbonus-sichern
+  angle: zahl
   kind: launch
-  pillar: konto-karten
+  pillar: internet-dsl
   date: '2027-01-04'
   time: 09:15
   scheduled_at: '2027-01-04T09:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:nutzen:2027-01-04
+- id: facebook:2026-08-10-dsl-wechselbonus-sichern:zahl:2027-01-04
   channel: facebook
-  slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
-  angle: nutzen
+  slug: 2026-08-10-dsl-wechselbonus-sichern
+  angle: zahl
   kind: launch
   pillar: internet-dsl
   date: '2027-01-04'
@@ -881,10 +857,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:nutzen:2027-01-04
+- id: bluesky:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:frage:2027-01-04
   channel: bluesky
   slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
-  angle: nutzen
+  angle: frage
   kind: launch
   pillar: strom-sparen
   date: '2027-01-04'
@@ -893,34 +869,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutzen:2027-01-04
+- id: x:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:takeaway:2027-01-04
   channel: x
-  slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
-  angle: nutzen
+  slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  angle: takeaway
   kind: launch
-  pillar: frugalismus
+  pillar: strom-sparen
   date: '2027-01-04'
   time: '13:15'
   scheduled_at: '2027-01-04T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nutzen:2027-01-04
+- id: facebook:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:zahl:2027-01-04
   channel: facebook
-  slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
-  angle: nutzen
+  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  angle: zahl
   kind: launch
-  pillar: strom-sparen
+  pillar: konto-karten
   date: '2027-01-04'
   time: '15:15'
   scheduled_at: '2027-01-04T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:nutzen:2027-01-04
+- id: threads:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:mythos:2027-01-04
   channel: threads
   slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
-  angle: nutzen
+  angle: mythos
   kind: launch
   pillar: strom-sparen
   date: '2027-01-04'
@@ -929,22 +905,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:nutzen:2027-01-04
+- id: x:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:mythos:2027-01-04
   channel: x
-  slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
-  angle: nutzen
+  slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  angle: mythos
   kind: launch
-  pillar: konto-karten
+  pillar: frugalismus
   date: '2027-01-04'
   time: '19:15'
   scheduled_at: '2027-01-04T19:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich:nutzen:2027-01-05
+- id: linkedin:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich:zitat:2027-01-05
   channel: linkedin
   slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
-  angle: nutzen
+  angle: zitat
   kind: launch
   pillar: mietwagen
   date: '2027-01-05'
@@ -953,10 +929,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:nutzen:2027-01-05
+- id: bluesky:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:vergleich:2027-01-05
   channel: bluesky
   slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: internet-dsl
   date: '2027-01-05'
@@ -965,12 +941,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:nutzen:2027-01-05
+- id: x:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:thread:2027-01-05
   channel: x
-  slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
-  angle: nutzen
+  slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  angle: thread
   kind: launch
-  pillar: internet-dsl
+  pillar: konto-karten
   date: '2027-01-05'
   time: 08:45
   scheduled_at: '2027-01-05T08:45:00+01:00'
@@ -989,51 +965,87 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:2027-01-05
+- id: facebook:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:takeaway:2027-01-05
   channel: facebook
-  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
-  angle: nutzen
+  slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  angle: takeaway
   kind: launch
-  pillar: konto-karten
+  pillar: frugalismus
   date: '2027-01-05'
   time: 09:45
   scheduled_at: '2027-01-05T09:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: pinterest:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:nutzen:2027-01-05
+- id: pinterest:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:2027-01-05
   channel: pinterest
-  slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
   angle: nutzen
   kind: launch
-  pillar: strom-sparen
+  pillar: konto-karten
   date: '2027-01-05'
   time: '10:15'
   scheduled_at: '2027-01-05T10:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: instagram:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:nutzen:2027-01-05
+- id: instagram:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:nutzen:2027-01-05
   channel: instagram
-  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
+  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
   angle: nutzen
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-05'
   time: '11:45'
   scheduled_at: '2027-01-05T11:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nutzen:2027-01-05
+- id: bluesky:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:mythos:2027-01-05
   channel: bluesky
   slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
-  angle: nutzen
+  angle: mythos
   kind: launch
   pillar: strom-sparen
   date: '2027-01-05'
   time: '12:15'
   scheduled_at: '2027-01-05T12:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: x:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:takeaway:2027-01-05
+  channel: x
+  slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
+  angle: takeaway
+  kind: launch
+  pillar: internet-dsl
+  date: '2027-01-05'
+  time: '13:15'
+  scheduled_at: '2027-01-05T13:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: facebook:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:vergleich:2027-01-05
+  channel: facebook
+  slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  angle: vergleich
+  kind: launch
+  pillar: konto-karten
+  date: '2027-01-05'
+  time: '15:15'
+  scheduled_at: '2027-01-05T15:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: threads:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:takeaway:2027-01-05
+  channel: threads
+  slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  angle: takeaway
+  kind: launch
+  pillar: strom-sparen
+  date: '2027-01-05'
+  time: '16:15'
+  scheduled_at: '2027-01-05T16:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
@@ -1043,42 +1055,6 @@ items:
   angle: nutzen
   kind: launch
   pillar: strom-sparen
-  date: '2027-01-05'
-  time: '13:15'
-  scheduled_at: '2027-01-05T13:15:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: facebook:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:nutzen:2027-01-05
-  channel: facebook
-  slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
-  angle: nutzen
-  kind: launch
-  pillar: strom-sparen
-  date: '2027-01-05'
-  time: '15:15'
-  scheduled_at: '2027-01-05T15:15:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: threads:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nutzen:2027-01-05
-  channel: threads
-  slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
-  angle: nutzen
-  kind: launch
-  pillar: strom-sparen
-  date: '2027-01-05'
-  time: '16:15'
-  scheduled_at: '2027-01-05T16:15:00+01:00'
-  status: planned
-  attempts: 0
-  reason: ''
-- id: x:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:nutzen:2027-01-05
-  channel: x
-  slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
-  angle: nutzen
-  kind: launch
-  pillar: konto-karten
   date: '2027-01-05'
   time: '19:15'
   scheduled_at: '2027-01-05T19:15:00+01:00'
@@ -1097,22 +1073,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:nutzen:2027-01-06
+- id: linkedin:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:nutzen:2027-01-06
   channel: linkedin
-  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
+  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
   angle: nutzen
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-06'
   time: 07:45
   scheduled_at: '2027-01-06T07:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutzen:2027-01-06
+- id: bluesky:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:vergleich:2027-01-06
   channel: bluesky
   slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: frugalismus
   date: '2027-01-06'
@@ -1121,22 +1097,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:nutzen:2027-01-06
+- id: x:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:thread:2027-01-06
   channel: x
-  slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
-  angle: nutzen
+  slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  angle: thread
   kind: launch
-  pillar: mietwagen
+  pillar: konto-karten
   date: '2027-01-06'
   time: 08:45
   scheduled_at: '2027-01-06T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutzen:2027-01-06
+- id: threads:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:frage:2027-01-06
   channel: threads
   slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
-  angle: nutzen
+  angle: frage
   kind: launch
   pillar: frugalismus
   date: '2027-01-06'
@@ -1145,12 +1121,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:nutzen:2027-01-06
+- id: facebook:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nutzen:2027-01-06
   channel: facebook
-  slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
+  slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
   angle: nutzen
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-06'
   time: 09:45
   scheduled_at: '2027-01-06T09:45:00+01:00'
@@ -1169,10 +1145,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:nutzen:2027-01-06
+- id: bluesky:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:mythos:2027-01-06
   channel: bluesky
   slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
-  angle: nutzen
+  angle: mythos
   kind: launch
   pillar: konto-karten
   date: '2027-01-06'
@@ -1181,34 +1157,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps:nutzen:2027-01-06
+- id: x:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:mythos:2027-01-06
   channel: x
-  slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
-  angle: nutzen
+  slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  angle: mythos
   kind: launch
-  pillar: frugalismus
+  pillar: mietwagen
   date: '2027-01-06'
   time: '13:15'
   scheduled_at: '2027-01-06T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden:nutzen:2027-01-06
+- id: facebook:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:takeaway:2027-01-06
   channel: facebook
-  slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
-  angle: nutzen
+  slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
+  angle: takeaway
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-06'
   time: '15:15'
   scheduled_at: '2027-01-06T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:nutzen:2027-01-06
+- id: threads:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:zahl:2027-01-06
   channel: threads
   slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
-  angle: nutzen
+  angle: zahl
   kind: launch
   pillar: konto-karten
   date: '2027-01-06'
@@ -1217,34 +1193,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen:nutzen:2027-01-06
+- id: x:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps:mythos:2027-01-06
   channel: x
-  slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
-  angle: nutzen
+  slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  angle: mythos
   kind: launch
-  pillar: strom-sparen
+  pillar: frugalismus
   date: '2027-01-06'
   time: '19:15'
   scheduled_at: '2027-01-06T19:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-07
+- id: linkedin:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:vergleich:2027-01-07
   channel: linkedin
-  slug: 2026-08-10-dsl-wechselbonus-sichern
-  angle: nutzen
+  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
+  angle: vergleich
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-07'
   time: 07:45
   scheduled_at: '2027-01-07T07:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:nutzen:2027-01-07
+- id: bluesky:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:zahl:2027-01-07
   channel: bluesky
   slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
-  angle: nutzen
+  angle: zahl
   kind: launch
   pillar: internet-dsl
   date: '2027-01-07'
@@ -1253,22 +1229,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet:takeaway:2027-01-07
+- id: x:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen:thread:2027-01-07
   channel: x
-  slug: 2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet
-  angle: takeaway
+  slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  angle: thread
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-07'
   time: 08:45
   scheduled_at: '2027-01-07T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:nutzen:2027-01-07
+- id: threads:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:takeaway:2027-01-07
   channel: threads
   slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: internet-dsl
   date: '2027-01-07'
@@ -1277,34 +1253,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutzen:2027-01-07
+- id: facebook:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:vergleich:2027-01-07
   channel: facebook
-  slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
-  angle: nutzen
+  slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
+  angle: vergleich
   kind: launch
-  pillar: frugalismus
+  pillar: konto-karten
   date: '2027-01-07'
   time: 09:45
   scheduled_at: '2027-01-07T09:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: pinterest:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:nutzen:2027-01-07
+- id: pinterest:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:takeaway:2027-01-07
   channel: pinterest
-  slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
-  angle: nutzen
+  slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
+  angle: takeaway
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-07'
   time: '10:15'
   scheduled_at: '2027-01-07T10:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: instagram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:nutzen:2027-01-07
+- id: instagram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich:frage:2027-01-07
   channel: instagram
   slug: 2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich
-  angle: nutzen
+  angle: frage
   kind: launch
   pillar: mietwagen
   date: '2027-01-07'
@@ -1313,10 +1289,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden:nutzen:2027-01-07
+- id: bluesky:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden:zitat:2027-01-07
   channel: bluesky
   slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
-  angle: nutzen
+  angle: zitat
   kind: launch
   pillar: strom-sparen
   date: '2027-01-07'
@@ -1325,34 +1301,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:nutzen:2027-01-07
+- id: x:2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet:mythos:2027-01-07
   channel: x
-  slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
-  angle: nutzen
+  slug: 2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet
+  angle: mythos
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-07'
   time: '13:15'
   scheduled_at: '2027-01-07T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:nutzen:2027-01-07
+- id: facebook:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:vergleich:2027-01-07
   channel: facebook
-  slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
-  angle: nutzen
+  slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  angle: vergleich
   kind: launch
-  pillar: konto-karten
+  pillar: mietwagen
   date: '2027-01-07'
   time: '15:15'
   scheduled_at: '2027-01-07T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden:nutzen:2027-01-07
+- id: threads:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden:vergleich:2027-01-07
   channel: threads
   slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: strom-sparen
   date: '2027-01-07'
@@ -1361,12 +1337,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:nutzen:2027-01-07
+- id: x:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:thread:2027-01-07
   channel: x
-  slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
-  angle: nutzen
+  slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  angle: thread
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-07'
   time: '19:15'
   scheduled_at: '2027-01-07T19:15:00+01:00'
@@ -1385,22 +1361,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:nutzen:2027-01-08
+- id: linkedin:2026-08-10-dsl-wechselbonus-sichern:zitat:2027-01-08
   channel: linkedin
-  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
-  angle: nutzen
+  slug: 2026-08-10-dsl-wechselbonus-sichern
+  angle: zitat
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-08'
   time: 07:45
   scheduled_at: '2027-01-08T07:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:nutzen:2027-01-08
+- id: bluesky:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:zahl:2027-01-08
   channel: bluesky
   slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
-  angle: nutzen
+  angle: zahl
   kind: launch
   pillar: konto-karten
   date: '2027-01-08'
@@ -1409,22 +1385,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:nutzen:2027-01-08
+- id: x:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:thread:2027-01-08
   channel: x
-  slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
-  angle: nutzen
+  slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
+  angle: thread
   kind: launch
-  pillar: konto-karten
+  pillar: internet-dsl
   date: '2027-01-08'
   time: 08:45
   scheduled_at: '2027-01-08T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:nutzen:2027-01-08
+- id: threads:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:mythos:2027-01-08
   channel: threads
   slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
-  angle: nutzen
+  angle: mythos
   kind: launch
   pillar: konto-karten
   date: '2027-01-08'
@@ -1433,12 +1409,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps:nutzen:2027-01-08
+- id: facebook:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:vergleich:2027-01-08
   channel: facebook
-  slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
-  angle: nutzen
+  slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
+  angle: vergleich
   kind: launch
-  pillar: frugalismus
+  pillar: internet-dsl
   date: '2027-01-08'
   time: 09:45
   scheduled_at: '2027-01-08T09:45:00+01:00'
@@ -1457,10 +1433,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:nutzen:2027-01-08
+- id: bluesky:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:vergleich:2027-01-08
   channel: bluesky
   slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: mietwagen
   date: '2027-01-08'
@@ -1469,21 +1445,21 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt:nutzen:2027-01-08
+- id: x:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:takeaway:2027-01-08
   channel: x
-  slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
-  angle: nutzen
+  slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  angle: takeaway
   kind: launch
-  pillar: strom-sparen
+  pillar: konto-karten
   date: '2027-01-08'
   time: '13:15'
   scheduled_at: '2027-01-08T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen:nutzen:2027-01-08
+- id: facebook:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden:nutzen:2027-01-08
   channel: facebook
-  slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  slug: 2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden
   angle: nutzen
   kind: launch
   pillar: strom-sparen
@@ -1493,10 +1469,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:nutzen:2027-01-08
+- id: threads:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:takeaway:2027-01-08
   channel: threads
   slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: mietwagen
   date: '2027-01-08'
@@ -1505,24 +1481,24 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte:nutzen:2027-01-08
+- id: x:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt:mythos:2027-01-08
   channel: x
-  slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
-  angle: nutzen
+  slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
+  angle: mythos
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-08'
   time: '19:15'
   scheduled_at: '2027-01-08T19:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: telegram:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:nutzen:2027-01-09
+- id: telegram:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober:frage:2027-01-09
   channel: telegram
-  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
-  angle: nutzen
+  slug: 2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober
+  angle: frage
   kind: launch
-  pillar: internet-dsl
+  pillar: strom-sparen
   date: '2027-01-09'
   time: 07:00
   scheduled_at: '2027-01-09T07:00:00+01:00'
@@ -1541,22 +1517,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen:nutzen:2027-01-09
+- id: x:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte:thread:2027-01-09
   channel: x
-  slug: 2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen
-  angle: nutzen
+  slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  angle: thread
   kind: launch
-  pillar: mietwagen
+  pillar: internet-dsl
   date: '2027-01-09'
   time: 08:45
   scheduled_at: '2027-01-09T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps:nutzen:2027-01-09
+- id: threads:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps:vergleich:2027-01-09
   channel: threads
   slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: frugalismus
   date: '2027-01-09'
@@ -1565,34 +1541,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:nutzen:2027-01-09
+- id: facebook:2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet:vergleich:2027-01-09
   channel: facebook
-  slug: 2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier
-  angle: nutzen
+  slug: 2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet
+  angle: vergleich
   kind: launch
-  pillar: konto-karten
+  pillar: internet-dsl
   date: '2027-01-09'
   time: 09:45
   scheduled_at: '2027-01-09T09:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: pinterest:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nutzen:2027-01-09
+- id: pinterest:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:takeaway:2027-01-09
   channel: pinterest
-  slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
-  angle: nutzen
+  slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
+  angle: takeaway
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-09'
   time: '10:15'
   scheduled_at: '2027-01-09T10:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: instagram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-09
+- id: instagram:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen:karussell:2027-01-09
   channel: instagram
-  slug: 2026-08-10-dsl-wechselbonus-sichern
-  angle: nutzen
+  slug: 2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen
+  angle: karussell
   kind: launch
   pillar: internet-dsl
   date: '2027-01-09'
@@ -1601,10 +1577,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen:nutzen:2027-01-09
+- id: bluesky:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen:takeaway:2027-01-09
   channel: bluesky
   slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: strom-sparen
   date: '2027-01-09'
@@ -1613,34 +1589,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:nutzen:2027-01-09
+- id: x:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen:frage:2027-01-09
   channel: x
-  slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
-  angle: nutzen
+  slug: 2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen
+  angle: frage
   kind: launch
-  pillar: internet-dsl
+  pillar: mietwagen
   date: '2027-01-09'
   time: '13:15'
   scheduled_at: '2027-01-09T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:nutzen:2027-01-09
+- id: facebook:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:nutzen:2027-01-09
   channel: facebook
-  slug: 2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub
+  slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
   angle: nutzen
   kind: launch
-  pillar: mietwagen
+  pillar: strom-sparen
   date: '2027-01-09'
   time: '15:15'
   scheduled_at: '2027-01-09T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen:nutzen:2027-01-09
+- id: threads:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen:takeaway:2027-01-09
   channel: threads
   slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: strom-sparen
   date: '2027-01-09'
@@ -1649,12 +1625,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:nutzen:2027-01-09
+- id: x:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:thread:2027-01-09
   channel: x
-  slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
-  angle: nutzen
+  slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  angle: thread
   kind: launch
-  pillar: konto-karten
+  pillar: internet-dsl
   date: '2027-01-09'
   time: '19:15'
   scheduled_at: '2027-01-09T19:15:00+01:00'
@@ -1685,22 +1661,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:nutzen:2027-01-10
+- id: x:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:nutzen:2027-01-10
   channel: x
-  slug: 2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen
+  slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
   angle: nutzen
   kind: launch
-  pillar: internet-dsl
+  pillar: konto-karten
   date: '2027-01-10'
   time: 08:45
   scheduled_at: '2027-01-10T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet:nutzen:2027-01-10
+- id: threads:2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet:zahl:2027-01-10
   channel: threads
   slug: 2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet
-  angle: nutzen
+  angle: zahl
   kind: launch
   pillar: internet-dsl
   date: '2027-01-10'
@@ -1709,36 +1685,36 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:nutzen:2027-01-10
+- id: facebook:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps:takeaway:2027-01-10
   channel: facebook
-  slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
-  angle: nutzen
+  slug: 2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps
+  angle: takeaway
   kind: launch
-  pillar: internet-dsl
+  pillar: frugalismus
   date: '2027-01-10'
   time: 09:45
   scheduled_at: '2027-01-10T09:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: pinterest:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutzen:2027-01-10
+- id: pinterest:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:zahl:2027-01-10
   channel: pinterest
-  slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
-  angle: nutzen
+  slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
+  angle: zahl
   kind: launch
-  pillar: frugalismus
+  pillar: strom-sparen
   date: '2027-01-10'
   time: '10:15'
   scheduled_at: '2027-01-10T10:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: instagram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas:nutzen:2027-01-10
+- id: instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:zahl:2027-01-10
   channel: instagram
-  slug: 2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas
-  angle: nutzen
+  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  angle: zahl
   kind: launch
-  pillar: strom-sparen
+  pillar: konto-karten
   date: '2027-01-10'
   time: '11:45'
   scheduled_at: '2027-01-10T11:45:00+01:00'
@@ -1757,34 +1733,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum:nutzen:2027-01-10
+- id: x:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:nutzen:2027-01-10
   channel: x
-  slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  slug: 2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen
   angle: nutzen
   kind: launch
-  pillar: frugalismus
+  pillar: internet-dsl
   date: '2027-01-10'
   time: '13:15'
   scheduled_at: '2027-01-10T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:nutzen:2027-01-10
+- id: facebook:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen:zahl:2027-01-10
   channel: facebook
-  slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
-  angle: nutzen
+  slug: 2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen
+  angle: zahl
   kind: launch
-  pillar: konto-karten
+  pillar: strom-sparen
   date: '2027-01-10'
   time: '15:15'
   scheduled_at: '2027-01-10T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:nutzen:2027-01-10
+- id: threads:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:vergleich:2027-01-10
   channel: threads
   slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: strom-sparen
   date: '2027-01-10'
@@ -1793,12 +1769,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich:nutzen:2027-01-10
+- id: x:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum:mythos:2027-01-10
   channel: x
-  slug: 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich
-  angle: nutzen
+  slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  angle: mythos
   kind: launch
-  pillar: konto-karten
+  pillar: frugalismus
   date: '2027-01-10'
   time: '19:15'
   scheduled_at: '2027-01-10T19:15:00+01:00'
@@ -1817,10 +1793,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:2027-01-11
+- id: linkedin:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:zitat:2027-01-11
   channel: linkedin
   slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
-  angle: nutzen
+  angle: zitat
   kind: launch
   pillar: konto-karten
   date: '2027-01-11'
@@ -1829,10 +1805,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:nutzen:2027-01-11
+- id: bluesky:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:mythos:2027-01-11
   channel: bluesky
   slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
-  angle: nutzen
+  angle: mythos
   kind: launch
   pillar: internet-dsl
   date: '2027-01-11'
@@ -1841,22 +1817,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler:zahl:2027-01-11
+- id: x:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich:mythos:2027-01-11
   channel: x
-  slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
-  angle: zahl
+  slug: 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich
+  angle: mythos
   kind: launch
-  pillar: frugalismus
+  pillar: konto-karten
   date: '2027-01-11'
   time: 08:45
   scheduled_at: '2027-01-11T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:nutzen:2027-01-11
+- id: threads:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:vergleich:2027-01-11
   channel: threads
   slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: internet-dsl
   date: '2027-01-11'
@@ -1865,10 +1841,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet:nutzen:2027-01-11
+- id: facebook:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte:zahl:2027-01-11
   channel: facebook
-  slug: 2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet
-  angle: nutzen
+  slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
+  angle: zahl
   kind: launch
   pillar: internet-dsl
   date: '2027-01-11'
@@ -1889,10 +1865,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:nutzen:2027-01-11
+- id: bluesky:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:vergleich:2027-01-11
   channel: bluesky
   slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: konto-karten
   date: '2027-01-11'
@@ -1901,21 +1877,21 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer:takeaway:2027-01-11
+- id: x:2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler:nutzen:2027-01-11
   channel: x
-  slug: 2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer
-  angle: takeaway
+  slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  angle: nutzen
   kind: launch
-  pillar: strom-sparen
+  pillar: frugalismus
   date: '2027-01-11'
   time: '13:15'
   scheduled_at: '2027-01-11T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:nutzen:2027-01-11
+- id: facebook:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt:nutzen:2027-01-11
   channel: facebook
-  slug: 2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn
+  slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
   angle: nutzen
   kind: launch
   pillar: strom-sparen
@@ -1925,10 +1901,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:nutzen:2027-01-11
+- id: threads:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:vergleich:2027-01-11
   channel: threads
   slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: konto-karten
   date: '2027-01-11'
@@ -1937,22 +1913,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster:nutzen:2027-01-11
+- id: x:2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer:frage:2027-01-11
   channel: x
-  slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
-  angle: nutzen
+  slug: 2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer
+  angle: frage
   kind: launch
-  pillar: frugalismus
+  pillar: strom-sparen
   date: '2027-01-11'
   time: '19:15'
   scheduled_at: '2027-01-11T19:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:nutzen:2027-01-12
+- id: linkedin:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:takeaway:2027-01-12
   channel: linkedin
   slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: strom-sparen
   date: '2027-01-12'
@@ -1973,22 +1949,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser:nutzen:2027-01-12
+- id: x:2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster:mythos:2027-01-12
   channel: x
-  slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
-  angle: nutzen
+  slug: 2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster
+  angle: mythos
   kind: launch
-  pillar: strom-sparen
+  pillar: frugalismus
   date: '2027-01-12'
   time: 08:45
   scheduled_at: '2027-01-12T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt:nutzen:2027-01-12
+- id: threads:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt:zahl:2027-01-12
   channel: threads
   slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
-  angle: nutzen
+  angle: zahl
   kind: launch
   pillar: strom-sparen
   date: '2027-01-12'
@@ -1997,10 +1973,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:nutzen:2027-01-12
+- id: facebook:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke:frage:2027-01-12
   channel: facebook
-  slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
-  angle: nutzen
+  slug: 2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke
+  angle: frage
   kind: launch
   pillar: internet-dsl
   date: '2027-01-12'
@@ -2009,34 +1985,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: pinterest:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:nutzen:2027-01-12
+- id: pinterest:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:takeaway:2027-01-12
   channel: pinterest
-  slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
-  angle: nutzen
+  slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  angle: takeaway
   kind: launch
-  pillar: konto-karten
+  pillar: frugalismus
   date: '2027-01-12'
   time: '10:15'
   scheduled_at: '2027-01-12T10:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: instagram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nutzen:2027-01-12
+- id: instagram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:nutzen:2027-01-12
   channel: instagram
-  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
   angle: nutzen
   kind: launch
-  pillar: konto-karten
+  pillar: strom-sparen
   date: '2027-01-12'
   time: '11:45'
   scheduled_at: '2027-01-12T11:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte:nutzen:2027-01-12
+- id: bluesky:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte:frage:2027-01-12
   channel: bluesky
   slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
-  angle: nutzen
+  angle: frage
   kind: launch
   pillar: internet-dsl
   date: '2027-01-12'
@@ -2045,34 +2021,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag:nutzen:2027-01-12
+- id: x:2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser:mythos:2027-01-12
   channel: x
-  slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
-  angle: nutzen
+  slug: 2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser
+  angle: mythos
   kind: launch
-  pillar: frugalismus
+  pillar: strom-sparen
   date: '2027-01-12'
   time: '13:15'
   scheduled_at: '2027-01-12T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen:nutzen:2027-01-12
+- id: facebook:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen:frage:2027-01-12
   channel: facebook
-  slug: 2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen
-  angle: nutzen
+  slug: 2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen
+  angle: frage
   kind: launch
-  pillar: mietwagen
+  pillar: konto-karten
   date: '2027-01-12'
   time: '15:15'
   scheduled_at: '2027-01-12T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte:nutzen:2027-01-12
+- id: threads:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte:takeaway:2027-01-12
   channel: threads
   slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: internet-dsl
   date: '2027-01-12'
@@ -2081,12 +2057,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt:nutzen:2027-01-12
+- id: x:2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag:frage:2027-01-12
   channel: x
-  slug: 2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt
-  angle: nutzen
+  slug: 2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag
+  angle: frage
   kind: launch
-  pillar: internet-dsl
+  pillar: frugalismus
   date: '2027-01-12'
   time: '19:15'
   scheduled_at: '2027-01-12T19:15:00+01:00'
@@ -2105,10 +2081,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:nutzen:2027-01-13
+- id: linkedin:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:zitat:2027-01-13
   channel: linkedin
   slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
-  angle: nutzen
+  angle: zitat
   kind: launch
   pillar: internet-dsl
   date: '2027-01-13'
@@ -2117,10 +2093,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen:nutzen:2027-01-13
+- id: bluesky:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen:zitat:2027-01-13
   channel: bluesky
   slug: 2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen
-  angle: nutzen
+  angle: zitat
   kind: launch
   pillar: mietwagen
   date: '2027-01-13'
@@ -2129,12 +2105,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026:nutzen:2027-01-13
+- id: x:2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt:frage:2027-01-13
   channel: x
-  slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
-  angle: nutzen
+  slug: 2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt
+  angle: frage
   kind: launch
-  pillar: frugalismus
+  pillar: internet-dsl
   date: '2027-01-13'
   time: 08:45
   scheduled_at: '2027-01-13T08:45:00+01:00'
@@ -2153,12 +2129,12 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt:nutzen:2027-01-13
+- id: facebook:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:vergleich:2027-01-13
   channel: facebook
-  slug: 2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt
-  angle: nutzen
+  slug: 2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen
+  angle: vergleich
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-13'
   time: 09:45
   scheduled_at: '2027-01-13T09:45:00+01:00'
@@ -2177,10 +2153,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:nutzen:2027-01-13
+- id: bluesky:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:frage:2027-01-13
   channel: bluesky
   slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
-  angle: nutzen
+  angle: frage
   kind: launch
   pillar: internet-dsl
   date: '2027-01-13'
@@ -2189,34 +2165,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause:nutzen:2027-01-13
+- id: x:2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026:nutzen:2027-01-13
   channel: x
-  slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   angle: nutzen
   kind: launch
-  pillar: internet-dsl
+  pillar: frugalismus
   date: '2027-01-13'
   time: '13:15'
   scheduled_at: '2027-01-13T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte:nutzen:2027-01-13
+- id: facebook:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:takeaway:2027-01-13
   channel: facebook
-  slug: 2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte
-  angle: nutzen
+  slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
+  angle: takeaway
   kind: launch
-  pillar: internet-dsl
+  pillar: konto-karten
   date: '2027-01-13'
   time: '15:15'
   scheduled_at: '2027-01-13T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:nutzen:2027-01-13
+- id: threads:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:takeaway:2027-01-13
   channel: threads
   slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: internet-dsl
   date: '2027-01-13'
@@ -2225,22 +2201,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich:nutzen:2027-01-13
+- id: x:2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause:mythos:2027-01-13
   channel: x
-  slug: 2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich
-  angle: nutzen
+  slug: 2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause
+  angle: mythos
   kind: launch
-  pillar: frugalismus
+  pillar: internet-dsl
   date: '2027-01-13'
   time: '19:15'
   scheduled_at: '2027-01-13T19:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: linkedin:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:nutzen:2027-01-14
+- id: linkedin:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden:takeaway:2027-01-14
   channel: linkedin
   slug: 2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: strom-sparen
   date: '2027-01-14'
@@ -2249,10 +2225,10 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:nutzen:2027-01-14
+- id: bluesky:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:zahl:2027-01-14
   channel: bluesky
   slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
-  angle: nutzen
+  angle: zahl
   kind: launch
   pillar: konto-karten
   date: '2027-01-14'
@@ -2261,22 +2237,22 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet:nutzen:2027-01-14
+- id: x:2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich:zahl:2027-01-14
   channel: x
-  slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
-  angle: nutzen
+  slug: 2026-09-04-finanzielle-freiheit-erreichen-denke-dich-reich
+  angle: zahl
   kind: launch
-  pillar: strom-sparen
+  pillar: frugalismus
   date: '2027-01-14'
   time: 08:45
   scheduled_at: '2027-01-14T08:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:nutzen:2027-01-14
+- id: threads:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen:vergleich:2027-01-14
   channel: threads
   slug: 2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahlen
-  angle: nutzen
+  angle: vergleich
   kind: launch
   pillar: konto-karten
   date: '2027-01-14'
@@ -2285,46 +2261,46 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum:nutzen:2027-01-14
+- id: facebook:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:frage:2027-01-14
   channel: facebook
-  slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
-  angle: nutzen
+  slug: 2026-08-26-handytarif-vergleichen-2026-guenstige-tarife
+  angle: frage
   kind: launch
-  pillar: frugalismus
+  pillar: internet-dsl
   date: '2027-01-14'
   time: 09:45
   scheduled_at: '2027-01-14T09:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: pinterest:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet:nutzen:2027-01-14
+- id: pinterest:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren:zahl:2027-01-14
   channel: pinterest
-  slug: 2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet
-  angle: nutzen
+  slug: 2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren
+  angle: zahl
   kind: launch
-  pillar: internet-dsl
+  pillar: konto-karten
   date: '2027-01-14'
   time: '10:15'
   scheduled_at: '2027-01-14T10:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: instagram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026:nutzen:2027-01-14
+- id: instagram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel:takeaway:2027-01-14
   channel: instagram
-  slug: 2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026
-  angle: nutzen
+  slug: 2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel
+  angle: takeaway
   kind: launch
-  pillar: strom-sparen
+  pillar: internet-dsl
   date: '2027-01-14'
   time: '11:45'
   scheduled_at: '2027-01-14T11:45:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: bluesky:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:nutzen:2027-01-14
+- id: bluesky:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:frage:2027-01-14
   channel: bluesky
   slug: 2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen
-  angle: nutzen
+  angle: frage
   kind: launch
   pillar: internet-dsl
   date: '2027-01-14'
@@ -2333,34 +2309,34 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit:nutzen:2027-01-14
+- id: x:2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet:frage:2027-01-14
   channel: x
-  slug: 2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit
-  angle: nutzen
+  slug: 2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet
+  angle: frage
   kind: launch
-  pillar: frugalismus
+  pillar: strom-sparen
   date: '2027-01-14'
   time: '13:15'
   scheduled_at: '2027-01-14T13:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: facebook:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich:nutzen:2027-01-14
+- id: facebook:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen:zahl:2027-01-14
   channel: facebook
-  slug: 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich
-  angle: nutzen
+  slug: 2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-schnaeppchen
+  angle: zahl
   kind: launch
-  pillar: konto-karten
+  pillar: mietwagen
   date: '2027-01-14'
   time: '15:15'
   scheduled_at: '2027-01-14T15:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-- id: threads:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:nutzen:2027-01-14
+- id: threads:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen:takeaway:2027-01-14
   channel: threads
   slug: 2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen
-  angle: nutzen
+  angle: takeaway
   kind: launch
   pillar: internet-dsl
   date: '2027-01-14'
@@ -2369,16 +2345,159 @@ items:
   status: planned
   attempts: 0
   reason: ''
-- id: x:2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort:nutzen:2027-01-14
+- id: x:2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit:thread:2027-01-14
   channel: x
-  slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
-  angle: nutzen
+  slug: 2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit
+  angle: thread
   kind: launch
-  pillar: strom-sparen
+  pillar: frugalismus
   date: '2027-01-14'
   time: '19:15'
   scheduled_at: '2027-01-14T19:15:00+01:00'
   status: planned
   attempts: 0
   reason: ''
-gate_sperrungen: {}
+- id: mastodon:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:vergleich:2027-01-15
+  channel: mastodon
+  slug: 2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden
+  angle: vergleich
+  kind: evergreen
+  pillar: konto-karten
+  date: '2027-01-15'
+  time: 07:30
+  scheduled_at: '2027-01-15T07:30:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: linkedin:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:nutzen:2027-01-15
+  channel: linkedin
+  slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  angle: nutzen
+  kind: launch
+  pillar: frugalismus
+  date: '2027-01-15'
+  time: 07:45
+  scheduled_at: '2027-01-15T07:45:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: bluesky:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum:vergleich:2027-01-15
+  channel: bluesky
+  slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  angle: vergleich
+  kind: launch
+  pillar: frugalismus
+  date: '2027-01-15'
+  time: 08:15
+  scheduled_at: '2027-01-15T08:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: x:2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort:nutzen:2027-01-15
+  channel: x
+  slug: 2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort
+  angle: nutzen
+  kind: launch
+  pillar: strom-sparen
+  date: '2027-01-15'
+  time: 08:45
+  scheduled_at: '2027-01-15T08:45:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: threads:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum:mythos:2027-01-15
+  channel: threads
+  slug: 2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum
+  angle: mythos
+  kind: launch
+  pillar: frugalismus
+  date: '2027-01-15'
+  time: 09:15
+  scheduled_at: '2027-01-15T09:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: facebook:2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler:zahl:2027-01-15
+  channel: facebook
+  slug: 2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler
+  angle: zahl
+  kind: launch
+  pillar: frugalismus
+  date: '2027-01-15'
+  time: 09:45
+  scheduled_at: '2027-01-15T09:45:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: mastodon:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan:takeaway:2027-01-15
+  channel: mastodon
+  slug: 2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
+  angle: takeaway
+  kind: evergreen
+  pillar: frugalismus
+  date: '2027-01-15'
+  time: '11:30'
+  scheduled_at: '2027-01-15T11:30:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: bluesky:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich:vergleich:2027-01-15
+  channel: bluesky
+  slug: 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich
+  angle: vergleich
+  kind: launch
+  pillar: konto-karten
+  date: '2027-01-15'
+  time: '12:15'
+  scheduled_at: '2027-01-15T12:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: x:2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug:mythos:2027-01-15
+  channel: x
+  slug: 2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug
+  angle: mythos
+  kind: launch
+  pillar: frugalismus
+  date: '2027-01-15'
+  time: '13:15'
+  scheduled_at: '2027-01-15T13:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: facebook:2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer:frage:2027-01-15
+  channel: facebook
+  slug: 2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer
+  angle: frage
+  kind: launch
+  pillar: strom-sparen
+  date: '2027-01-15'
+  time: '15:15'
+  scheduled_at: '2027-01-15T15:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: threads:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich:zahl:2027-01-15
+  channel: threads
+  slug: 2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich
+  angle: zahl
+  kind: launch
+  pillar: konto-karten
+  date: '2027-01-15'
+  time: '16:15'
+  scheduled_at: '2027-01-15T16:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
+- id: x:2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist:nutzen:2027-01-15
+  channel: x
+  slug: 2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist
+  angle: nutzen
+  kind: launch
+  pillar: konto-karten
+  date: '2027-01-15'
+  time: '19:15'
+  scheduled_at: '2027-01-15T19:15:00+01:00'
+  status: planned
+  attempts: 0
+  reason: ''
