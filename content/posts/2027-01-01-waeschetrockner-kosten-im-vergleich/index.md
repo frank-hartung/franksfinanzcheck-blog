@@ -159,6 +159,11 @@ Prüfe regelmäßig deine Stromtarife und passe das Nutzungsverhalten an.
 So erhältst du Komfort, ohne das Budget zu belasten.  
 Ein jährlicher Check reicht, um die Kosten im Griff zu behalten.  
 
+
+
+**Weiterlesen:** [Ratgeber Strom Sparen](../../pillar/strom-sparen/)
+**Lesetipp:** [Heizperiode Beginn 2026: Warum der Gas-Check im Oktober](../../posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/)
+
 ## Häufige Fragen
 
 ### Wie viel Strom verbraucht ein durchschnittlicher Trockner pro Jahr?

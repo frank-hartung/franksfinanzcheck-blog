@@ -1,6 +1,6 @@
 ---
 lastmod: 2026-12-05
-title: "Preisgarantie Gas 2026: So sicherst du dir günstige Tarife"
+title: "Preisgarantie Gas: So sicherst du günstige Tarife"
 description: "Lege zwei Gasangebote nebeneinander: Rechne mit demselben Jahresverbrauch und prüfe, ob die Preisgarantie so lange läuft wie der Vertrag."
 date: 2026-08-12T08:35:12Z
 draft: false
@@ -17,7 +17,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 6d8e5bf3c9a921b7befccacebb930118b648b642417acd8576c1915d103d1fc8
+    sha256: ae097a0b4d0c7c162733e94b3e09ee09af69b4157d4ee946b036079d88fa5d31
     geprueft_am: 2027-01-01
 kurzantwort: "Für einen belastbaren Gasvergleich brauchst du Postleitzahl und echten Jahresverbrauch. Blende Boni zunächst aus, sortiere nach Gesamtpreis und prüfe anschließend Arbeitspreis, Grundpreis, Vertragslaufzeit, Kündigungsfrist und Garantieumfang auf der Anbieterseite. Rechne Jahr eins und das Folgejahr getrennt; meide Vorkasse und unpassende Paketmengen."
 social_posted: true
@@ -42,7 +42,6 @@ quellen:
     herausgeber: "Bundesnetzagentur"
 faktencheck: 2026-12-31
 ---
-
 
 Ein Tarifportal findet in Sekunden hunderte Gastarife. Danach kommt die echte Arbeit: Filter zurücksetzen, Bonus ausblenden und schauen, ob [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) und Laufzeit zueinander passen.
 
