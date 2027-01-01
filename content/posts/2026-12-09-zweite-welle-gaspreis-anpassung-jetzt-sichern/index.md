@@ -128,7 +128,7 @@ Ein Wechsel ist nur ein Teil der Lösung. Du kannst auch weniger verbrauchen. Da
 
 Viele Menschen verlieren Geld durch kleine Fehler. Diese Fallen kannst du leicht umgehen.
 
-| Fehler | Warum er teuer wird | Wie du ihn vermeidest |
+| Stolperfalle | Warum sie ins Geld geht | Deine Gegenmaßnahme |
 |------------------|----------------------|-----------------------|
 | Frist verpassen | Du zahlst eine Strafe oder doppelt | Schreibe den Termin groß in den Kalender |
 | Nur auf den Preis schauen | Hohe feste Gebühren fressen den Gewinn | Vergleiche immer die Summe für das Jahr |
