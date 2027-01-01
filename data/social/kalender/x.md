@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – X (Twitter)
 
-> Automatisch aktualisiert: 01.01.2027 14:47 (Europe/Berlin)  
+> Automatisch aktualisiert: 01.01.2027 22:44 (Europe/Berlin)  
 > Profil: https://x.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `x.ics`
 
@@ -12,19 +12,16 @@
 
 ## Kommende Beiträge
 
-### Fr, 01. Januar 2027
-- **19:15** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
 ### Sa, 02. Januar 2027
-- **08:45** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
-- **13:15** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
+- **08:45** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
-- **19:15** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
-### So, 03. Januar 2027
-- **08:45** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
+- **13:15** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
+- **19:15** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
+### So, 03. Januar 2027
+- **08:45** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
 - **13:15** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
 - **19:15** ⏳ Preisgarantie Gas: So sicherst du günstige Tarife — _nutzen_ · Launch  

@@ -6,54 +6,39 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Telegram (Kanal)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:telegram:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgaran
- tie-gas:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20270101T134722Z
-DTSTART:20270101T170000Z
-DTEND:20270101T171500Z
-SUMMARY:Telegram (Kanal): Sicher heizen: Welche Kosten sind geschützt 
- (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-
- so-schuetzt-dich-eine-preisgarantie-gas/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
- uetzt-dich-eine-preisgarantie-gas/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
- tzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20270101T134722Z
+UID:telegram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
+ -tarife-fuer-2026:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20270101T214400Z
 DTSTART:20270102T060000Z
 DTEND:20270102T061500Z
-SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
- klich entstehen (nutzen)
+SUMMARY:Telegram (Kanal): Preisgarantie Gas: So sicherst du günstige T
+ arife (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-i
- m-ausland-gebuehren-vermeiden/
-URL:https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausl
- and-gebuehren-vermeiden/
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-
+ gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
+ -sicherst-du-dir-guenstige-tarife-fuer-2026/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:telegram:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-
- ehrlich:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20270101T134722Z
+UID:telegram:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-an
+ bieterwechsel:nutzen:2027-01-03@franksfinanzcheck.de
+DTSTAMP:20270101T214400Z
 DTSTART:20270103T060000Z
 DTEND:20270103T061500Z
-SUMMARY:Telegram (Kanal): Ferienwohnungen vergleichen: Was kostet eine
-  Nacht (nutzen)
+SUMMARY:Telegram (Kanal): DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten 
+ und Effektivpreis (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Telegram (Kanal)\n
- Artikel: https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-
- vergleich-so-rechnest-du-kosten-ehrlich/
-URL:https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergle
- ich-so-rechnest-du-kosten-ehrlich/
+ Artikel: https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-w
+ echseln-praxis-tipps-fuer-den-anbieterwechsel/
+URL:https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechsel
+ n-praxis-tipps-fuer-den-anbieterwechsel/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im
  -oktober:nutzen:2027-01-09@franksfinanzcheck.de
-DTSTAMP:20270101T134722Z
+DTSTAMP:20270101T214400Z
 DTSTART:20270109T060000Z
 DTEND:20270109T061500Z
 SUMMARY:Telegram (Kanal): Heizperiode Beginn 2026: Warum der Gas-Check
@@ -68,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tari
  f-fallen:nutzen:2027-01-10@franksfinanzcheck.de
-DTSTAMP:20270101T134722Z
+DTSTAMP:20270101T214400Z
 DTSTART:20270110T060000Z
 DTEND:20270110T061500Z
 SUMMARY:Telegram (Kanal): Handy-Kosten senken: So entlarvst du teure T

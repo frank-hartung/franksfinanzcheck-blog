@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 01.01.2027 14:47 (Europe/Berlin)  
+> Automatisch aktualisiert: 01.01.2027 22:44 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -45,6 +45,7 @@
 
 ## Zuletzt veröffentlicht
 
+- ✅ 01.01.2027 22:43 · Carsharing oder eigenes Auto: Welche Kosten fallen → https://mastodon.social/@FranksFinanzcheck/117888767619479017
 - ✅ 01.01.2027 14:47 · Weihnachten Budget planen: Geschenke und Feiertage → https://mastodon.social/@FranksFinanzcheck/117886893420684037
 - ✅ 30.12.2026 21:18 · Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich → https://mastodon.social/@FranksFinanzcheck/117877106526006125
 - ✅ 30.12.2026 13:56 · Gasabschlag berechnen: So prüfst du den monatlichen Betrag → https://mastodon.social/@FranksFinanzcheck/117875370951734918
@@ -54,7 +55,6 @@
 - ✅ 25.12.2026 13:22 · Gasrechnung in 60 Minuten: Ablauf für Tarif und Heizung → https://mastodon.social/@FranksFinanzcheck/117846924284039901
 - ✅ 23.12.2026 20:38 · 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen → https://mastodon.social/@FranksFinanzcheck/117837312550475833
 - ✅ 23.12.2026 13:27 · Finanzieller Puffer: Der Rechenweg in fünf Minuten → https://mastodon.social/@FranksFinanzcheck/117835620355071926
-- ✅ 21.12.2026 14:13 · 50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum → https://mastodon.social/@FranksFinanzcheck/117824474849347306
 
 ## Zurückgestellt (Autopilot hat blockiert)
 

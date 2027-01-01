@@ -2196,6 +2196,23 @@ history:
     #Frugalismus #Geldsparen #Tagesgeld #Zinsen'
   ref: '117886893420684037'
   ai: false
+- posted_at: '2027-01-01T22:43:52.644077+01:00'
+  channel: mastodon
+  slug: 2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich
+  title: 'Carsharing oder eigenes Auto: Welche Kosten fallen'
+  angle: nutzen
+  url: https://mastodon.social/@FranksFinanzcheck/117888767619479017
+  ok: true
+  text: 'Spare hunderte Euro im Monat, wenn du Carsharing nutzt.
+
+    In unserer Modellrechnung verursacht ein eigenes Auto bereits hunderte Euro Kosten
+    pro Monat, ohne einen Meter zu fahren (bei 5.000 km/Jahr).
+
+    https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+    #Mietwagen #Reise #CarsharingKosten #AutoTeilen'
+  ref: '117888767619479017'
+  ai: true
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2221,4 +2238,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2027-01-01T14:47:20.321572+01:00'
+updated_at: '2027-01-01T22:43:58.259345+01:00'
