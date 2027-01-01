@@ -1,9 +1,9 @@
 # 📌 PINTEREST-REPORT
 
-**Stand:** 2027-01-01 13:01 UTC · Modus: FIX
+**Stand:** 2027-01-01 16:52 UTC · Modus: FIX
 
-**Report-Schema:** 5 · **Geprüfte Artikel:** 182 (live: 96 · geparkt: 86)
-**Quellfingerabdruck:** `bc6d13dac8f03acfb9d585a798ec206baac0ba571f48ef2e36a5a0b53e2b95d4`
+**Report-Schema:** 5 · **Geprüfte Artikel:** 183 (live: 96 · geparkt: 87)
+**Quellfingerabdruck:** `025e1aa70fd7499f6a45baac7b639fe9ab833a3e02d8cad824c861a68e3fc30a`
 
 Probleme: 0 · Geheilt: 0
 
