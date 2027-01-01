@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 7e7033c2dfae0052290dbdd1bc91f4fa54305ac4a5002b2628254fb9e8f3b6e9
+    sha256: 4f93bc2d6dec5442fcd4c2db111096795050cc4b25de9dd427c6072863988fe3
     geprueft_am: 2027-01-01
 faktenfrische_aliases:
   - "2026-11-24-strom-sparen-sommer-10-smarte-tipps-fuer-heisse-tage"
@@ -72,7 +72,7 @@ Frugalismus zeigt, dass du auch bei hohen Temperaturen Geld sparen kannst.
 
 Strom sparen Sommer bedeutet, den Verbrauch zu senken, bevor du die nächste Rechnung öffnest.  
 Du schaffst sofort mehr Spielraum im Budget.  
-So bleibt mehr Geld für deine Wünsche.  
+Mehr Geld bleibt für deine Wünsche.  
 
 **Das Wichtigste in Kürze**  
 - Nutze natürliche Kühlung, bevor du die Klimaanlage einschaltest.
@@ -94,12 +94,12 @@ Eine alte Klimaanlage verbraucht oft das Dreifache eines modernen Modells.
 Im Stand‑by‑Modus zieht das nächtliche Laden von Smartphones weiterhin Strom.  
 
 ## Wie nutzt du die Klimaanlage effizient?
-Eine gut eingestellte Klimaanlage senkt die Raumtemperatur um 5 °C – Beispielrechnung.  
-Stelle die Temperatur auf 24 °C ein – Beispielrechnung, das reicht für Komfort und schont den Geldbeutel.  
+Eine gut eingestellte Klimaanlage senkt die Raumtemperatur um 5 °C – Beispielrechnung.  
+Stelle die Temperatur auf 24 °C ein – Beispielrechnung, das reicht für Komfort und schont den Geldbeutel.  
 Aktiviere den Eco‑Modus, damit die Leistung automatisch reduziert wird, sobald das Zimmer kühl genug ist.  
 
 **Faustregel:** Jede Grad‑Erhöhung der Raumtemperatur reduziert den Verbrauch deutlich.
-Wenn du die Temperatur um einen Grad erhöhst, sinkt der Stromverbrauch merklich.  
+Erhöht du die Temperatur um einen Grad, sinkt der Stromverbrauch merklich.  
 So kannst du mit kleinen Anpassungen viel Geld sparen.  
 
 ## Schritt für Schritt: So senkst du deine Energiekosten
@@ -132,7 +132,7 @@ Der dritte Fehler: Du wartest die Klimaanlage nicht regelmäßig – ein verstop
 8 kWh × 0,30 € = 2,40 € pro Tag.  
 
 *Ergebnis (Modellrechnung):* Bei täglichem Betrieb kostet das Zimmer etwa 2,40 € – das entspricht rund 72 € im Monat.  
-Erhöht man die Soll‑Temperatur um 2 °C, sinkt der tägliche Verbrauch auf etwa 6 kWh, also 1,80 € pro Tag.  
+Erhöht man die Soll‑Temperatur um 2 °C, sinkt der tägliche Verbrauch auf etwa 6 kWh, also 1,80 € pro Tag.  
 
 ## Checkliste für den Sommer
 | Aufgabe | Wie du es machst | Warum wichtig |

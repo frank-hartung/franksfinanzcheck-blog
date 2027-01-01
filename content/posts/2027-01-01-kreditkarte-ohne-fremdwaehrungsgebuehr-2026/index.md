@@ -29,7 +29,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 0dbba487f866a4994be114d0e853622594e9a43b762e277864154f4339f6864b
+    sha256: 2772d1f6cbbb04a5b6374b9e2ac077793e4294fef4ada1222349e8d0be849e40
     geprueft_am: 2027-01-01
 faktenfrische_aliases:
   - "2026-11-22-kreditkarte-ohne-fremdwaehrungsgebuehr-2026"
@@ -68,7 +68,7 @@ faktenfrische_aliases:
 faktencheck: 2026-12-24
 ---
 
-Du stehst am Gate, das Flugzeug rollt, und fragst dich, wie viel Geld du nach dem Urlaub noch hast.  
+Du stehst am Gate, das Flugzeug rollt, und überlegst, wie viel Geld nach dem Urlaub noch in deiner Tasche bleibt.  
 Gebühren für Zahlungen in Dollar, Baht oder anderen Währungen fressen deine Reisekasse.  
 Eine **Kreditkarte ohne Fremdwährungsgebühr** lässt mehr Geld für Erlebnisse übrig.  
 
@@ -97,6 +97,7 @@ Annahme: Du gibst im Jahr 6 000 EUR im Ausland aus – das ist ein Modellwert
 Du zahlst die Rechnung jeden Monat vollständig.  
 Die Karte nutzt 0 % Fremdwährungsgebühr und 1 % Zins bei Restschulden – das ist ein Modellwert.  
 Formel: Kosten = Jahresgebühr + (1 % × Restschuld).  
+
 Rechenprobe: Restschuld = 0 EUR → Kosten = Jahresgebühr.  
 Ergebnis: Ohne Restschuld sparst du die Gebühren vollständig.  
 

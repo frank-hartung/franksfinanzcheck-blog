@@ -31,7 +31,7 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 95283689833ab728b86abf40b41dab9c35e13b6e9eed8ab971d9d4a8c6118641
+    sha256: 0dd9600b083fe839b68e8f2d435ce75cc02fc2092f2fc3b6e6d3687b1e7adf59
     geprueft_am: 2027-01-01
 faktencheck: 2026-11-17
 faktenfrische_aliases:
@@ -132,9 +132,9 @@ Ein kleiner, rotierender Bestand ist oft effektiver als ein übervoller Keller.
 ## Wann wird der Mengenrabatt zur Kostenfalle?
 
 In dieser Modellrechnung betrachten wir einen Zeitraum von vier Wochen.  
-Wir gehen in dieser Modellrechnung von einem Bedarf von 40 Portionen aus.  
+Wir gehen von einem Bedarf von 40 Portionen aus.  
 Eine Portion kostet in dieser Beispielrechnung 1 €.  
-Dein Bedarf bestimmt hier den wirtschaftlichen Erfolg.  
+Dein Bedarf bestimmt den wirtschaftlichen Erfolg.  
 
 Die große Packung senkt den Preis laut Modellrechnung auf 0,90 € pro Stück.  
 Isst du alles, zahlst du laut Modellrechnung 36 € statt 40 €.  
@@ -144,7 +144,7 @@ Das klingt zunächst nach einem guten Geschäft für dich.
 Landen nur vier Portionen im Müll, ist dein ganzer Vorteil weg.  
 Die Kosten für 36 einzelne Stücke lägen in diesem Rechenbeispiel ebenfalls bei 36 €.  
 Nur ein haltbarer Lebensmittel Vorrat, den du wirklich isst, bringt dir ein Plus.  
-Achte daher genau auf die Verbrauchsdaten deiner Einkäufe.  
+Achte genau auf die Verbrauchsdaten deiner Einkäufe.  
 
 Schreibe auf, welche Lebensmittel du am Ende der Woche wegwirfst.  
 Durch diese einfache Liste erkennst du schnell deine persönlichen Trends.  
