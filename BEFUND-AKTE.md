@@ -73,8 +73,8 @@ Datei: `content/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-
 | `58c4402b0ff3bc45d5cc` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die genannten Sonderkündigungsrechte bei einseitiger Preiserhöhung werden in den bereitgestellten Quellen nicht behandelt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `5a33a73fefff74aa0a57` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine Quelle aus den bereitgestellten URLs bestätigt die Pflicht zur ein‑monatigen Vorabinformation bei Preisänderungen für Haushaltskunden. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `d6ae25dfbe5a1b2f622d` | luecke | 30 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Keine der angegebenen Quellen erklärt die Funktionsweise von Pakettarifen und die mögliche Verfall‑Risiken bei Unterverbrauch. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `5510ff45348f8ed3626e` | luecke | 1 T | Text unverändert seit dem Befund | Der Artikel behauptet, es gebe eine Gaspreisgarantie 2026. | – |
-| `b0216d07aca92fc9f048` | luecke | 1 T | Text unverändert seit dem Befund | Empfehlungen der Verbraucherzentrale werden genannt, jedoch fehlt ein passender Beleg. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `5510ff45348f8ed3626e` | luecke | 0 T | Text unverändert seit dem Befund | Der Artikel behauptet, es gebe eine Gaspreisgarantie 2026. | – |
+| `b0216d07aca92fc9f048` | luecke | 0 T | Text unverändert seit dem Befund | Empfehlungen der Verbraucherzentrale werden genannt, jedoch fehlt ein passender Beleg. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 30caa57be394afb62947 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -118,9 +118,9 @@ Datei: `content/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-
 | `3f0a88ede9d44ee910cb` | luecke | 60 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Es fehlt der Hinweis auf das offizielle Beschwerdeportal der Bundesnetzagentur, über das Verbraucher Probleme mit Anbietern direkt melden können. | – |
 | `51e259fd2d8582e774f7` | luecke | 60 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Ratgeber versäumt es, bei der Tarifprüfung auf die behördlichen Schlichtungsverfahren hinzuweisen, die Verbrauchern bei Streitigkeiten mit Energieversorgern zur Verfügung stehen. | – |
 | `55f8eeedc587cf0895ee` | luecke | 60 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Artikel erwähnt keine behördlichen Informationsquellen wie das Verbraucher-Radar, das Transparenz über den Energiemarkt und Verbraucherschutzthemen bietet. | – |
-| `9b34ec7151fd56fed6e7` | luecke | 1 T | Text unverändert seit dem Befund | Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `b2910b8e827e89209eec` | luecke | 1 T | Text unverändert seit dem Befund | Der Verbraucherservice Energie der Bundesnetzagentur nimmt Anfragen und Beschwerden entgegen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `e99defc40b999db32d7e` | luecke | 1 T | Text unverändert seit dem Befund | Ein Abschlag von 130 € macht den Tarif nicht günstiger; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `9b34ec7151fd56fed6e7` | luecke | 0 T | Text unverändert seit dem Befund | Die Verbraucherzentrale nennt rund 6 % weniger Heizenergie pro Grad als Faustwert im Modellfall; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `b2910b8e827e89209eec` | luecke | 0 T | Text unverändert seit dem Befund | Der Verbraucherservice Energie der Bundesnetzagentur nimmt Anfragen und Beschwerden entgegen. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `e99defc40b999db32d7e` | luecke | 0 T | Text unverändert seit dem Befund | Ein Abschlag von 130 € macht den Tarif nicht günstiger; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3f0a88ede9d44ee910cb --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -138,10 +138,10 @@ Datei: `content/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spae
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
 | `6fdf31c3b68b6122bd0d` | praezision | 60 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Die pauschale Formulierung, dass bei zentraler Heizung der Vermieter oder die Eigentümergemeinschaft den Anbieter wählt, ist zu ungenau und nicht belegt. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `3e614db9d9c92d351e18` | praezision | 1 T | Text unverändert seit dem Befund | „Der Tarif kann völlig richtig sein. Trotzdem kommt eine Nachzahlung, wenn die Abschläge zu niedrig waren.“ – keine quantitative Untermauerung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `589f576ccdaaca917b06` | praezision | 1 T | Text unverändert seit dem Befund | „Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag häufig über den Vermieter oder die Eigentümer.“ – ungenaue Angabe ohne Daten oder Quellen. | – |
-| `722a160a215d8ee2b8e7` | praezision | 1 T | Text unverändert seit dem Befund | „Eine Abschlagssenkung spart nichts; sie kann eine Nachzahlung vergrößern.“ – pauschale Aussage ohne Nachweis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `a6dca04512f9a10fc936` | luecke | 1 T | Text unverändert seit dem Befund | Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist ein Beispielwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `3e614db9d9c92d351e18` | praezision | 0 T | Text unverändert seit dem Befund | „Der Tarif kann völlig richtig sein. Trotzdem kommt eine Nachzahlung, wenn die Abschläge zu niedrig waren.“ – keine quantitative Untermauerung. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `589f576ccdaaca917b06` | praezision | 0 T | Text unverändert seit dem Befund | „Bei einer Zentralheizung im Mehrfamilienhaus läuft der Gasvertrag häufig über den Vermieter oder die Eigentümer.“ – ungenaue Angabe ohne Daten oder Quellen. | – |
+| `722a160a215d8ee2b8e7` | praezision | 0 T | Text unverändert seit dem Befund | „Eine Abschlagssenkung spart nichts; sie kann eine Nachzahlung vergrößern.“ – pauschale Aussage ohne Nachweis. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `a6dca04512f9a10fc936` | luecke | 0 T | Text unverändert seit dem Befund | Bei 18.000 kWh sind 1 Cent pro kWh bereits 180 € im Jahr; das ist ein Beispielwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 6fdf31c3b68b6122bd0d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -491,8 +491,8 @@ Datei: `content/posts/2026-10-23-stromkosten-senken-clevere-haushaltsgeraete-im-
 | `8547ce3daa75aabb30d4` | luecke | 45 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Annahme von 40 ct/kWh und daraus resultierende Jahres‑Ersparnis von 52 € für einen Kühlschrank‑Tausch. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `e40a2ee5c7baa5f8567b` | luecke | 45 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Sparsame Geräte senken deinen Verbrauch in der Beispielrechnung unten um bis zu 40 %. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 | `feb71513c6fb7064dc92` | luecke | 45 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Der Stromverbrauch von Kühlschrank und Waschmaschine macht in der Modellrechnung rund 30 % der Kosten im Haushalt aus. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `0ebdf4b9b8bff57102eb` | luecke | 1 T | Text unverändert seit dem Befund | Ein altes A+++ Gerät landet heute oft nur noch in Klasse D oder E. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `18b3deb861e1a9634936` | luecke | 1 T | Text unverändert seit dem Befund | Strompreis von 40 ct/kWh wird als Annahme verwendet. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `0ebdf4b9b8bff57102eb` | luecke | 0 T | Text unverändert seit dem Befund | Ein altes A+++ Gerät landet heute oft nur noch in Klasse D oder E. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `18b3deb861e1a9634936` | luecke | 0 T | Text unverändert seit dem Befund | Strompreis von 40 ct/kWh wird als Annahme verwendet. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 1eae5c7e2bbd95a3362c --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1061,7 +1061,7 @@ Datei: `content/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermei
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `ee51e2741c0f51da9534` | luecke | 1 T | Text unverändert seit dem Befund | Der Oktober ist dafür ein guter Monat. | – |
+| `ee51e2741c0f51da9534` | luecke | 0 T | Text unverändert seit dem Befund | Der Oktober ist dafür ein guter Monat. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden ee51e2741c0f51da9534 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1073,7 +1073,7 @@ Datei: `content/posts/2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spa
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `96e87ecf842514cd0269` | luecke | 1 T | Text unverändert seit dem Befund | Bei 18.000 kWh im Jahr macht schon ein Cent Preisunterschied rund 180 € im Jahr aus; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `96e87ecf842514cd0269` | luecke | 0 T | Text unverändert seit dem Befund | Bei 18.000 kWh im Jahr macht schon ein Cent Preisunterschied rund 180 € im Jahr aus; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 96e87ecf842514cd0269 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1085,9 +1085,9 @@ Datei: `content/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hund
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `264c091aac928b06ed23` | luecke | 1 T | Text unverändert seit dem Befund | Bei zentraler Heizung tritt die Heizkostenabrechnung an die Stelle eines eigenen Gasvertrags; den Anbieter kannst du dann häufig nicht selbst wechseln, wobei dies nicht immer belegt ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `5a25ddcd4aa09d063d92` | praezision | 1 T | Text unverändert seit dem Befund | Ein Tarifabstand von 300 € ist dringlicher als eine Thermostateinstellung für fünf Euro; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
-| `63f8afa26e15923e859e` | luecke | 1 T | Text unverändert seit dem Befund | Bei 18.000 kWh Jahresverbrauch macht schon 1 Cent pro kWh rechnerisch rund 180 € im Jahr aus. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `264c091aac928b06ed23` | luecke | 0 T | Text unverändert seit dem Befund | Bei zentraler Heizung tritt die Heizkostenabrechnung an die Stelle eines eigenen Gasvertrags; den Anbieter kannst du dann häufig nicht selbst wechseln, wobei dies nicht immer belegt ist. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `5a25ddcd4aa09d063d92` | praezision | 0 T | Text unverändert seit dem Befund | Ein Tarifabstand von 300 € ist dringlicher als eine Thermostateinstellung für fünf Euro; das ist ein Modellwert. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
+| `63f8afa26e15923e859e` | luecke | 0 T | Text unverändert seit dem Befund | Bei 18.000 kWh Jahresverbrauch macht schon 1 Cent pro kWh rechnerisch rund 180 € im Jahr aus. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 264c091aac928b06ed23 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1732,9 +1732,9 @@ Seite: `2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen`
 | `7b5609ecd49ca67b1816` | luecke | 2 T | Text unverändert seit dem Befund | Die Liquidität ist entscheidend: Du musst innerhalb von 24 Stunden auf den vollen Betrag zugreifen können; das ist ein Modellwert. | – |
 | `838a11efc7e35df46ad7` | luecke | 2 T | Text unverändert seit dem Befund | Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt. | – |
 | `a3ccd6618613977db01d` | luecke | 2 T | Text unverändert seit dem Befund | Ein regelmäßiger Tagesgeld Vergleich hilft dir, dauerhaft von attraktiven Zinsen zu profitieren, ohne unnötiges Risiko einzugehen. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `05a462f18ad92317c6c2` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle, die die EU‑Einlagensicherung von 100.000 € pro Kunde bestätigt. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `247356dfc7d8c78d308d` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle belegt, dass das Geld innerhalb von 24 Stunden verfügbar ist. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `8764510e3da928ec57a9` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die Empfehlung, drei bis sechs Netto‑Monatsgehälter zu sparen. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `05a462f18ad92317c6c2` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle, die die EU‑Einlagensicherung von 100.000 € pro Kunde bestätigt. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `247356dfc7d8c78d308d` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle belegt, dass das Geld innerhalb von 24 Stunden verfügbar ist. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `8764510e3da928ec57a9` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Empfehlung, drei bis sechs Netto‑Monatsgehälter zu sparen. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3c35128816b9d6f7bde2 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -1798,7 +1798,7 @@ Seite: `2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt`
 | `dc48cd7fb278c1394649` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen sind oft hoch; das ist ein Modellwert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
 | `e61bc7c2c54aff7ed99d` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung sein; die Zinsen für das Überziehen sind oft hoch; | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 | `f2a7a2b99f3d4fd51639` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Ein guter Schutz umfasst drei bis sechs volle Monatsausgaben. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `c88d3151d6b1d450733d` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass Zinsen auf dem Konto der Kapitalertragsteuer unterliegen und ein Sparer‑Freibetrag existiert. | – |
+| `c88d3151d6b1d450733d` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass Zinsen auf dem Konto der Kapitalertragsteuer unterliegen und ein Sparer‑Freibetrag existiert. | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 7b4ad9c262c2cc96bdfc --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2194,7 +2194,7 @@ Seite: `2026-12-18-finanzielle-freiheit`
 | `8856161b7cfa1ccdc727` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel. | – |
 | `8d9bfb51f3f1bc0420d3` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert. | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/ezb/ezb-aktualisiert-makroprudenzielle-strategie-fuer-den-bankensektor-und-legt-fokus-auf-aufbau-freigebbarer-kapitalpuffer-945140) |
 | `ffed18d084ad3f7192dd` | luecke | 2 T | Text seit dem Befund geändert – bitte den HEUTIGEN Text prüfen | Achte bei der Wahl des Kontos auf die Einlagensicherung – es fehlt ein Hinweis auf den gesetzlichen Rahmen (Einlagensicherungsfonds, BaFin). | [Quelle](https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710) |
-| `5b3478cec0e434efbad8` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle belegt die Behauptung, dass Automatisierung der wichtigste Hebel für langfristigen Erfolg ist. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `5b3478cec0e434efbad8` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle belegt die Behauptung, dass Automatisierung der wichtigste Hebel für langfristigen Erfolg ist. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden cbd93fd6504f85007c4d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2264,9 +2264,9 @@ Seite: `2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug`
 | `8ff96f9f9d3148154f70` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für die Angabe, dass Einlagen bis 100.000 € gesetzlich geschützt sind. | – |
 | `c59f229debd98a483d7e` | praezision | 2 T | Text unverändert seit dem Befund | Pauschale Aussage, dass Tagesgeldkonten keine Kündigungsfristen haben, ist nicht belegt und kann irreführend sein. | – |
 | `c5f36c18db3848056d62` | luecke | 2 T | Text unverändert seit dem Befund | Keine Quelle für den Sparer‑Pauschbetrag von 1.000 € pro Person. | – |
-| `0171b9349f2ce662811e` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle, dass Girokonten keine Zinsen bieten. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `53733ca7a3fc49d43162` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die EU‑Einlagensicherung von 100.000 € pro Person und Bank. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
-| `fda93379b94727cb10a6` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Tagesgeld‑Zinshöhe von 3,5 % p.a. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `0171b9349f2ce662811e` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle, dass Girokonten keine Zinsen bieten. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `53733ca7a3fc49d43162` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die EU‑Einlagensicherung von 100.000 € pro Person und Bank. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
+| `fda93379b94727cb10a6` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die genannte Tagesgeld‑Zinshöhe von 3,5 % p.a. | [Quelle](https://www.bundesbank.de/de/presse/pressenotizen) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 8ec3a1fd5ce57398bcd7 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
@@ -2839,9 +2839,9 @@ Seite: `2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub`
 | `82fb41c70de68ce8d4ab` | luecke | 2 T | Text unverändert seit dem Befund | Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `d54ed4e490193cb340a3` | praezision | 2 T | Text unverändert seit dem Befund | Die Aussage, dass ein separates Urlaubskonto das Ausgeben des gesparten Geldes verhindert, ist nicht belegt und zu pauschal. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
 | `e2803b338e7fe105f250` | praezision | 2 T | Text unverändert seit dem Befund | Ein separates Urlaubskonto verhindert, dass das gesparte Geld für andere Dinge ausgegeben wird. | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `132fb452a6ccb6a2afef` | luecke | 1 T | Text unverändert seit dem Befund | Unbelegte Aussage, dass ein separates Urlaubskonto Ausgaben verhindert | – |
-| `605983152ed5a7203567` | luecke | 1 T | Text unverändert seit dem Befund | Keine Quelle für die behauptete Ersparnis von 300 € jährlich durch Strom‑, Gas‑ und Internet‑Check | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
-| `6594218827fcd94e0d91` | luecke | 1 T | Text unverändert seit dem Befund | Keine Daten zu 5 % Cashback‑Rate bei 200 € Einkauf | – |
+| `132fb452a6ccb6a2afef` | luecke | 0 T | Text unverändert seit dem Befund | Unbelegte Aussage, dass ein separates Urlaubskonto Ausgaben verhindert | – |
+| `605983152ed5a7203567` | luecke | 0 T | Text unverändert seit dem Befund | Keine Quelle für die behauptete Ersparnis von 300 € jährlich durch Strom‑, Gas‑ und Internet‑Check | [Quelle](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet) |
+| `6594218827fcd94e0d91` | luecke | 0 T | Text unverändert seit dem Befund | Keine Daten zu 5 % Cashback‑Rate bei 200 € Einkauf | – |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 06d0ac273f32c241021d --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
