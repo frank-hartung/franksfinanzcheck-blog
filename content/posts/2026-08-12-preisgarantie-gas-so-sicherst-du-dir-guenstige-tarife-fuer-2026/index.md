@@ -1,6 +1,6 @@
 ---
 lastmod: 2026-12-05
-title: "Preisgarantie Gas: So sicherst du günstige Tarife"
+title: "Preisgarantie Gas 2026: So sicherst du dir günstige Tarife"
 description: "Lege zwei Gasangebote nebeneinander: Rechne mit demselben Jahresverbrauch und prüfe, ob die Preisgarantie so lange läuft wie der Vertrag."
 date: 2026-08-12T08:35:12Z
 draft: false
