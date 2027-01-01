@@ -28,8 +28,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: 40f7a96b92310d15dd3e7e4dcac0c0845f109e18136b1abdba871304f497a231
-    geprueft_am: 2026-12-30
+    sha256: 688fba6c132f69a47bb653f3f60181b45572f054c55f34a14bb4de229fefb5b0
+    geprueft_am: 2027-01-01
 quellen:
   - id: "Q1"
     titel: "WLAN-Router und Repeater richtig platzieren"
