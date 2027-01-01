@@ -1,20 +1,8 @@
-generated_at: '2026-12-01T21:56:56Z'
-day: '2026-12-01'
+generated_at: '2027-01-01T11:50:18Z'
+day: '2027-01-01'
 mode: deterministic
 teams:
   trending:
-  - topic: Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
-      ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.
-    pillar: strom-sparen
-    signal: trending
-    source: aktuelle_entwicklungen:energie-herbst-nachzahlung
-    score: 0.75
-  - topic: Rund um den Jahreswechsel kündigen viele Grundversorger ihre Preise neu
-      an – das ist traditionell das größte Zeitfenster für einen günstigeren Wechsel.
-    pillar: strom-sparen
-    signal: trending
-    source: aktuelle_entwicklungen:energie-jahreswechsel-wechselfenster
-    score: 0.75
   - topic: Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende –
       ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
       statt sie automatisch zu verlängern.
@@ -22,39 +10,51 @@ teams:
     signal: trending
     source: aktuelle_entwicklungen:versicherung-beitragsanpassung-jahresende
     score: 0.75
-  - topic: Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder größere
-      Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt auf
-      den eigenen Verbrauch an.
-    pillar: strom-sparen
-    signal: trending
-    source: aktuelle_entwicklungen:energie-variable-vs-fest
-    score: 0.75
   - topic: Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das erstbeste
       Ergebnis nimmt, lässt oft bares Geld liegen.
     pillar: versicherungen
     signal: trending
     source: aktuelle_entwicklungen:versicherung-vergleichsportale-nicht-vollstaendig
     score: 0.75
+  - topic: Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
+      ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.
+    pillar: strom-sparen
+    signal: trending
+    source: aktuelle_entwicklungen:energie-herbst-nachzahlung
+    score: 0.7
+  - topic: Rund um den Jahreswechsel kündigen viele Grundversorger ihre Preise neu
+      an – das ist traditionell das größte Zeitfenster für einen günstigeren Wechsel.
+    pillar: strom-sparen
+    signal: trending
+    source: aktuelle_entwicklungen:energie-jahreswechsel-wechselfenster
+    score: 0.7
+  - topic: Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder größere
+      Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt auf
+      den eigenen Verbrauch an.
+    pillar: strom-sparen
+    signal: trending
+    source: aktuelle_entwicklungen:energie-variable-vs-fest
+    score: 0.7
   - topic: Kontoführungsgebühren und Bedingungen für kostenlose Girokonten ändern
       sich bei vielen Banken deutlich häufiger als früher – ein Vergleich lohnt sich
       inzwischen öfter als nur beim Kontowechsel.
     pillar: konto-karten
     signal: trending
     source: aktuelle_entwicklungen:konto-gebuehren-transparenz
-    score: 0.65
-  - topic: Bei Tagesgeld und Zinsangeboten lohnt sich aktuell besonders der genaue
-      Blick auf Lockangebote mit befristeten Neukunden-Zinsen, die nach wenigen Monaten
-      wieder fallen.
-    pillar: konto-karten
-    signal: trending
-    source: aktuelle_entwicklungen:zinsumfeld-tagesgeld
-    score: 0.65
+    score: 0.6
   - topic: Beim Internet-Tarif zahlen viele Haushalte für mehr Bandbreite, als sie
       im Alltag tatsächlich nutzen – ein realistischer Bedarfscheck spart oft mehr
       als der reine Anbieterwechsel.
     pillar: internet-dsl
     signal: trending
     source: aktuelle_entwicklungen:internet-tarifdschungel-bandbreite
+    score: 0.6
+  - topic: Bei Tagesgeld und Zinsangeboten lohnt sich aktuell besonders der genaue
+      Blick auf Lockangebote mit befristeten Neukunden-Zinsen, die nach wenigen Monaten
+      wieder fallen.
+    pillar: konto-karten
+    signal: trending
+    source: aktuelle_entwicklungen:zinsumfeld-tagesgeld
     score: 0.6
   - topic: Ein jährlicher Vertrags-Check – Strom, Versicherung, Konto, Internet an
       einem Nachmittag – deckt erfahrungsgemäß mehr Sparpotenzial auf als einzelne
@@ -64,18 +64,6 @@ teams:
     source: aktuelle_entwicklungen:saisonal-fruehjahrsputz-vertraege
     score: 0.6
   news:
-  - topic: Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
-      ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.
-    pillar: strom-sparen
-    signal: news
-    source: aktuelle_entwicklungen:energie-herbst-nachzahlung
-    score: 0.85
-  - topic: Rund um den Jahreswechsel kündigen viele Grundversorger ihre Preise neu
-      an – das ist traditionell das größte Zeitfenster für einen günstigeren Wechsel.
-    pillar: strom-sparen
-    signal: news
-    source: aktuelle_entwicklungen:energie-jahreswechsel-wechselfenster
-    score: 0.85
   - topic: Viele Versicherer verschicken ihre Beitragsanpassungen zum Jahresende –
       ein guter Anlass, bestehende Policen einmal jährlich wirklich zu vergleichen
       statt sie automatisch zu verlängern.
@@ -83,71 +71,87 @@ teams:
     signal: news
     source: aktuelle_entwicklungen:versicherung-beitragsanpassung-jahresende
     score: 0.85
-  - topic: Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder größere
-      Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt auf
-      den eigenen Verbrauch an.
-    pillar: strom-sparen
-    signal: news
-    source: aktuelle_entwicklungen:energie-variable-vs-fest
-    score: 0.85
   - topic: Vergleichsportale zeigen selten alle Anbieter am Markt – wer nur das erstbeste
       Ergebnis nimmt, lässt oft bares Geld liegen.
     pillar: versicherungen
     signal: news
     source: aktuelle_entwicklungen:versicherung-vergleichsportale-nicht-vollstaendig
     score: 0.85
+  - topic: Im Herbst und Winter flattern die meisten Nachzahlungen der Energieversorger
+      ins Haus – der beste Zeitpunkt für einen Tarifcheck ist aber schon vorher.
+    pillar: strom-sparen
+    signal: news
+    source: aktuelle_entwicklungen:energie-herbst-nachzahlung
+    score: 0.8
+  - topic: Rund um den Jahreswechsel kündigen viele Grundversorger ihre Preise neu
+      an – das ist traditionell das größte Zeitfenster für einen günstigeren Wechsel.
+    pillar: strom-sparen
+    signal: news
+    source: aktuelle_entwicklungen:energie-jahreswechsel-wechselfenster
+    score: 0.8
+  - topic: Zwischen variablen Tarifen und Festpreisverträgen gibt es 2026 wieder größere
+      Preisunterschiede – pauschale Empfehlungen greifen hier zu kurz, es kommt auf
+      den eigenen Verbrauch an.
+    pillar: strom-sparen
+    signal: news
+    source: aktuelle_entwicklungen:energie-variable-vs-fest
+    score: 0.8
   evergreen:
-  - topic: 5 einfache Frugalismus-Tricks für den Alltag
+  - topic: 'Vorratsplanung im Haushalt: So kaufst du seltener und günstiger ein'
     pillar: frugalismus
     signal: evergreen
-    source: topics:5 einfache Frugalismus-Tricks für den Alltag
+    source: 'topics:Vorratsplanung im Haushalt: So kaufst du seltener und günstiger
+      ein'
     score: 0.85
-    keywords: []
-  - topic: 'Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler noch lohnt'
+    keywords:
+    - Vorrat planen
+    - Einkauf Rhythmus
+    - Lebensmittel Vorrat
+  - topic: Energiekosten senken mit kleinen Veränderungen
     pillar: strom-sparen
     signal: evergreen
-    source: 'topics:Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler noch lohnt'
+    source: topics:Energiekosten senken mit kleinen Veränderungen
     score: 0.85
     keywords:
-    - Nachtstrom
-    - Doppeltarifzähler
-    - Stromtarif Nacht
-  - topic: 'Router-Position optimieren: Mehr Empfang ohne neues Gerät'
+    - Energie
+    - Kosten
+    - SparTipps
+  - topic: 'Homeoffice: So planst du die Leitung für zwei Arbeitsplätze'
     pillar: internet-dsl
     signal: evergreen
-    source: 'topics:Router-Position optimieren: Mehr Empfang ohne neues Gerät'
+    source: 'topics:Homeoffice: So planst du die Leitung für zwei Arbeitsplätze'
     score: 0.85
     keywords:
-    - Router Standort
-    - WLAN Empfang verbessern
-    - WLAN Tipps
-  - topic: 'Flugverspätung: So bekommst du deine Entschädigung'
+    - Homeoffice Internet
+    - Bandbreite Arbeitsplatz
+    - Leitung teilen
+  - topic: Mietwagen-Tarife im Vergleich für den Urlaub
     pillar: mietwagen
     signal: evergreen
-    source: 'topics:Flugverspätung: So bekommst du deine Entschädigung'
+    source: topics:Mietwagen-Tarife im Vergleich für den Urlaub
     score: 0.85
     keywords:
-    - Flugverspätung Entschädigung
-    - Fluggastrechte
-    - Entschädigung beantragen
-  - topic: Kostenloses Girokonto ohne Gebühren finden
+    - Mietwagen
+    - Tarife
+    - Vergleich
+  - topic: Günstige Kreditkarten für den Alltag finden
     pillar: konto-karten
     signal: evergreen
-    source: topics:Kostenloses Girokonto ohne Gebühren finden
+    source: topics:Günstige Kreditkarten für den Alltag finden
     score: 0.85
     keywords:
-    - Kostenloses Girokonto
-    - Girokonto Vergleich
-    - Kontoführungsgebühren sparen
-  - topic: Günstige Reiseversicherungen für den Urlaub vergleichen
+    - Kreditkarte
+    - Günstige Karten
+    - Alltag
+  - topic: Reiseversicherungen im Test
     pillar: versicherungen
     signal: evergreen
-    source: topics:Günstige Reiseversicherungen für den Urlaub vergleichen
+    source: topics:Reiseversicherungen im Test
     score: 0.85
     keywords:
-    - Reiseversicherung
-    - Urlaub
-    - Vergleich
+    - Reise
+    - Versicherung
+    - Test
   pain_points:
   - topic: Im Herbst flattern die meisten Strom-Nachzahlungen ins Haus – oft merken
       Haushalte erst dann, dass ihr Tarif zu teuer geworden ist.
@@ -225,7 +229,7 @@ teams:
     signal: viral_outlier
     source: pinterest_plan
     score: 0.82
-  - topic: 'Internet und DSL wechseln: Praxis-Tipps ohne Ausfall'
+  - topic: 'DSL-Anbieterwechsel: Ablauf, Ausfallzeiten und Effektivpreis'
     pillar: internet-dsl
     signal: viral_outlier
     source: pinterest_plan
@@ -251,59 +255,63 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: 'DSL-Tarife im Vergleich: Welcher ist der beste?'
+  - topic: DNS-Server ändern für schnelleres Internet
     pillar: internet-dsl
     signal: niche_hook
-    source: 'topics:DSL-Tarife im Vergleich: Welcher ist der beste?'
+    source: topics:DNS-Server ändern für schnelleres Internet
     score: 0.55
     keywords:
-    - DSL-Tarife
-    - Internetvergleich
-    - DSL-Anbieter
-  - topic: Die 50-30-20-Regel einfach erklärt
-    pillar: frugalismus
+    - DNS Server wechseln
+    - Internet schneller machen
+    - DSL Tipps
+  - topic: Dein Mietwagen im Ausland am besten buchen
+    pillar: mietwagen
     signal: niche_hook
-    source: topics:Die 50-30-20-Regel einfach erklärt
-    score: 0.55
-    keywords: []
-  - topic: 'Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten was?'
-    pillar: internet-dsl
-    signal: niche_hook
-    source: 'topics:Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten
-      was?'
+    source: topics:Dein Mietwagen im Ausland am besten buchen
     score: 0.55
     keywords:
-    - Internetflat
-    - Hohe Geschwindigkeit
-    - Anbietervergleich
-  - topic: Stromfresser im Haushalt entlarven
+    - Mietwagen
+    - Ausland
+    - Buchen
+  - topic: 'Dynamische vs. fixe Stromtarife: Ein Rechenbeispiel für Haushalte mit
+      Wärmepumpe'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Stromfresser im Haushalt entlarven
+    source: 'topics:Dynamische vs. fixe Stromtarife: Ein Rechenbeispiel für Haushalte
+      mit Wärmepumpe'
     score: 0.55
     keywords:
-    - Stromfresser finden
-    - Strom sparen Tipps
-    - Energiekosten senken
-    - Standby Kosten
-  - topic: Versicherungen für dein Fahrzeug und dich
+    - Dynamische Stromtarife Vor Nachteile
+    - Wärmepumpenstrom Vergleich
+    - Tibber Alternative
+    - Stromvertrag Smart Meter
+  - topic: 'Festgeld vs. Tagesgeld: Wo gibt es die besten Zinsen?'
+    pillar: konto-karten
+    signal: niche_hook
+    source: 'topics:Festgeld vs. Tagesgeld: Wo gibt es die besten Zinsen?'
+    score: 0.55
+    keywords:
+    - Festgeld
+    - Zinsen vergleichen
+    - Geld anlegen
+  - topic: 'Krankenzusatzversicherung: Welche Bausteine sich lohnen'
     pillar: versicherungen
     signal: niche_hook
-    source: topics:Versicherungen für dein Fahrzeug und dich
+    source: 'topics:Krankenzusatzversicherung: Welche Bausteine sich lohnen'
     score: 0.55
     keywords:
-    - Versicherungen
-    - Fahrzeug
-    - Schutz
-  - topic: Wie du mit einem Smart-Plug Energie sparen kannst
+    - Krankenzusatz
+    - Versicherung
+    - Zahnzusatz
+  - topic: Strompreis-Anpassung im Sommer ausnutzen
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Wie du mit einem Smart-Plug Energie sparen kannst
+    source: topics:Strompreis-Anpassung im Sommer ausnutzen
     score: 0.55
     keywords:
-    - Smart-Plug
-    - Energie sparen
-    - Haushaltsgeräte
+    - Strompreis
+    - Energiekosten
+    - Stromsparen
 live_web:
   enabled: false
   findings: []
