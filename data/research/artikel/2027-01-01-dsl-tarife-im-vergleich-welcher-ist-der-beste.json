@@ -1,7 +1,7 @@
 {
   "slug": "2027-01-01-dsl-tarife-im-vergleich-welcher-ist-der-beste",
   "titel": "DSL-Tarife im Vergleich: Welcher ist der beste?",
-  "erzeugt": "2027-01-01 21:27 UTC",
+  "erzeugt": "2027-01-01 23:07 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -58,9 +58,40 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Annahme: Grundgebühr 30 €, Gerätegebühr 5 €, keine Anschlussgebühr. Monatliche Kosten = 30 € + 5 € = 35 €.",
+      "stelle": "Annahme: Grundgebühr 30 €, Gerätegebühr 5 €, keine Anschlussgebühr. Monatliche Kosten = 30 € + 5 € = 35 €.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Für reines Surfen und E‑Mail reicht meist 16 Mbit/s.",
+      "stelle": "Für reines Surfen und E‑Mail reicht meist 16 Mbit/s.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Viele DSL‑Tarife binden für 24 Monate, danach erhöht sich die Grundgebühr. Kündigungsfristen liegen häufig bei drei Monaten zum Ende der Laufzeit.",
+      "stelle": "Viele DSL‑Tarife binden für 24 Monate, danach erhöht sich die Grundgebühr. Kündigungsfristen liegen häufig bei drei Monaten zum Ende der Laufzeit.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Annahme: Alter Tarif 30 € / Monat, neuer Tarif 25 € / Monat, Wechselgebühr 20 €.",
+      "stelle": "Annahme: Alter Tarif 30 € / Monat, neuer Tarif 25 € / Monat, Wechselgebühr 20 €.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Ein reiner Anschluss kann einmalig zwischen 0 € und 50 € liegen, je nach Anbieter.",
+      "stelle": "Ein reiner Anschluss kann einmalig zwischen 0 € und 50 € liegen, je nach Anbieter.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html"
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "822a4af84cb260b1c1b15803c3fc1f13206543fc90dcd9c57aab49fa549835dc",
   "text_sha256": "1c9e41fa19fd121b58b2940768875a46bef3e20f4c92e3c450acbb1ffda756bb",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b)"
 }

@@ -1,6 +1,6 @@
 # Faktenfrische: DSL-Tarife im Vergleich: Welcher ist der beste?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 21:27 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 23:07 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2027-01-01-dsl-tarife-im-vergleich-welcher-ist-der-beste/index.md`
@@ -32,9 +32,13 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-_Keine Befunde gemeldet; Prüfstatus siehe oben._
+- **luecke** – Annahme: Grundgebühr 30 €, Gerätegebühr 5 €, keine Anschlussgebühr. Monatliche Kosten = 30 € + 5 € = 35 €. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Für reines Surfen und E‑Mail reicht meist 16 Mbit/s. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Viele DSL‑Tarife binden für 24 Monate, danach erhöht sich die Grundgebühr. Kündigungsfristen liegen häufig bei drei Monaten zum Ende der Laufzeit. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Annahme: Alter Tarif 30 € / Monat, neuer Tarif 25 € / Monat, Wechselgebühr 20 €. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
+- **luecke** – Ein reiner Anschluss kann einmalig zwischen 0 € und 50 € liegen, je nach Anbieter. (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html>)
 
 ## Offene GEO-Punkte
 
