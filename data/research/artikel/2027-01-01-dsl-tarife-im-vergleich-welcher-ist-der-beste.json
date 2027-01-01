@@ -1,7 +1,7 @@
 {
   "slug": "2027-01-01-dsl-tarife-im-vergleich-welcher-ist-der-beste",
   "titel": "DSL-Tarife im Vergleich: Welcher ist der beste?",
-  "erzeugt": "2027-01-01 15:05 UTC",
+  "erzeugt": "2027-01-01 19:41 UTC",
   "faellig": {
     "faellig": true,
     "prio": 0,
@@ -62,5 +62,5 @@
   "fehler": [],
   "fassung_sha256": "822a4af84cb260b1c1b15803c3fc1f13206543fc90dcd9c57aab49fa549835dc",
   "text_sha256": "1c9e41fa19fd121b58b2940768875a46bef3e20f4c92e3c450acbb1ffda756bb",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }
