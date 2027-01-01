@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Telegram (Kanal)
 
-> Automatisch aktualisiert: 31.12.2026 21:36 (Europe/Berlin)  
+> Automatisch aktualisiert: 01.01.2027 14:47 (Europe/Berlin)  
 > Profil: https://t.me/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `telegram.ics`
 
@@ -12,18 +12,21 @@
 
 ## Kommende Beiträge
 
+### Fr, 01. Januar 2027
+- **18:00** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
 ### Sa, 02. Januar 2027
-- **07:00** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
+- **07:00** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
 ### So, 03. Januar 2027
 - **07:00** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
 ### Sa, 09. Januar 2027
+- **07:00** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
+### So, 10. Januar 2027
 - **07:00** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
-### So, 10. Januar 2027
-- **07:00** ⏳ Carsharing oder eigenes Auto: Welche Kosten fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/
 
 ## Zuletzt veröffentlicht
 

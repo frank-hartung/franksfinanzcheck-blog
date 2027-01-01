@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Mastodon
 
-> Automatisch aktualisiert: 31.12.2026 21:36 (Europe/Berlin)  
+> Automatisch aktualisiert: 01.01.2027 14:47 (Europe/Berlin)  
 > Profil: https://mastodon.social/@FranksFinanzcheck  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `mastodon.ics`
 
@@ -12,11 +12,6 @@
 
 ## Kommende Beiträge
 
-### Fr, 01. Januar 2027
-- **07:30** ⏳ Weihnachten Budget planen: Geschenke und Feiertage — _nutzen_ · Evergreen  
-  https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/
-- **07:30** ⏳ Carsharing oder eigenes Auto: Welche Kosten fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/
 ### Mo, 04. Januar 2027
 - **07:30** ⏳ Ferienwohnungen vergleichen: Was kostet eine Nacht — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/
@@ -42,9 +37,15 @@
   https://franksfinanzcheck.de/posts/2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen/
 - **11:30** ⏳ Handyvertrag kündigen: Enddatum, Nachweis und Rufnummer — _frage_ · Evergreen  
   https://franksfinanzcheck.de/posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/
+### Fr, 15. Januar 2027
+- **07:30** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _vergleich_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/
+- **11:30** ⏳ Abos und Verträge: Der stille Posten im Haushaltsplan — _takeaway_ · Evergreen  
+  https://franksfinanzcheck.de/posts/2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan/
 
 ## Zuletzt veröffentlicht
 
+- ✅ 01.01.2027 14:47 · Weihnachten Budget planen: Geschenke und Feiertage → https://mastodon.social/@FranksFinanzcheck/117886893420684037
 - ✅ 30.12.2026 21:18 · Preiswert surfen: DSL, Kabel oder Glasfaser im Vergleich → https://mastodon.social/@FranksFinanzcheck/117877106526006125
 - ✅ 30.12.2026 13:56 · Gasabschlag berechnen: So prüfst du den monatlichen Betrag → https://mastodon.social/@FranksFinanzcheck/117875370951734918
 - ✅ 28.12.2026 15:32 · Last Minute Urlaub: So findest du echte Reiseschnäppchen → https://mastodon.social/@FranksFinanzcheck/117864421589083848
@@ -54,7 +55,6 @@
 - ✅ 23.12.2026 20:38 · 5 einfache Frugalismus-Tricks für den Alltag: Geld sparen → https://mastodon.social/@FranksFinanzcheck/117837312550475833
 - ✅ 23.12.2026 13:27 · Finanzieller Puffer: Der Rechenweg in fünf Minuten → https://mastodon.social/@FranksFinanzcheck/117835620355071926
 - ✅ 21.12.2026 14:13 · 50-30-20-Regel: Was tun, wenn die Miete kaum Spielraum → https://mastodon.social/@FranksFinanzcheck/117824474849347306
-- ✅ 20.12.2026 20:59 · Heizkosten senken: Raumtemperatur, Lüften, Heizkörper → https://mastodon.social/@FranksFinanzcheck/117820410949295649
 
 ## Zurückgestellt (Autopilot hat blockiert)
 

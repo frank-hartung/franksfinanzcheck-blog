@@ -6,41 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Bluesky
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:bluesky:2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fu
- er-dich:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
-DTSTART:20270101T071500Z
-DTEND:20270101T073000Z
-SUMMARY:Bluesky: Carsharing oder eigenes Auto: Welche Kosten fallen (n
- utzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lohnt
- -sich-das-auto-teilen-fuer-dich/
-URL:https://franksfinanzcheck.de/posts/2026-12-19-carsharing-kosten-lo
- hnt-sich-das-auto-teilen-fuer-dich/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
-UID:bluesky:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif
- -fallen:nutzen:2027-01-01@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
-DTSTART:20270101T111500Z
-DTEND:20270101T113000Z
-SUMMARY:Bluesky: Handy-Kosten senken: So entlarvst du teure Tarif-Fall
- en (nutzen)
-DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-
- entlarvst-du-teure-tarif-fallen/
-URL:https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-
- so-entlarvst-du-teure-tarif-fallen/
-STATUS:TENTATIVE
-END:VEVENT
-BEGIN:VEVENT
 UID:bluesky:2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-e
- hrlich:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
-DTSTART:20270102T071500Z
-DTEND:20270102T073000Z
+ hrlich:nutzen:2027-01-01@franksfinanzcheck.de
+DTSTAMP:20270101T134722Z
+DTSTART:20270101T171500Z
+DTEND:20270101T173000Z
 SUMMARY:Bluesky: Ferienwohnungen vergleichen: Was kostet eine Nacht (n
  utzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
@@ -53,9 +23,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-
  oktober:nutzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
-DTSTART:20270102T111500Z
-DTEND:20270102T113000Z
+DTSTAMP:20270101T134722Z
+DTSTART:20270102T071500Z
+DTEND:20270102T073000Z
 SUMMARY:Bluesky: Heizperiode Beginn 2026: Warum der Gas-Check im Oktob
  er (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
@@ -66,25 +36,26 @@ URL:https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
-UID:bluesky:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-03@fran
- ksfinanzcheck.de
-DTSTAMP:20261231T203600Z
-DTSTART:20270103T071500Z
-DTEND:20270103T073000Z
-SUMMARY:Bluesky: DSL-Wechselbonus sichern: So sparst du beim Internetv
- ertrag (nutzen)
+UID:bluesky:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif
+ -fallen:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20270101T134722Z
+DTSTART:20270102T111500Z
+DTEND:20270102T113000Z
+SUMMARY:Bluesky: Handy-Kosten senken: So entlarvst du teure Tarif-Fall
+ en (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
- https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
-URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
- hern/
+ https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-
+ entlarvst-du-teure-tarif-fallen/
+URL:https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-
+ so-entlarvst-du-teure-tarif-fallen/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarant
  ie-gas:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
-DTSTART:20270103T111500Z
-DTEND:20270103T113000Z
+DTSTAMP:20270101T134722Z
+DTSTART:20270103T071500Z
+DTEND:20270103T073000Z
 SUMMARY:Bluesky: Sicher heizen: Welche Kosten sind geschützt (nutzen)
 DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
  https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuet
@@ -94,9 +65,23 @@ URL:https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-sch
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:bluesky:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-03@fran
+ ksfinanzcheck.de
+DTSTAMP:20270101T134722Z
+DTSTART:20270103T111500Z
+DTEND:20270103T113000Z
+SUMMARY:Bluesky: DSL-Wechselbonus sichern: So sparst du beim Internetv
+ ertrag (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
+URL:https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sic
+ hern/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:bluesky:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nut
  zen:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270104T071500Z
 DTEND:20270104T073000Z
 SUMMARY:Bluesky: Geld abheben im Ausland: Wo die Gebühren wirklich ent
@@ -111,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-
  tarife-fuer-2026:nutzen:2027-01-04@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270104T111500Z
 DTEND:20270104T113000Z
 SUMMARY:Bluesky: Preisgarantie Gas: So sicherst du günstige Tarife (nu
@@ -126,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anb
  ieterwechsel:nutzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270105T071500Z
 DTEND:20270105T073000Z
 SUMMARY:Bluesky: DSL-Anbieterwechsel: Ablauf\, Ausfallzeiten und Effek
@@ -141,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermei
  den:nutzen:2027-01-05@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270105T111500Z
 DTEND:20270105T113000Z
 SUMMARY:Bluesky: Gasrechnung senken: Welche Fehler lassen sich vor (nu
@@ -156,7 +141,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan
  :nutzen:2027-01-06@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270106T071500Z
 DTEND:20270106T073000Z
 SUMMARY:Bluesky: Abos und Verträge: Der stille Posten im Haushaltsplan
@@ -171,7 +156,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-o
  hne-gebuehren:nutzen:2027-01-06@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270106T111500Z
 DTEND:20270106T113000Z
 SUMMARY:Bluesky: Kostenloses Girokonto: Ein Konto ohne Gebühren finden
@@ -186,7 +171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-intern
  et:nutzen:2027-01-07@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270107T071500Z
 DTEND:20270107T073000Z
 SUMMARY:Bluesky: DSL-Vergleich: So findest du den günstigsten Internet
@@ -201,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-
  finden:nutzen:2027-01-07@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270107T111500Z
 DTEND:20270107T113000Z
 SUMMARY:Bluesky: Energiediebe stoppen: So kannst du Stromfresser finde
@@ -216,7 +201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier:nut
  zen:2027-01-08@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270108T071500Z
 DTEND:20270108T073000Z
 SUMMARY:Bluesky: Haushaltsbuch führen: App\, Excel oder Stift im Vergl
@@ -231,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub:nut
  zen:2027-01-08@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270108T111500Z
 DTEND:20270108T113000Z
 SUMMARY:Bluesky: Mietwagen ohne Kautionsfallen: So sparst du im Urlaub
@@ -246,7 +231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismu
  s-tipps:nutzen:2027-01-09@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270109T071500Z
 DTEND:20270109T073000Z
 SUMMARY:Bluesky: Frugalismus-Tipps: Mehr Freiheit durch klugen Verzich
@@ -261,7 +246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preis
  spruengen:nutzen:2027-01-09@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270109T111500Z
 DTEND:20270109T113000Z
 SUMMARY:Bluesky: Preisgarantie Gas: So prüfst du das Schreiben (nutzen)
@@ -275,7 +260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-26-dns-server-wechseln-schnelleres-sichereres-inte
  rnet:nutzen:2027-01-10@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270110T071500Z
 DTEND:20270110T073000Z
 SUMMARY:Bluesky: DNS-Server wechseln: Datenschutz\, Filter und Einrich
@@ -290,7 +275,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn:nutz
  en:2027-01-10@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270110T111500Z
 DTEND:20270110T113000Z
 SUMMARY:Bluesky: Warmwasser sparen: Was kostet dich eine Dusche? (nutzen)
@@ -304,7 +289,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-eck
  e:nutzen:2027-01-11@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270111T071500Z
 DTEND:20270111T073000Z
 SUMMARY:Bluesky: WLAN verbessern: So bringst du stabilen Speed in jede
@@ -319,7 +304,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefe
  n:nutzen:2027-01-11@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270111T111500Z
 DTEND:20270111T113000Z
 SUMMARY:Bluesky: Lastschrift und Dauerauftrag: Was du prüfen solltest 
@@ -334,7 +319,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaeh
  ler-noch-lohnt:nutzen:2027-01-12@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270112T071500Z
 DTEND:20270112T073000Z
 SUMMARY:Bluesky: Nachtstrom-Tarife: Wann sich ein Doppeltarifzähler lo
@@ -349,7 +334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-d
  eine-rechte:nutzen:2027-01-12@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270112T111500Z
 DTEND:20270112T113000Z
 SUMMARY:Bluesky: Störung beim Internetanbieter: So sicherst du deine R
@@ -364,7 +349,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-09-02-september-roadtrip-clevere-wege-zum-mietwagen-s
  chnaeppchen:nutzen:2027-01-13@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270113T071500Z
 DTEND:20270113T073000Z
 SUMMARY:Bluesky: September-Roadtrip: Clevere Wege zum Mietwagen-Schnäp
@@ -379,7 +364,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-08-26-handytarif-vergleichen-2026-guenstige-tarife:nu
  tzen:2027-01-13@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270113T111500Z
 DTEND:20270113T113000Z
 SUMMARY:Bluesky: Handytarife vergleichen: Welches Angebot passt zu dir
@@ -394,7 +379,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-09-03-kreditkarte-vergleichen-kostenlos-sicher-bezahl
  en:nutzen:2027-01-14@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270114T071500Z
 DTEND:20270114T073000Z
 SUMMARY:Bluesky: Kreditkarte vergleichen: Kostenlos und sicher zahlen 
@@ -409,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bluesky:2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitn
  ehmen:nutzen:2027-01-14@franksfinanzcheck.de
-DTSTAMP:20261231T203600Z
+DTSTAMP:20270101T134722Z
 DTSTART:20270114T111500Z
 DTEND:20270114T113000Z
 SUMMARY:Bluesky: Umzug mit Internet: Anschluss und Rufnummer mitnehmen
@@ -419,6 +404,36 @@ DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel:
  hluss-und-rufnummer-mitnehmen/
 URL:https://franksfinanzcheck.de/posts/2026-09-04-umzug-mit-internet-a
  nschluss-und-rufnummer-mitnehmen/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:bluesky:2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten
+ -konsum:nutzen:2027-01-15@franksfinanzcheck.de
+DTSTAMP:20270101T134722Z
+DTSTART:20270115T071500Z
+DTEND:20270115T073000Z
+SUMMARY:Bluesky: Frugalismus für Einsteiger: Mit kleinen Schritten spa
+ ren (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-mehr-
+ freiheit-durch-bewussten-konsum/
+URL:https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-me
+ hr-freiheit-durch-bewussten-konsum/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:bluesky:2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-
+ vergleich:nutzen:2027-01-15@franksfinanzcheck.de
+DTSTAMP:20270101T134722Z
+DTSTART:20270115T111500Z
+DTEND:20270115T113000Z
+SUMMARY:Bluesky: Tagesgeld vergleichen: Was bleibt nach dem Aktionszin
+ s? (nutzen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Bluesky\nArtikel: 
+ https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-d
+ ie-besten-zinssaetze-im-vergleich/
+URL:https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-202
+ 6-die-besten-zinssaetze-im-vergleich/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

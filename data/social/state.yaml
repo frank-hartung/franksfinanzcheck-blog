@@ -2177,6 +2177,25 @@ history:
     #WLAN #Internet #DSL #Handytarif'
   ref: '117877106526006125'
   ai: true
+- posted_at: '2027-01-01T14:47:15.335898+01:00'
+  channel: mastodon
+  slug: 2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage
+  title: 'Weihnachten Budget planen: Geschenke und Feiertage'
+  angle: nutzen
+  url: https://mastodon.social/@FranksFinanzcheck/117886893420684037
+  ok: true
+  text: '💶 Weihnachten Budget planen: Geschenke und Feiertage
+
+
+    Starte schon im Herbst: Schreibe alle Kosten auf, von Geschenken bis zur Fahrt.
+
+
+    https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/?utm_source=mastodon&utm_medium=social&utm_campaign=autopilot
+
+
+    #Frugalismus #Geldsparen #Tagesgeld #Zinsen'
+  ref: '117886893420684037'
+  ai: false
 failures:
 - at: '2026-09-30T18:51:07.136181+02:00'
   channel: mastodon
@@ -2202,4 +2221,4 @@ failures:
   channel: mastodon
   slug: 2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026
   reason: 'L9 Zahl ohne Beleg im Artikel: 503020'
-updated_at: '2026-12-31T21:35:59.517638+01:00'
+updated_at: '2027-01-01T14:47:20.321572+01:00'
