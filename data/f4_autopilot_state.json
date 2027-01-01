@@ -1,5 +1,12 @@
 {
  "befunde": {
+  "05a462f18ad92317c6c2": {
+   "fassung": "a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404",
+   "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
+   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
+   "versuche": 1,
+   "zuletzt": "2027-01-01"
+  },
   "160952f2b75799295e08": {
    "fassung": "0ca33f58be1c7f53c86c1a18a20d16dc920dccf900077de35c2e932979dbae94",
    "grund": "Korrektur verworfen: alt kommt 0× vor (verlangt: genau 1×)",
@@ -8,11 +15,11 @@
    "zuletzt": "2026-12-11"
   },
   "1f37e5677a8457a62c7e": {
-   "fassung": "049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850",
+   "fassung": "85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-29"
+   "zuletzt": "2027-01-01"
   },
   "25d6b9a720f981e8e9df": {
    "fassung": "e78c67b69084f33ed410690ec87cf612457af52df4e6f9436bdfeb4833117e85",
@@ -22,11 +29,11 @@
    "zuletzt": "2026-12-08"
   },
   "29f865cbb90abfb8e9a1": {
-   "fassung": "049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850",
+   "fassung": "85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-29"
+   "zuletzt": "2027-01-01"
   },
   "2f9e297b28e776f50b71": {
    "fassung": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
@@ -50,11 +57,11 @@
    "zuletzt": "2026-12-08"
   },
   "56f2dbe6ea670a69b4fa": {
-   "fassung": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
+   "fassung": "85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-28"
+   "zuletzt": "2027-01-01"
   },
   "5a122882f5ccfc4178c7": {
    "fassung": "60e817dc0ec639d9fee805ff4c9ad5d8c3d3dd7929b08f7ed5d734047e893c17",
@@ -232,11 +239,11 @@
    "zuletzt": "2026-12-16"
   },
   "ed6e28ac0a392513c654": {
-   "fassung": "83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd",
+   "fassung": "85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823",
    "grund": "Korrektur verworfen: alt enthält Link, Shortcode oder HTML",
    "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
    "versuche": 1,
-   "zuletzt": "2026-12-28"
+   "zuletzt": "2027-01-01"
   },
   "fb21e86bf29ede217351": {
    "fassung": "e51f7b5c6ae7e5bcb0bae66de031f30df3e798f9e504eea29d656f3f6a1c7757",
@@ -247,15 +254,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2026-12-31",
-  "artikel_geaendert": 0,
-  "erledigt": 9,
-  "geprueft": 772,
-  "korrigiert": 0,
-  "offen": 762,
-  "offen_nachher": 791,
-  "offen_vorher": 800,
-  "unklar": 1
+  "am": "2027-01-01",
+  "artikel_geaendert": 2,
+  "erledigt": 20,
+  "geprueft": 794,
+  "korrigiert": 3,
+  "offen": 766,
+  "offen_nachher": 818,
+  "offen_vorher": 822,
+  "unklar": 5
  },
  "schema": 1
 }

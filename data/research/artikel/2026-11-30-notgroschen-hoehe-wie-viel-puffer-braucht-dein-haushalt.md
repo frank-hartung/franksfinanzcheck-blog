@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/index.md`
@@ -27,9 +27,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle für die Angabe, dass Zinsen auf dem Konto der Kapitalertragsteuer unterliegen und ein Sparer‑Freibetrag existiert.
+- **praezision** – Unpräzise Angabe zum EU‑Einlagenschutz ohne konkrete Rechtsgrundlage oder Quelle. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
 
 ## Offene GEO-Punkte
 

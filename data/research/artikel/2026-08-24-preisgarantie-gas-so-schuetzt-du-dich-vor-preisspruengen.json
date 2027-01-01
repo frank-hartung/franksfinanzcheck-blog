@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen",
   "titel": "Preisgarantie Gas: So prüfst du das Schreiben",
-  "erzeugt": "2026-12-31 12:41 UTC",
+  "erzeugt": "2027-01-01 13:09 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "saisonal",
-    "grund": "frisch geprüft vor 29 Tagen (Intervall 30 Tage)",
-    "alter_tage": 29,
+    "grund": "30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal)",
+    "alter_tage": 30,
     "intervall": 30,
     "frist": "2027-01-01",
-    "restlaufzeit": 1
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,
@@ -67,9 +67,28 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Für die Grundversorgung wird eine sechs‑Wochen‑Frist vor Preisänderungen gefordert – die genannte Frist ist in den verfügbaren Quellen nicht nachweisbar.",
+      "stelle": "Der Versorger muss eine Änderung mindestens sechs Wochen vorher öffentlich bekannt geben.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Der Anteil von bis zu 70 % des Gaspreises durch Netzentgelte, Steuern und Abgaben wird angegeben, jedoch fehlt in den aktuellen Quellen die entsprechende Angabe.",
+      "stelle": "bis zu 70 % des Preises ausmachen",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Die Aussage, dass eine Preisgarantie ausschließlich die im Vertrag genannten Preisteile schützt, wird nicht durch die angegebenen Quellen belegt.",
+      "stelle": "Eine Garantie schützt nur die Preisteile, die im Vertrag stehen.",
+      "beleg": ""
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "f1e7d23f539847937e3e318398749d62181c61d2a19b095bd2e2b4c3ef41554d",
   "text_sha256": "dc461ae1428217606d3e9848b7f6fc69e5c1dca474d2114a4412afbefb41c0cc",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

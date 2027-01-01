@@ -1,16 +1,16 @@
 {
   "slug": "2026-11-16-e-auto-laden-so-senkst-du-deine-stromkosten",
   "titel": "E-Auto laden: So senkst du deine Stromkosten",
-  "erzeugt": "2026-12-31 12:41 UTC",
+  "erzeugt": "2027-01-01 13:09 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 45,
+    "grund": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 46,
     "intervall": 45,
     "frist": "2026-12-31",
-    "restlaufzeit": 0
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -67,9 +67,22 @@
       "zitierbar": true
     }
   ],
-  "befunde": [],
+  "befunde": [
+    {
+      "typ": "luecke",
+      "text": "Preisgarantie von zwölf Monaten ist ein guter Wert",
+      "stelle": "Prüfe auch die Dauer der Preisgarantie. Zwölf Monate sind ein guter Wert.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    },
+    {
+      "typ": "luecke",
+      "text": "Preis an Schnellladestationen ist meist 20 Cent oder mehr höher als zu Hause",
+      "stelle": "Der Unterschied kann 20 Cent oder mehr betragen.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
+    }
+  ],
   "fehler": [],
   "fassung_sha256": "f000b9af9e5fab77c9c5ae3d36966a51ac07fcd6d7ee4473074990c003b66262",
   "text_sha256": "db160aaff5ad881d72c935865fb4f88cbd366b1dbded4e5168b78c2d43cadf93",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: ungültiges Antwortformat"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
 }

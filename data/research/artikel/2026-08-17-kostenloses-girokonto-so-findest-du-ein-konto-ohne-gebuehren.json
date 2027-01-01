@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren",
   "titel": "Kostenloses Girokonto: Ein Konto ohne Gebühren finden",
-  "erzeugt": "2026-12-31 12:41 UTC",
+  "erzeugt": "2027-01-01 13:09 UTC",
   "faellig": {
-    "faellig": false,
-    "prio": 9,
+    "faellig": true,
+    "prio": 1,
     "klasse": "YMYL",
-    "grund": "frisch geprüft vor 44 Tagen (Intervall 45 Tage)",
-    "alter_tage": 44,
+    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 45,
     "intervall": 45,
     "frist": "2027-01-01",
-    "restlaufzeit": 1
+    "restlaufzeit": 0
   },
   "geo": {
     "punkte": 6,

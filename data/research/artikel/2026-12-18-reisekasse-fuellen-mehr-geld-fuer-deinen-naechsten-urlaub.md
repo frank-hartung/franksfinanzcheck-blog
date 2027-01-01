@@ -1,6 +1,6 @@
 # Faktenfrische: Reisekasse füllen: Mehr Geld für deinen nächsten Urlaub
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-reisekasse-fuellen-mehr-geld-fuer-deinen-naechsten-urlaub/index.md`
@@ -46,11 +46,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle für die behauptete Ersparnis von 300 € jährlich durch Strom‑, Gas‑ und Internet‑Check (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Keine Daten zu 5 % Cashback‑Rate bei 200 € Einkauf
-- **luecke** – Unbelegte Aussage, dass ein separates Urlaubskonto Ausgaben verhindert
+- **luecke** – Durch den Check von Strom-, Gas- und Internetverträgen lässt sich oft eine Summe von 300 € im Jahr für die Reisekasse gewinnen (Modellrechnung). (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Ein Wechsel dauert heute oft nur wenige Minuten und wird meist komplett digital abgewickelt; das ist ein Modellwert. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **luecke** – Bei einem Einkaufswert von 200 € und einer Rate von 5 % erhältst du 10 € zurück (Modellrechnung).
 
 ## Offene GEO-Punkte
 

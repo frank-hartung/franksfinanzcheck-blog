@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
   "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-  "erzeugt": "2026-12-31 12:41 UTC",
+  "erzeugt": "2027-01-01 13:09 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
     "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-13",
+    "frist": "2027-02-14",
     "restlaufzeit": 44
   },
   "geo": {
@@ -43,22 +43,28 @@
   ],
   "befunde": [
     {
-      "typ": "luecke",
-      "text": "Keine Quelle belegt, dass das Geld innerhalb von 24 Stunden verfügbar ist.",
-      "stelle": "Die Liquidität ist entscheidend: Du musst innerhalb von 24 Stunden auf den vollen Betrag zugreifen können; das ist ein Modellwert.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+      "typ": "praezision",
+      "text": "Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, ...",
+      "stelle": "**Faustregel:** Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen; das ist ein Modellwert.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle für die Empfehlung, drei bis sechs Netto‑Monatsgehälter zu sparen.",
-      "stelle": "Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen; das ist ein Modellwert.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+      "text": "Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt.",
+      "stelle": "Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt.",
+      "beleg": ""
     },
     {
       "typ": "luecke",
-      "text": "Keine Quelle, die die EU‑Einlagensicherung von 100.000 € pro Kunde bestätigt.",
+      "text": "Einmal im Quartal prüfen, ob die Zinsen deiner Bank noch wettbewerbsfähig sind oder ob ein Wechsel sinnvoll ist.",
+      "stelle": "Prüfe einmal im Quartal, ob die Zinsen deiner Bank noch wettbewerbsfähig sind oder ob ein Wechsel sinnvoll ist.",
+      "beleg": ""
+    },
+    {
+      "typ": "luecke",
+      "text": "Einlagen bis zu 100.000 € pro Bank und Person sind gesetzlich geschützt.",
       "stelle": "Innerhalb der Europäischen Union sind Guthaben bis zu 100.000 € pro Bank und Person gesetzlich geschützt; das ist ein Rechenbeispiel.",
-      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+      "beleg": ""
     }
   ],
   "fehler": [],

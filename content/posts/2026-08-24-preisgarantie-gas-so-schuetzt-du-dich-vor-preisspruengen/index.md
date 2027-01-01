@@ -53,7 +53,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizung-10-einfache-tipps-zum-heizkosten-sparen-13892"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-09-24"
-faktencheck: 2026-12-02
+faktencheck: 2027-01-01
 ---
 
 „Wir passen Ihren Preis an.“ Dabei hast du doch eine Preisgarantie. Bevor du dich ärgerst oder kündigst, lohnt ein zweiter Blick, denn viele Garantien decken nur einen Teil des Gaspreises ab.

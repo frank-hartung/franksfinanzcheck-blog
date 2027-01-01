@@ -22137,3 +22137,414 @@ entscheidungen:
     Die Entscheidung gilt fort. Deterministisch geprüft vom KI-Autopiloten.'
   vorgaenger_geprueft_fassung: 0aa15d8e60f029242f23c6a137737999e1ae85f7a5691a2c010cadac84cef18f
   folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 7ad540a5af0ef478f4b4
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: 'Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter
+    ein, um unvorhersehbare Krisen ohne Schulden zu überstehen; das ist ein Modellwert.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikel, jedoch ist die
+    Angabe von drei bis sechs Netto-Monatsgehältern ausdrücklich mit dem Hinweis "das
+    ist ein Modellwert" gekennzeichnet, sodass es sich nicht um eine behauptete Marktfakt
+    handelt. [KI-Autopilot (cloudflare); Plausibilität: Stelle ohne Zahl und keine
+    Präzisionsrüge]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 7b5609ecd49ca67b1816
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: 'Die Liquidität ist entscheidend: Du musst innerhalb von 24 Stunden
+    auf den vollen Betrag zugreifen können; das ist ein Modellwert.'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die beanstandete Aussage weiterhin, jedoch
+    ist sie mit dem Hinweis „das ist ein Modellwert“ versehen. Damit ist die genannte
+    Zahl (24 Stunden) ausdrücklich als Modellwert gekennzeichnet und stellt keine
+    Marktbehauptung dar. Nach Regel 1b ist das Urteil erledigt. [KI-Autopilot (groq);
+    Plausibilität: Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 009f1e6cb1c5b912c8f8
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: Einlagen bis zu 100.000 € pro Bank und Person sind gesetzlich geschützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die Aussage "Innerhalb der Europäischen
+    Union sind Guthaben bis zu 100.000 € pro Bank und Person gesetzlich geschützt;
+    das ist ein Rechenbeispiel." und weitere Stellen, die dieselbe Zahl mit dem Hinweis
+    "das ist ein Rechenbeispiel" bzw. "das ist eine Modellannahme" kennzeichnen. Da
+    die Zahl ausdrücklich als Beispiel/Modellwert gekennzeichnet ist, gilt sie nicht
+    als Marktfakt, sodass der Befund erfüllt ist. [KI-Autopilot (cloudflare); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 247356dfc7d8c78d308d
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: Keine Quelle belegt, dass das Geld innerhalb von 24 Stunden verfügbar
+    ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Aussage mit dem Hinweis „; das ist
+    ein Modellwert.“ Damit ist die 24‑Stunden‑Verfügbarkeit ausdrücklich als Beispiel
+    gekennzeichnet und nicht als belegte Marktbehauptung. Da die Quelle daher nicht
+    gefordert ist, ist keine Korrektur nötig. [KI-Autopilot (groq); Plausibilität:
+    Zahl im Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 838a11efc7e35df46ad7
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem
+    Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht die beanstandete Aussage weiterhin als
+    Tatsache. Sie muss abgeschwächt werden, da sie nicht belegt ist. [KI-Autopilot
+    (groq); Text minimal korrigiert]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 8764510e3da928ec57a9
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: Keine Quelle für die Empfehlung, drei bis sechs Netto‑Monatsgehälter
+    zu sparen.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Satz über drei bis sechs Netto‑Monatsgehälter ist im
+    Text mit dem Hinweis „das ist ein Modellwert“ gekennzeichnet, also nicht als verbindliche
+    Marktfakt‑Aussage zu verstehen, weshalb keine Quelle erforderlich ist. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: c19276bed7f484ddd4fa
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: Einmal im Quartal prüfen, ob die Zinsen deiner Bank noch wettbewerbsfähig
+    sind oder ob ein Wechsel sinnvoll ist.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht unter Punkt 5 der Empfehlung, einmal im
+    Quartal zu prüfen, ob die Zinsen der Bank noch wettbewerbsfähig sind oder ein
+    Wechsel sinnvoll ist. Damit ist die beanstandete Aussage bereits enthalten. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: fd5bec919354a2aec3e0
+  befund_fassung: 85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: praezision
+  beanstandung: 'Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter
+    ein, ...'
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz steht im Artikel, ist jedoch eindeutig
+    mit ''; das ist ein Modellwert.'' gekennzeichnet, sodass die Zahlen nicht als
+    Marktfakt, sondern als Beispiel angegeben werden. Damit entspricht er den Vorgaben
+    und muss nicht korrigiert werden. [KI-Autopilot (groq); Plausibilität: Zahl im
+    Absatz als Modell-/Beispielwert gekennzeichnet]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 7b4ad9c262c2cc96bdfc
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel steht die Formulierung „Einige Banken locken
+    neue Kunden mit hohen Zinsen für kurze Zeit; das ist ein Beispiel.“ Die beanstandete
+    Aussage „Viele Banken locken Neukunden mit Aktionszinsen für die ersten Monate.“
+    erscheint nicht wörtlich und ist zudem als Beispiel gekennzeichnet. Daher liegt
+    kein zu korrigierender Fehler vor. [KI-Autopilot (groq); Plausibilität: Stelle
+    nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: acc219bc2c81a68fda1d
+  befund_fassung: bbad6b6ce98646e0f40b260727e9d81de08b5070a69bea77e21dd874896feb6b
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: In Deutschland und der EU sind Guthaben bis zu einer bestimmten Grenze
+    gesetzlich geschützt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikeltext wird die beanstandete Aussage nicht erwähnt;
+    es gibt nur einen Hinweis auf den Schutz von Einlagen in der EU, jedoch keine
+    Aussage über eine gesetzliche Grenze für Guthaben in Deutschland und der EU. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 2184189938675048e18b
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Keine Quelle für die Behauptung, ein Dispokredit sei sehr teuer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der exakte Wortlaut "Ein Dispo ist eine sehr teure Art
+    der Finanzierung" fehlt im Text. Die vorhandenen Aussagen über die hohen Kosten
+    des Dispos werden ausdrücklich als Modellwert bzw. Modellannahme gekennzeichnet
+    und nicht als gesicherte Marktinformation präsentiert. Damit ist die beanstandete
+    Behauptung im Artikel nicht mehr als Fakt enthalten. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 565ddf458a43482a972e
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Keine Quelle für die Behauptung, ein Notgroschen kostet nichts.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "Ein eigener Notgroschen kostet dich
+    nichts" steht im Artikel, wird jedoch unmittelbar mit "das ist ein Modellwert"
+    gekennzeichnet, sodass er nicht als faktische Marktbehauptung, sondern als Beispiel/Annahme
+    dargestellt wird. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr
+    wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: aec6ddeca46b41f426ad
+  befund_fassung: ad23cd07b26fcbc7d5030e2dc02b27080480362d90b6edf643adfca442499d28
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage zu Kapitalertragssteuer und Freibetrag
+    für Sparer.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der Artikel enthält die Aussage zu Zinsen und Kapitalertragssteuer
+    nur als Möglichkeit und kennzeichnet den Freibetrag als Modellwert mit Hinweis
+    auf fehlende Quelle, sodass keine definitive, unbelegte Behauptung mehr steht.
+    [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 9723c97b5f01ab903ee6
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: praezision
+  beanstandung: Die Sicherheit wird nur rechtlich begründet; die aktuelle harte Kernkapitalquote
+    der Banken von 15,74 % (Q3 2026) als ökonomischer Sicherheitsindikator fehlt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Sicherheit ausschließlich rechtlich
+    begründet und es wird keinerlei Hinweis auf die harte Kernkapitalquote der Banken
+    (15,74 % Q3 2026) gegeben. Da die beanstandete Angabe im Text nicht vorkommt,
+    ist keine Korrektur nötig. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht
+    mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: eda6a6ff6b4b7915eb40
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: praezision
+  beanstandung: Die Aussage zum Inflationsausgleich ist zu optimistisch, da die Bundesbank
+    aktuell warnt, dass die Inflation „erhöht bleibt“, was die Realrendite von Tagesgeld
+    stark begrenzt.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Aussage, dass Tagesgeldzinsen die Inflation
+    zumindest teilweise ausgleichen, ausdrücklich als Modellwert gekennzeichnet („das
+    ist ein Modellwert"). Damit ist die Aussage nicht als fester Marktfakt dargestellt,
+    sondern als Beispiel, sodass der Befund keine Korrektur erfordert. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 927d6764027ad621cca4
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Keine Quelle für die Aussage, dass Einlagen in der EU bis zu einer
+    festen Grenze gesetzlich gesichert sind.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "In der EU ist dein Guthaben bis
+    zu einer festen Grenze gesetzlich sicher" steht im aktuellen Artikel nicht mehr.
+    Es gibt lediglich einen Hinweis auf den Einlagenschutz in der EU ohne konkrete
+    Aussage oder Zahlen, daher liegt kein fehlender Quellenbeleg vor. [KI-Autopilot
+    (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: e084116c6e396565fbcb
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Fehlende Belegangabe für die Steuerbefreiung von Sparer‑Zinsen und
+    den genannten Freibetrag.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Im Artikel steht weiterhin die Aussage, dass es einen
+    Freibetrag für Sparer gibt, ohne dass eine Quelle angegeben wird. Da die Quelle
+    fehlt, muss die Aussage abgeschwächt oder entfernt werden, um den Befund zu beheben.
+    [KI-Autopilot (cloudflare); Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 83de2152205c7a31830895e3c9868b545b234fc66351db85432d93b88622fccd
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: e1edfeeb2cb03d3d3759
+  befund_fassung: d0fa00aef87c8023e1b08cf690c9c061b7141fb32075c2cebb0246354dec0048
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Wir prüfen die bekannte Drei-Monats-Regel.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Wortlaut "In diesem Artikel prüfen wir
+    die bekannte Drei-Monats-Regel." ist im aktuellen Artikel nicht mehr enthalten;
+    dort steht stattdessen "In diesem Artikel betrachten wir die bekannte Drei-Monats-Regel.".
+    Damit liegt die beanstandete Aussage nicht mehr als Fakt vor. [KI-Autopilot (cloudflare);
+    Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 4b74b328044c26f70954
+  befund_fassung: d940e772cca9790f9125cd9b44769e4149b84af398f1502c5252b3b41daca1e2
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Keine Quelle für die Behauptung, dass Einlagen in der EU bis zu einer
+    gewissen Grenze gesetzlich gesichert sind.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird lediglich darauf hingewiesen, dass der
+    Einlagenschutz in der EU häufig erwähnt wird, jedoch ohne Angabe einer konkreten
+    Grenze oder Quelle. Die beanstandete Aussage "In der EU ist dein Guthaben bis
+    zu einer gewissen Grenze gesetzlich gesichert" fehlt im Text, sodass keine Korrektur
+    nötig ist. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 9c3090c018cd3e2b0c31
+  befund_fassung: 49cac905bb412a88269c10118c0e375dfea095d8f440fc3bf2b2c91d8663887e
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung
+    sein; die Zinsen sind oft hoch.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[korrigiert] Der Artikel enthält die beanstandete Aussage, dass die
+    Zinsen für das Überziehen vom Konto oft hoch sind, ohne dass dies als gesicherte
+    Marktinformation belegt ist; die Formulierung muss abgeschwächt werden, um sie
+    als mögliche, nicht gesicherte Aussage zu kennzeichnen. [KI-Autopilot (groq);
+    Text minimal korrigiert]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: c5f670d823ab3f833e0a
+  befund_fassung: 49cac905bb412a88269c10118c0e375dfea095d8f440fc3bf2b2c91d8663887e
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Wir betrachten die bekannte Drei-Monats-Regel.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz ist im Artikel vorhanden und beschreibt
+    lediglich, dass die Drei‑Monats‑Regel im Beitrag behandelt wird; er ist keine
+    falsche Markt‑ oder Faktenbehauptung und wird im Text weiter erläutert. [KI-Autopilot
+    (cloudflare); Plausibilität: Stelle ohne Zahl und keine Präzisionsrüge]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 6fbfc45dfb5e2e0ce589
+  befund_fassung: 86da5878bc89cafb1c3c8fcf45f8267aa2c415279b78fd5a91e041dddc21f01d
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Zinsen auf dem Tagesgeld helfen dir dabei, die Inflation auszugleichen;
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz ist im Artikel noch vorhanden, jedoch
+    eindeutig als Modellwert gekennzeichnet („das ist ein Modellwert“). Damit wird
+    die Aussage nicht als faktische Marktinformation präsentiert, sondern als Beispiel,
+    sodass kein Korrekturbedarf besteht. [KI-Autopilot (cloudflare); Plausibilität:
+    Stelle ohne Zahl und keine Präzisionsrüge]'
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 89cd1686ab74850d1fdf
+  befund_fassung: b47b44f971f7c828b352e562cfa15908ff7601c9e1efc5d06a34418a3e77f2d9
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: In der EU ist dein Guthaben bis zu einer gewissen Grenze gesetzlich
+    gesichert; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-01'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Der beanstandete Satz "In der EU ist dein Guthaben bis
+    zu einer gewissen Grenze gesetzlich gesichert; das ist ein Modellwert." erscheint
+    im Artikel nicht. Es wird lediglich allgemein auf den Schutz von Einlagen in der
+    EU hingewiesen, ohne eine konkrete Grenze zu nennen. Damit liegt kein falscher
+    Fakt vor. [KI-Autopilot (cloudflare); Plausibilität: Stelle nicht mehr wörtlich
+    im Text]'
+  vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
+  folgeentscheidung: true

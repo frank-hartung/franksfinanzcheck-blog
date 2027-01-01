@@ -1,7 +1,7 @@
 {
   "slug": "2026-12-18-finanzielle-freiheit",
   "titel": "Notgroschen aufbauen schritt für schritt: Sparplan",
-  "erzeugt": "2026-12-31 12:41 UTC",
+  "erzeugt": "2027-01-01 13:09 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
     "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-13",
+    "frist": "2027-02-14",
     "restlaufzeit": 44
   },
   "geo": {
@@ -44,13 +44,19 @@
   "befunde": [
     {
       "typ": "luecke",
-      "text": "Keine Quelle belegt die Behauptung, dass Automatisierung der wichtigste Hebel für langfristigen Erfolg ist.",
+      "text": "Keine Quelle belegt die Behauptung, dass Automatisierung der wichtigste Hebel für langfristigen Erfolg beim Notgroschenaufbau ist.",
       "stelle": "Automatisierung ist ein wichtiger Hebel für deinen langfristigen Erfolg.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
+    },
+    {
+      "typ": "luecke",
+      "text": "Keine Quelle belegt die Aussage, dass ein Tagesgeldkonto der beste Ort zum Parken des Notgroschens ist.",
+      "stelle": "Ein Tagesgeldkonto ist der beste Ort; das ist ein Modellwert.",
       "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
     }
   ],
   "fehler": [],
   "fassung_sha256": "ef8eacf1936f4de529dc685c30de5940d5d4d8ea3c79c7ffc938adf8a4839fda",
   "text_sha256": "6367ca897ef52985c1860ea020d8b5ec9192e33fa79e4ad0a5cbd3ce30c7e131",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen"
 }

@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen/index.md`
@@ -29,9 +29,10 @@
 
 Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle belegt, dass das Geld innerhalb von 24 Stunden verfügbar ist. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **luecke** – Keine Quelle für die Empfehlung, drei bis sechs Netto‑Monatsgehälter zu sparen. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **luecke** – Keine Quelle, die die EU‑Einlagensicherung von 100.000 € pro Kunde bestätigt. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **praezision** – Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, ...
+- **luecke** – Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt.
+- **luecke** – Einmal im Quartal prüfen, ob die Zinsen deiner Bank noch wettbewerbsfähig sind oder ob ein Wechsel sinnvoll ist.
+- **luecke** – Einlagen bis zu 100.000 € pro Bank und Person sind gesetzlich geschützt.
 
 ## Offene GEO-Punkte
 

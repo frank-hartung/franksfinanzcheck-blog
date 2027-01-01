@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt",
   "titel": "Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?",
-  "erzeugt": "2026-12-31 12:41 UTC",
+  "erzeugt": "2027-01-01 13:09 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
     "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-13",
+    "frist": "2027-02-14",
     "restlaufzeit": 44
   },
   "geo": {
@@ -45,14 +45,14 @@
   ],
   "befunde": [
     {
-      "typ": "luecke",
-      "text": "Keine Quelle für die Angabe, dass Zinsen auf dem Konto der Kapitalertragsteuer unterliegen und ein Sparer‑Freibetrag existiert.",
-      "stelle": "Zinsen auf deinem Konto können der Steuer auf Kapitalerträge unterliegen; ein möglicher Freibetrag für Sparer wird häufig genannt (dies ist ein Modellwert); Quelle fehlt.",
-      "beleg": ""
+      "typ": "praezision",
+      "text": "Unpräzise Angabe zum EU‑Einlagenschutz ohne konkrete Rechtsgrundlage oder Quelle.",
+      "stelle": "Achte bei der Auswahl deines Kontos immer auf den Schutz der Einlagen. Der Schutz von Einlagen in der EU wird häufig erwähnt; das ist ein Hinweis, jedoch ohne Quellenangabe.",
+      "beleg": "https://www.bundesbank.de/de/presse/pressenotizen"
     }
   ],
   "fehler": [],
   "fassung_sha256": "cbdf3206d56b893b4b4bf2c366e22004c3cb23bb278c200f45d0c54f7bfcde1c",
   "text_sha256": "b9f65e080ec5db41ae49f16624ce12d8c627b9f72644100168bfeceeb566d36c",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen"
+  "fachpruefung": "geprüft (groq:openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen"
 }

@@ -1,11 +1,11 @@
 # Faktenfrische: Weihnachten Budget planen: Geschenke und Feiertage
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-03 04:13 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/index.md`
 - **Themenwelt:** frugalismus
-- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 29 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Weihnachten Budget planen, Weihnachten sparen, Geschenkebudget, Dispo vermeiden, Weihnachtsgeld anlegen, Weihnachten, Weihnachtsbudget planen, Weihnachtsbudget, Inflation, Verbraucherpreise, Sparquote, Haushaltsbudget
 - **Kanäle:** rss:Statistisches Bundesamt – Pressemitteilungen, web:destatis.de
@@ -17,30 +17,22 @@
 - ✅ belegfähig · Herausgeber: Statistisches Bundesamt
 - Quelle: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>
 
-> Title: Verbraucherpreisindex und Inflationsrate
-> 
-> 1.   [Startseite](https://www.destatis.de/DE/Home/_inhalt.html "Startseite")
-> 2.   [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)
-> 3.   [Wirtschaft](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_3)
-> 4.   [Preise](https://www.destatis.de/DE/Themen/Wirtschaft/Preise/_inhalt.html)
-> 5.   **Verbraucherpreisindex und Inflationsrate**
-> 
-> # Verbraucherpreisindex und Inflationsrate
-> 
-> [**+2,6%**Inflations­rate (vorläufig)](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html "Inflationsrate im November 2
+> * [Themen](https://www.destatis.de/DE/Themen/_inhalt.html)
+>     * Statistik
+>     * [ Themen im Fokus](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_1)
+>       * [35 Jahre Deutsche Einheit](https://www.destatis.de/DE/Themen/Querschnitt/35-Jahre-Deutsche-Einheit/_inhalt.html)
+>       * [Der Durchschnittsmensch in Deutschland](https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html)
+>     * [ Gesellschaft und Umwelt](https://www.destatis.de/DE/Themen/_inhalt.html#themaHeadline_1425464_2)
+>       * [Bildung, Forschung und Kultur](https://www.destatis.de/DE/Themen/Gesellsc
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt
-- **praezision** – Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis
-- **luecke** – Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)
+- **luecke** – Die Inflation lag im Oktober 2026 bei +2,8 %, Nahrungsmittel verteuerten sich mit +0,4 % deutlich schwächer, Energie dagegen mit +14,9 % stark (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
+- **luecke** – Viele Banken nehmen dafür mehr als zwölf Prozent Zinsen
+- **luecke** – Spielzeug und Technik sind im November am billigsten, rund um die großen Aktionstage (Beleg: <https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html>)
 
 ## Offene GEO-Punkte
 
 - keine
-
-## Kanal-Störungen
-
-- Statistisches Bundesamt – Pressemitteilungen: Abruf fehlgeschlagen (HTTP Error 404: Not Found)

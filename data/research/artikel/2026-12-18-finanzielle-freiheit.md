@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen aufbauen schritt für schritt: Sparplan
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-finanzielle-freiheit/index.md`
@@ -27,9 +27,10 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle belegt die Behauptung, dass Automatisierung der wichtigste Hebel für langfristigen Erfolg ist. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Keine Quelle belegt die Behauptung, dass Automatisierung der wichtigste Hebel für langfristigen Erfolg beim Notgroschenaufbau ist. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Keine Quelle belegt die Aussage, dass ein Tagesgeldkonto der beste Ort zum Parken des Notgroschens ist. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
 
 ## Offene GEO-Punkte
 

@@ -38,7 +38,7 @@ quellen:
     titel: "Referenzseite destatis.de"
     url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html"
     herausgeber: "Statistisches Bundesamt"
-faktencheck: 2026-11-17
+faktencheck: 2027-01-01
 ---
 
 Was nach Miete, Rücklagen und absehbaren Rechnungen übrig bleibt, ist nicht automatisch für die Börse bestimmt. Für einen ETF-Sparplan zählt, welchen Betrag du langfristig entbehren kannst.

@@ -1,11 +1,11 @@
 # Faktenfrische: Kostenloses Girokonto: Ein Konto ohne Gebühren finden
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-31 12:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** frisch geprüft vor 44 Tagen (Intervall 45 Tage) (Klasse: YMYL)
+- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Kostenloses Girokonto, Girokonto ohne Gebühren, C24 Bank, Girokonto Vergleich, Kontoführungsgebühren, Bank wechseln, Girokonto kostenlos, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de

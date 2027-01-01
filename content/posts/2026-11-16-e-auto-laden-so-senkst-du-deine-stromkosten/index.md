@@ -32,7 +32,7 @@ quellen:
     titel: "Referenzseite bundesnetzagentur.de"
     url: "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html"
     herausgeber: "Bundesnetzagentur"
-faktencheck: 2026-11-16
+faktencheck: 2027-01-01
 affiliate_exempt: true
 affiliate_exempt_reason: "Für den Vergleich von Ladeorten und Ladepreisen passt der allgemeine Vertragsvergleich nicht."
 kurzantwort: "Die Kosten für das Laden eines E-Autos liegen an der heimischen Wallbox durchschnittlich bei etwa 35 bis 45 Cent pro Kilowattstunde, während öffentliches Schnellladen meist über 60 Cent kostet. Bei der Berechnung sollten zudem Ladeverluste von etwa 10 bis 15 Prozent sowie monatliche Grundgebühren berücksichtigt werden, um den realen Preis pro Kilometer zu ermitteln."

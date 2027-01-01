@@ -5,7 +5,7 @@ lastmod: 2026-12-23
 date: 2026-10-02T21:37:08Z
 draft: false
 reserve_published: 2026-10-02
-faktencheck: 2026-12-03
+faktencheck: 2027-01-01
 tags: ["Gasrechnung prüfen", "Heizkosten senken"]
 categories: ["Ratgeber"]
 pillar: "strom-sparen"

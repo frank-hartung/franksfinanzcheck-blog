@@ -1,11 +1,11 @@
 # Faktenfrische: Urlaub sparen: Budget, Buchung und Kosten im Blick
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-03 04:17 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-07-urlaub-sparen-7-clevere-wege-deine-kasse-zu-fuellen/index.md`
 - **Themenwelt:** mietwagen
-- **Fälligkeit:** 30 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 29 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 5/6 (83 %)
 - **Suchbegriffe:** Urlaub sparen, Reisebudget, Urlaub planen, Reisekosten, Reisekasse, Frugalismus, Geld sparen, minimalistisch leben, Mietwagen, Kaution, Selbstbeteiligung, Reise
 - **Kanäle:** rss:Verbraucherzentrale – Reise, web:verbraucherzentrale.de
@@ -17,17 +17,11 @@
 - ✅ belegfähig · Herausgeber: Verbraucherzentrale
 - Quelle: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>
 
-> Title: Reise & Mobilität
-> 
-> URL Source: https://www.verbraucherzentrale.de/wissen/reise-mobilitaet
-> 
-> Markdown Content:
-> [Direkt zum Inhalt](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
-> 
-> *   [Preise, Tarife, Anbieterwechsel](https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel) 
->     *   [Strom sparen](https://www.verbraucherzentrale.de/wissen/energie/strom-sparen) 
->     *   [Heizen und Warmwasser](https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser) 
->     *   [Energetische Sanierung](https://www.verbraucherzentrale.de/wissen/e
+> [ Direkt zum Inhalt ](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet#main-content)
+> #  Reise & Mobilität 
+> Streik am Flughafen, Kakerlaken in der Unterkunft, im Ausland zum Arzt, Kreditkarte gestohlen: Die Verbraucherzentralen informieren über Rechte und Pflichten bei Widrigkeiten im Urlaub.
+> ### [Urlaub buchen](https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen)
+> Urlaub sicher buchen und Kostenfallen vermeiden: Die Verbraucherzentrale informiert über Pauschalreisen, Stornierungen, Reiseportale und Ihre Rechte bei Problemen. Erfahren Sie, worauf Sie bei der Urlaub
 
 ### Verbraucherzentrale fordert Margendeckel für Sprit und Heizöl
 
@@ -50,19 +44,11 @@
 
 > &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Rostock hat nach einer Verbraucherzentrale-Klage drei Klauseln des Kreuzfahrtveranstalter AIDA Cruises für unwirksam erklärt. Unter anderem darf der Veranstalter Mehrkosten infolge einer Quarantäne nicht auf die Passagiere abwälzen.&amp;amp;lt;/p&amp;amp;gt;
 
-### Flugpreis-Werbung darf keine Rabatte für kostenpflichtiges Bonusprogramm enthalten
-
-- · Signal · Herausgeber: Verbraucherzentrale – Reise · Wed, 17 Jun 2026
-- Quelle: <https://www.vzbv.de/urteile/flugpreis-werbung-darf-keine-rabatte-fuer-kostenpflichtiges-bonusprogramm-enthalten>
-
-> &amp;amp;lt;p&amp;amp;gt;Das Landgericht Berlin hat der spanischen Fluggesellschaft Volotea S.L. verboten, im Internet mit Flugpreisen zu werben, die nur für Mitglieder ihres kostenpflichtigen Kundenbindungsprogramms gelten.&amp;amp;lt;/p&amp;amp;gt;
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen
 
-- **luecke** – Keine Quelle belegt, dass der erste angezeigte Preis selten die ganze Reise abdeckt. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
-- **luecke** – Keine Quelle belegt die Empfehlung der Verbraucherzentrale, größere Ausgaben vorauszuplanen. (Beleg: <https://www.verbraucherzentrale.de/wissen/reise-mobilitaet>)
+- **praezision** – Eine zentrale Lage kann den Preis erhöhen, aber Wege verkürzen.
 
 ## Offene GEO-Punkte
 
