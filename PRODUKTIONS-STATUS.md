@@ -1,8 +1,8 @@
 # Produktions-Wache – Content-Engine
 
-**Stand:** 2027-01-01 21:39 UTC  
+**Stand:** 2027-01-01 23:27 UTC  
 **Stufe:** P1  
-**Befund:** Heute (Freitag, 2027-01-01) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 21 Tage: faktenfrische: 9243b41c48d1048ff7ad (luecke): Keine Quelle für die Aussage, dass 2026 Banken wieder attraktive Konditionen für Parkgeld bieten.; cbd93fd6504f85007c4d (luecke): K…)
+**Befund:** Heute (Freitag, 2027-01-01) ist ein Publikationstag – der Engine-Lauf ist FEHLGESCHLAGEN und es sind 0 Artikel erschienen (Ziel: 2). – Bestand: 12 förderfähig in der Re-Queue, 12 von Gates gehalten (ältester 21 Tage: faktenfrische: 69eb6f82485cdc186d65 (praezision): Die Bundesbank prognostiziert im Dezember 2026, dass die Inflation weiterhin „erhöht“ bleibt. Das statische Beispiel von 2 % im…)
 
 | Kennzahl | Wert |
 |---|---|
