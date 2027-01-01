@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "erzeugt": "2027-01-01 19:41 UTC",
+  "erzeugt": "2027-01-01 21:27 UTC",
   "uebersicht": {
     "gesamt": 189,
     "ratgeber": 6,
@@ -10,7 +10,7 @@
     "budget": 27,
     "budget_quelle": "Sockel (Erstellungstakt (--neu))",
     "geo_schnitt": 91,
-    "befunde": 821,
+    "befunde": 827,
     "befunde_im_lauf": 0,
     "fachbefunde": [
       {
@@ -2822,6 +2822,17 @@
       },
       {
         "typ": "luecke",
+        "text": "Keine Quelle für die „Drittel‑Regel“ (Fest, Tagesgeld, Schulden)",
+        "stelle": "Ein Drittel geht in das Fest, ein Drittel auf das Tagesgeld, ein Drittel tilgt teure Schulden.",
+        "beleg": "",
+        "id": "0d3a66e46cf1582223b3",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
+        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
+        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
+      },
+      {
+        "typ": "luecke",
         "text": "Spielzeug und Technik sind im November am billigsten, rund um die großen Aktionstage",
         "stelle": "Spielzeug und Technik sind im November am billigsten, rund um die großen Aktionstage.",
         "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
@@ -2830,6 +2841,17 @@
         "fassung_sha256": "9edb7676f4afcf5cac2fa485fe128e34af886c41a480a72a648cf2b479f7f5e7",
         "text_sha256": "67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be",
         "zuletzt_gesehen": "2027-01-01 13:09 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Keine Quelle für die Angabe, dass eine vierköpfige Familie mehrere hundert Euro ausgibt",
+        "stelle": "Eine Familie mit vier Köpfen zahlt für Geschenke, Essen, Baum und Fahrt schnell mehrere hundert Euro.",
+        "beleg": "",
+        "id": "1b5e7d775f46dd8c289b",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
+        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
+        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
       },
       {
         "typ": "luecke",
@@ -2843,6 +2865,35 @@
         "zuletzt_gesehen": "2027-01-01 13:09 UTC"
       },
       {
+        "typ": "praezision",
+        "text": "Während der Artikel vor hohen Kosten für Festmenüs warnt, liegt die Preissteigerung bei Nahrungsmitteln laut Destatis im Oktober 2026 bei lediglich +0,4 % und damit deutlich unter der allgemeinen Inflation.",
+        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+        "id": "58f03a64adaaf8125959",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
+        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Unpräzise Preisbehauptung zu Einkauf im November vs. 22. Dezember ohne Datenbasis",
+        "stelle": "Wer im November kauft, zahlt den normalen Preis. Wer am 22. Dezember durch die Läden hetzt, zahlt den Preis der Eile.",
+        "beleg": "",
+        "id": "762d9fca4959597198f7",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "4ee058818b0253ed0a58991ac51568a34ca28985a7f4a4e4d10e2c23c8c1d29b",
+        "text_sha256": "ce4f8e21470177c9f5169d58608ea98ec005ac521742b1a15b902811280eae7b",
+        "zuletzt_gesehen": "2026-12-03 04:19 UTC"
+      },
+      {
+        "typ": "praezision",
+        "text": "Die Pauschale für 'Anreise und Mobilität' (10 % des Budgets) berücksichtigt nicht die überdurchschnittliche Preissteigerung bei Energie von +14,9 %, die Fahrtkosten im Vergleich zum Vorjahr massiv verteuern kann.",
+        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+        "id": "a7f5f01ef15a38839a0d",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
+        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
+      },
+      {
         "typ": "luecke",
         "text": "Viele Banken nehmen dafür mehr als zwölf Prozent Zinsen",
         "stelle": "Am teuersten wird der Griff zum Dispo im Modellfall. Viele Banken nehmen dafür mehr als zwölf Prozent Zinsen.",
@@ -2852,6 +2903,15 @@
         "fassung_sha256": "9edb7676f4afcf5cac2fa485fe128e34af886c41a480a72a648cf2b479f7f5e7",
         "text_sha256": "67bb4291071500932165303582321bca3671cfe5892148ff62f795eb4b0e53be",
         "zuletzt_gesehen": "2027-01-01 13:09 UTC"
+      },
+      {
+        "typ": "luecke",
+        "text": "Die Modellrechnung für das Weihnachtsbudget (600 €) lässt die aktuelle Teuerungsrate unberücksichtigt. Laut Statistischen Bundesamt liegt die Inflationsrate im Oktober 2026 bei +2,8 %, was als Referenzwert für die Budgetplanung zum Vorjahr fehlt.",
+        "beleg": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+        "id": "bcc2bdf06220d5097133",
+        "slug": "2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage",
+        "fassung_sha256": "7203c0f7cedd638a87bafcfcd5fc6e920ab79959793f832239386b0690ac776f",
+        "zuletzt_gesehen": "2026-11-03 10:25 UTC"
       },
       {
         "typ": "luecke",

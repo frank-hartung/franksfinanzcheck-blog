@@ -1,6 +1,6 @@
 # Faktenfrische: DSL-Tarife im Vergleich: Welcher ist der beste?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 19:41 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 21:27 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2027-01-01-dsl-tarife-im-vergleich-welcher-ist-der-beste/index.md`
