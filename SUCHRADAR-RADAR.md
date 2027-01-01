@@ -1,6 +1,6 @@
 # SUCHRADAR – Status
 
-> Stand: 2026-12-31 15:36:09 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
+> Stand: 2027-01-01 16:04:31 Uhr · Anbieter: searxng, duckduckgo, duckduckgo_lite, mojeek, wikipedia
 > Schlüssellos · 0 € · Anleitung: `docs/ANLEITUNG-SUCHRADAR.md`
 
 ## Lauf
@@ -8,21 +8,21 @@
 | Kennzahl | Wert |
 |---|---|
 | Anfragen geplant | 25 |
-| Erfolgreich | 22 |
+| Erfolgreich | 20 |
 | Aus dem Zwischenspeicher | 0 |
-| Fehlgeschlagen | 3 |
+| Fehlgeschlagen | 5 |
 | Übersprungen (Budget) | 0 |
-| Treffer gesamt | 181 |
+| Treffer gesamt | 153 |
 | Davon organisch | 0 |
-| Eigene Treffer | 0 von 22 Anfragen |
+| Eigene Treffer | 0 von 20 Anfragen |
 
 ## Datenqualität
 
 | Kennzahl | Wert |
 |---|---|
-| Anfragen mit echtem Suchindex | 0 von 22 |
-| Anfragen nur mit Wissens-Rückfall | 22 |
-| Organische Treffer | 0 von 181 |
+| Anfragen mit echtem Suchindex | 0 von 20 |
+| Anfragen nur mit Wissens-Rückfall | 20 |
+| Organische Treffer | 0 von 153 |
 | Rückfall-Anteil | 100 % |
 | Aussagekraft | keine |
 
@@ -32,7 +32,7 @@ _Nur organische Treffer gehen in Rang und Wettbewerb ein. Der Wikipedia-Rückfal
 
 | Anbieter | Abrufe | Limit |
 |---|---|---|
-| wikipedia | 22 | 300 |
+| wikipedia | 20 | 300 |
 
 ## Eigene Sichtbarkeit
 
@@ -48,7 +48,9 @@ _Keine Treffer ausgewertet._
 |---|---|
 | franksfinanzcheck.de | Kein Anbieter lieferte Treffer für 'franksfinanzcheck.de': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / ht |
 | Gaskosten senken | Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / https: |
-| Familienreiseschutz | Kein Anbieter lieferte Treffer für 'Familienreiseschutz': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / htt |
+| Kontoführungsgebühren zurückfordern | Kein Anbieter lieferte Treffer für 'Kontoführungsgebühren zurückfordern': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: kei |
+| Kontomanagement | Kein Anbieter lieferte Treffer für 'Kontomanagement': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / https:/ |
+| Kontowechsel Prämie | Kein Anbieter lieferte Treffer für 'Kontowechsel Prämie': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer / https://paulgo.io: keine Treffer / htt |
 
 ## Einordnung
 
