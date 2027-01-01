@@ -1,11 +1,11 @@
 {
-  "erzeugt": "2027-01-01T13:29:51Z",
+  "erzeugt": "2027-01-01T14:22:59Z",
   "stichtag": "2027-01-01",
   "offen": 818,
   "seiten": 138,
   "live_seiten": 64,
   "live_befunde": 237,
-  "ueberholt": 395,
+  "ueberholt": 397,
   "ohne_fassung": 13,
   "seite_fehlt": 0,
   "entfallen": 3,
@@ -4476,6 +4476,28 @@
       "nicht_entscheidbar_grund": ""
     },
     {
+      "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+      "id": "5510ff45348f8ed3626e",
+      "typ": "luecke",
+      "text": "Der Artikel behauptet, es gebe eine Gaspreisgarantie 2026.",
+      "beleg": "",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
+      "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
+      "id": "b0216d07aca92fc9f048",
+      "typ": "luecke",
+      "text": "Empfehlungen der Verbraucherzentrale werden genannt, jedoch fehlt ein passender Beleg.",
+      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
+      "alter_tage": 0,
+      "fassung_status": "ueberholt",
+      "entscheidbar": true,
+      "nicht_entscheidbar_grund": ""
+    },
+    {
       "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
       "id": "05a462f18ad92317c6c2",
       "typ": "luecke",
@@ -8585,28 +8607,6 @@
       "text": "Kündigungsfrist von drei Monaten ohne Quelle",
       "beleg": "https://www.gdv.de/gdv/medien/medieninformationen",
       "alter_tage": 2,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
-      "id": "5510ff45348f8ed3626e",
-      "typ": "luecke",
-      "text": "Der Artikel behauptet, es gebe eine Gaspreisgarantie 2026.",
-      "beleg": "",
-      "alter_tage": 0,
-      "fassung_status": "aktuell",
-      "entscheidbar": true,
-      "nicht_entscheidbar_grund": ""
-    },
-    {
-      "slug": "2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026",
-      "id": "b0216d07aca92fc9f048",
-      "typ": "luecke",
-      "text": "Empfehlungen der Verbraucherzentrale werden genannt, jedoch fehlt ein passender Beleg.",
-      "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html",
-      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
