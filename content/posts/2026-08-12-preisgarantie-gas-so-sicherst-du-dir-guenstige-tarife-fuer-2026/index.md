@@ -17,8 +17,8 @@ cover:
     digital_source_type: algorithmicMedia
     variante: renderer-v3
     verfahren: "generate_covers.py (Pillow, deterministisch)"
-    sha256: dcc76f594ad1203cc99bef8b1c434139fc4b5af49103f07341cb553c86468f65
-    geprueft_am: 2026-12-30
+    sha256: 6d8e5bf3c9a921b7befccacebb930118b648b642417acd8576c1915d103d1fc8
+    geprueft_am: 2027-01-01
 kurzantwort: "Für einen belastbaren Gasvergleich brauchst du Postleitzahl und echten Jahresverbrauch. Blende Boni zunächst aus, sortiere nach Gesamtpreis und prüfe anschließend Arbeitspreis, Grundpreis, Vertragslaufzeit, Kündigungsfrist und Garantieumfang auf der Anbieterseite. Rechne Jahr eins und das Folgejahr getrennt; meide Vorkasse und unpassende Paketmengen."
 social_posted: true
 keywords: ["Preisgarantie Gas 2026", "Gastarife mit Preisgarantie", "Gaspreise absichern", "Gasanbieter Festpreis", "Heizkosten 2026 senken", "Preisgarantie Gas", "Gasanbieter mit Preisgarantie", "Gaspreisentwicklung 202"]
@@ -42,6 +42,7 @@ quellen:
     herausgeber: "Bundesnetzagentur"
 faktencheck: 2026-12-31
 ---
+
 
 Ein Tarifportal findet in Sekunden hunderte Gastarife. Danach kommt die echte Arbeit: Filter zurücksetzen, Bonus ausblenden und schauen, ob [Preisgarantie](../../posts/2026-12-02-gas-preisgarantie-lohnt-sich-der-schutz-fuer-2026-jetzt/) und Laufzeit zueinander passen.
 
