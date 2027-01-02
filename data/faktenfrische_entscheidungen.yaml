@@ -22548,3 +22548,93 @@ entscheidungen:
     im Text]'
   vorgaenger_geprueft_fassung: 049e02c9cf96d02eeb09ca6d237818c34c556a5d4fec7fc42758e235cc2c7850
   folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: a974800265fc407704a8
+  befund_fassung: 1200e870e7c8bfa7e2658534633b0489617f3dca0c107d809a6bedabc19b2b72
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: Die beispielhafte Inflationsrate von 2 % wird in den Fundstellen nicht
+    durch aktuelle Daten der Bundesbank validiert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-02'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Inflationsrate von 2 % nur als Beispiel
+    („beispielsweise 2 %") genannt und nicht als aktuelle, verifizierte Zahl präsentiert.
+    Damit ist die Angabe als Modellwert gekennzeichnet und stellt keine falsche Marktfakt‑Aussage
+    dar. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'
+  vorgaenger_geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 2cc8873ba35739c67e55
+  befund_fassung: 3b7b75d9b309e2a684872270a438daca588a56d19ea2d24e2d7a3b3b00863865
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: Für die Kalkulation des Notgroschens (3-6 Gehälter) fehlt der Bezug
+    zur aktuellen Lohnentwicklung; laut EZB-Wage-Tracker steigen die Tarifverdienste
+    2027 voraussichtlich um 2,7 %.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-02'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2.7) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  folgeentscheidung: true
+- slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_ursprung_slug: 2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen
+  befund_id: 69d154dd683b621ae825
+  befund_fassung: 4e097ebf7ba645bd206296bd0191310c99116ff3c1349011990a89a5917b5a4e
+  geprueft_fassung: a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404
+  typ: luecke
+  beanstandung: Keine Quelle für die empfohlene Höhe des Notgroschens von drei bis
+    sechs Netto‑Monatsgehältern angegeben.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-02'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die Empfehlung von drei bis sechs Netto‑Monatsgehältern
+    ausdrücklich mit dem Hinweis „das ist ein Modellwert" gekennzeichnet. Damit ist
+    die Angabe als Beispiel und nicht als gesicherte Marktinformation dargestellt,
+    sodass keine Quelle erforderlich ist. [KI-Autopilot (groq); Plausibilität: Stelle
+    ohne Zahl und keine Präzisionsrüge]'
+  vorgaenger_geprueft_fassung: 61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: 61c82782eb7adf6ef341
+  befund_fassung: 674dc6bb5785015ab75b21be76d2ce2a6bdb79868ee537b415c94dba88a9f599
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Es fehlt der Bezug zum aktuellen Marktdatum der Lohnentwicklung (2,7
+    % für 2027), das als Referenzwert für die notwendige Anpassung der Reservehöhe
+    dienen muss.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-02'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Keiner der im Befund genannten Werte (2.7) steht im heutigen
+    Artikeltext: Eine beanstandete Zahl wird nicht mehr behauptet, eine vorgeschlagene
+    wird ohne gesicherten Beleg nicht ergänzt (D15). Deterministisch geprüft vom KI-Autopiloten.'
+  vorgaenger_geprueft_fassung: b9f65e080ec5db41ae49f16624ce12d8c627b9f72644100168bfeceeb566d36c
+  folgeentscheidung: true
+- slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_ursprung_slug: 2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt
+  befund_id: dc48cd7fb278c1394649
+  befund_fassung: b47b44f971f7c828b352e562cfa15908ff7601c9e1efc5d06a34418a3e77f2d9
+  geprueft_fassung: 85ba934b1348bb41bd743f30e0e9e7a3872b2d2fd8a7aed6295d0da7eceb9823
+  typ: luecke
+  beanstandung: Ein Dispokredit kann je nach Bank eine teure Art der Finanzierung
+    sein; die Zinsen für das Überziehen sind oft hoch; das ist ein Modellwert.
+  beleg: ''
+  entschieden_von: KI-Autopilot
+  entschieden_am: '2027-01-02'
+  fassung_wechsel: true
+  begruendung: '[erledigt] Im Artikel wird die beanstandete Aussage zwar wiederholt,
+    jedoch eindeutig mit dem Hinweis „das ist ein Modellwert“ gekennzeichnet, sodass
+    sie nicht als faktische Marktinformation, sondern als Beispiel bzw. Modellwert
+    dargestellt wird. Damit entspricht sie den Vorgaben und muss nicht korrigiert
+    werden. [KI-Autopilot (groq); Plausibilität: Stelle nicht mehr wörtlich im Text]'

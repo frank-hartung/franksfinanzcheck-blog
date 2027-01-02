@@ -1,13 +1,13 @@
 # Faktenfrische: Wärmepumpe vs. Gasheizung 2026: So entscheidest du richtig
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2026-12-04 05:32 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-02 11:44 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/index.md`
 - **Themenwelt:** strom-sparen
-- **Fälligkeit:** 31 Tage seit letzter Prüfung (Intervall 30 Tage, saisonal) (Klasse: saisonal)
+- **Fälligkeit:** frisch geprüft vor 29 Tagen (Intervall 30 Tage) (Klasse: saisonal)
 - **GEO-Reife:** 6/6 (100 %)
-- **Suchbegriffe:** Wärmepumpe, Heizung Vergleich, Heizkosten senken, Wärmepumpe vs. Gasheizung 2026, Gasheizung, entscheidest, Gaspreisgarantie, Gastarif wechseln, Strompreis, Gaspreis, Energie, Heizkosten
+- **Suchbegriffe:** Wärmepumpe vs. Gasheizung 2026, Wärmepumpe, Gasheizung, Heizung Vergleich, Wärmepumpe Förderung, Heizkosten senken, entscheidest, Gaspreisgarantie, Strompreis, Gaspreis, Energie, Heizkosten
 - **Kanäle:** rss:Bundesnetzagentur – Pressemitteilungen, rss:Verbraucherzentrale – Energie, web:bundesnetzagentur.de
 
 ## Fundstellen
@@ -27,11 +27,6 @@
 >     *   [Post](https://www.bundesnetzagentur.de/DE/Vportal/Post/start.html)
 >     *   [Anfragen und Beschwerden](https://www.bundesnetzagentur.de/DE/Vportal/AnfragenBeschwerden/start.ht
 
-### Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html>
-
 ### Verbraucherzentrale prüft Sammelklage gegen Stromanbieter grüüün
 
 - · Signal · Herausgeber: Verbraucherzentrale – Energie · Thu, 29 Oct 2026
@@ -46,24 +41,11 @@
 
 > &amp;amp;lt;p&amp;amp;gt;Fast jeder zweite Haushalt (49 Prozent) in Deutschland kennt nicht die Unterschiede zwischen der Grundversorgung und einem Sondervertrag bei Strom und Gas. Ein Gutachten des Wuppertal Instituts im Auftrag des vzbv zeigt verschiedene Optionen für eine transparentere und preisgünstigere Grundversorgung auf.&amp;amp;lt;/p&amp;amp;gt;
 
-### Sammelklage gegen Extraenergie erfolgreich
-
-- · Signal · Herausgeber: Verbraucherzentrale – Energie · Tue, 06 Oct 2026
-- Quelle: <https://www.vzbv.de/urteile/sammelklage-gegen-extraenergie-erfolgreich>
-
-> &amp;amp;lt;p&amp;amp;gt;Das Oberlandesgericht Hamm hat der Sammelklage des Verbraucherzentrale Bundesverbands gegen die ExtraEnergie GmbH im Wesentlichen stattgegeben. Das Gericht bestätigt damit, dass mehrere Preiserhöhungen unzulässig waren, die ExtraEnergie 2022 vorgenommen hat.  &amp;amp;lt;/p&amp;amp;gt;
-
-### Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten
-
-- · Signal · Herausgeber: Bundesnetzagentur – Pressemitteilungen
-- Quelle: <http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html>
-
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 3 Befund(e) ohne belegbaren Textanker verworfen
+Status: Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
-- **luecke** – Staatliche Zuschüsse senken deinen Eigenanteil in der Beispielrechnung unten um bis zu 70 % (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
-- **luecke** – Die Wärmepumpe spart dir in dieser Beispielrechnung 375 € pro Jahr an reinen Heizkosten (Beleg: <https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/start.html>)
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen Höhe: Wie viel Puffer braucht dein Haushalt?
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-02 11:44 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-11-30-notgroschen-hoehe-wie-viel-puffer-braucht-dein-haushalt/index.md`
@@ -27,9 +27,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (groq:openai/gpt-oss-120b); 4 Befund(e) ohne belegbaren Textanker verworfen
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
-- **praezision** – Unpräzise Angabe zum EU‑Einlagenschutz ohne konkrete Rechtsgrundlage oder Quelle. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

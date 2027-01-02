@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen anlegen: So parkst du dein Geld 2026 klug
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-02 11:44 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-02-notgroschen-anlegen-so-parkst-du-dein-geld-2026-klug/index.md`
@@ -27,11 +27,9 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
-- **luecke** – Keine Quelle, die belegt, dass Girokonten generell keine Zinsen zahlen; die zitierte Bundesbank‑Quelle bezieht sich ausschließlich auf den Basiszinssatz.
-- **luecke** – Keine Quelle, die die gesetzliche Einlagensicherung von 100.000 € pro Person und Bank bestätigt; die angeführte Bundesbank‑Pressmitteilung behandelt den Basiszinssatz, nicht Einlagensicherung.
-- **luecke** – Keine Quelle, die einen Tagesgeldzins von 3,5 % für 2026 belegt; die angeführte Bundesbank‑Pressmitteilung liefert nur den Basiszinssatz, nicht Tagesgeldzinsen.
+_Keine Befunde gemeldet; Prüfstatus siehe oben._
 
 ## Offene GEO-Punkte
 

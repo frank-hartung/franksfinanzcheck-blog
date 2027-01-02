@@ -1,16 +1,16 @@
 {
   "slug": "2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren",
   "titel": "Kostenloses Girokonto: Ein Konto ohne Gebühren finden",
-  "erzeugt": "2027-01-01 13:09 UTC",
+  "erzeugt": "2027-01-02 11:44 UTC",
   "faellig": {
     "faellig": true,
     "prio": 1,
     "klasse": "YMYL",
-    "grund": "45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
-    "alter_tage": 45,
+    "grund": "46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL)",
+    "alter_tage": 46,
     "intervall": 45,
     "frist": "2027-01-01",
-    "restlaufzeit": 0
+    "restlaufzeit": -1
   },
   "geo": {
     "punkte": 6,
@@ -45,5 +45,5 @@
   "fehler": [],
   "fassung_sha256": "2209cf8693ed76c558ef245bd836e0a593630edc2fbbced81fb6b3f017ac022b",
   "text_sha256": "88febf446814d02f09ec1ec70fa44fdacf05a09fde7ea8028a5b6582513e4be4",
-  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: TimeoutError"
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }

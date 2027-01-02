@@ -1,7 +1,7 @@
 {
   "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
   "titel": "Notgroschen anlegen: Wo dein Geld sicher parkt & Zinsen",
-  "erzeugt": "2027-01-01 13:09 UTC",
+  "erzeugt": "2027-01-02 11:44 UTC",
   "faellig": {
     "faellig": false,
     "prio": 9,
@@ -9,7 +9,7 @@
     "grund": "frisch geprüft vor 1 Tagen (Intervall 45 Tage)",
     "alter_tage": 1,
     "intervall": 45,
-    "frist": "2027-02-14",
+    "frist": "2027-02-15",
     "restlaufzeit": 44
   },
   "geo": {
@@ -41,34 +41,9 @@
       "zitierbar": true
     }
   ],
-  "befunde": [
-    {
-      "typ": "praezision",
-      "text": "Faustregel: Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, ...",
-      "stelle": "**Faustregel:** Plane für deinen Notgroschen etwa drei bis sechs Netto-Monatsgehälter ein, um unvorhersehbare Krisen ohne Schulden zu überstehen; das ist ein Modellwert.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt.",
-      "stelle": "Ein Geldmarktkonto oder ein verzinstes Verrechnungskonto bei einem Broker können ebenfalls gute Parkplätze sein; das ist jedoch nicht belegt.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Einmal im Quartal prüfen, ob die Zinsen deiner Bank noch wettbewerbsfähig sind oder ob ein Wechsel sinnvoll ist.",
-      "stelle": "Prüfe einmal im Quartal, ob die Zinsen deiner Bank noch wettbewerbsfähig sind oder ob ein Wechsel sinnvoll ist.",
-      "beleg": ""
-    },
-    {
-      "typ": "luecke",
-      "text": "Einlagen bis zu 100.000 € pro Bank und Person sind gesetzlich geschützt.",
-      "stelle": "Innerhalb der Europäischen Union sind Guthaben bis zu 100.000 € pro Bank und Person gesetzlich geschützt; das ist ein Rechenbeispiel.",
-      "beleg": ""
-    }
-  ],
+  "befunde": [],
   "fehler": [],
-  "fassung_sha256": "85cdef0e187dc17b7dd20b38a930dc73accbc1cd5bafa6357e2e36540b3ba8f1",
-  "text_sha256": "61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59",
-  "fachpruefung": "geprüft (cloudflare:@cf/openai/gpt-oss-120b); 1 Befund(e) ohne belegbaren Textanker verworfen"
+  "fassung_sha256": "8e02963d13e1b95254635c94604c1e3b60bea8ec2c8b80b806aeea3fb4b1f98e",
+  "text_sha256": "a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404",
+  "fachpruefung": "Fehler: groq/openai/gpt-oss-120b: keine verwertbare Antwort; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429"
 }

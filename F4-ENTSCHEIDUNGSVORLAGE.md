@@ -8,8 +8,8 @@ Dieses Dokument schreibt nichts in den Ledger und erzeugt keine Entscheidung.
 
 **Keine Prüfsummen im Dokument.** Maßgeblich ist, welche Befunde offen sind und ob die beanstandeten Werte heute noch im Text stehen; die Fassungsbindung führt der Ledger (`geprueft_fassung`). So altert die Vorlage nicht an fremden Commits.
 
-**237 offene Live-Befunde auf 64 Artikeln.** Für **93** gibt es frühere Entscheidungen zu diesem Befund;
-die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **144** Befunde haben keine frühere aktive Entscheidung.
+**238 offene Live-Befunde auf 65 Artikeln.** Für **93** gibt es frühere Entscheidungen zu diesem Befund;
+die heutige Fassung ist erneut zu prüfen – ein Rückfall ist möglich. **145** Befunde haben keine frühere aktive Entscheidung.
 
 Erzeugt von `scripts/f4_entscheidungsvorlage.py` aus `data/faktenfrische_befunde_state.json`,
 `data/faktenfrische_entscheidungen.yaml`, dem Scorecard-Siegel und den heutigen Artikeln.
@@ -90,6 +90,7 @@ Regel: F4 ist per SSOT **menschlich** – die Maschine schließt hier nichts.
 - `6f57e818d57c755f729f` · `2026-10-05-bueroausstattung-steuerlich-clever-absetzen-so-vermeidest` · Keine Quelle für die Home‑Office‑Tagespauschale von 6 € (max. 1.260 €) angegeben
 - `c92de62eaad3f27928c1` · `2026-10-05-erster-eigener-haushalt-fixkosten-richtig-ordnen` · Der Gesetzgeber begrenzt die erste Bindung auf höchstens zwei Jahre. Danach kannst du mit einem Monat Vorlauf aussteigen.
 - `25d6b9a720f981e8e9df` · `2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit` · Bei der Bewertung flexibler Kosten sollte die moderate Preisentwicklung bei Nahrungsmitteln (+0,4 %) den stark steigenden Energiekosten gegenübergestellt werden, um Sparpotenziale zu priorisieren.
+- `a5d105b57e5550fa6b49` · `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust` · Eine einzelne Stellplatzbuchung ist nicht automatisch eine Pauschalreise. Ob Mietrecht, ein anderer Vertrag oder Pauschalreiserecht relevant ist, hängt von den konkret gebuchten Leistungen und dem Vertrag ab.
 - `0862d76bfb5a19057926` · `2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet` · Meist nichts. Der neue Anbieter übernimmt die Portierung.
 - `5840903607078278ac92` · `2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet` · Die anfängliche Bindung darf bei Internetverträgen nicht länger als 24 Monate sein ([§ 56 TKG])
 - `c8e272981ba0d2c4f537` · `2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet` · Ein Tarif mit höchstens zwölf Monaten Laufzeit muss dir ebenfalls angeboten werden ([§ 56 Absatz 1 TKG])
@@ -1822,6 +1823,22 @@ Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
 
 - Heute in Zeile 107: 2,8 % – **ohne** Kennzeichnung
 
+## `2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust`
+
+- Offene Live-Befunde: **1**
+
+| Befund | Typ | Frühere Entscheidung | Betroffene Werte heute | Befund |
+|---|---|---|---|---|
+| `a5d105b57e5550fa6b49` | luecke | **neu** | kein Wert genannt (Aussage/Präzision) | Eine einzelne Stellplatzbuchung ist nicht automatisch eine Pauschalreise. Ob Mietrecht, ein anderer Vertrag oder Paus… |
+
+### `a5d105b57e5550fa6b49`
+
+**Befund:** Eine einzelne Stellplatzbuchung ist nicht automatisch eine Pauschalreise. Ob Mietrecht, ein anderer Vertrag oder Pauschalreiserecht relevant ist, hängt von den konkret gebuchten Leistungen und dem Vertrag ab.
+
+**Frühere Entscheidung:** keine – dieser Befund ist neu.
+
+Kein Zahlenwert – die Beanstandung betrifft Aussage/Präzision.
+
 ## `2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet`
 
 - Offene Live-Befunde: **4**
@@ -3109,6 +3126,7 @@ python3 scripts/faktenfrische_befund_ledger.py --entscheiden c92de62eaad3f27928c
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 25d6b9a720f981e8e9df --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 3693b612533c24dcd1ea --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c877eeff8842942c0071 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
+python3 scripts/faktenfrische_befund_ledger.py --entscheiden a5d105b57e5550fa6b49 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 0862d76bfb5a19057926 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 5840903607078278ac92 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden c8e272981ba0d2c4f537 --von "<Name>" --begruendung "<was am heutigen Text geprüft wurde>"

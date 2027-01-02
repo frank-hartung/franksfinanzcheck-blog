@@ -1,11 +1,11 @@
 # Faktenfrische: Kostenloses Girokonto: Ein Konto ohne Gebühren finden
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-02 11:44 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/index.md`
 - **Themenwelt:** konto-karten
-- **Fälligkeit:** 45 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
+- **Fälligkeit:** 46 Tage seit letzter Prüfung (Intervall 45 Tage, YMYL) (Klasse: YMYL)
 - **GEO-Reife:** 6/6 (100 %)
 - **Suchbegriffe:** Kostenloses Girokonto, Girokonto ohne Gebühren, C24 Bank, Girokonto Vergleich, Kontoführungsgebühren, Bank wechseln, Girokonto kostenlos, Girokonto, Kreditkarte, Zinsen, Tagesgeld, Gebühren
 - **Kanäle:** rss:Deutsche Bundesbank – Pressenotizen, web:bundesbank.de
@@ -31,7 +31,7 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: Fehler: groq/openai/gpt-oss-120b: HTTP 413; cloudflare/@cf/openai/gpt-oss-120b: TimeoutError
+Status: Fehler: groq/openai/gpt-oss-120b: HTTP 429; cloudflare/@cf/openai/gpt-oss-120b: HTTP 429
 
 _Keine Befunde gemeldet; Prüfstatus siehe oben._
 

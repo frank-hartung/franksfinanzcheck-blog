@@ -190,11 +190,11 @@
    "zuletzt": "2026-12-10"
   },
   "ba39aa4b49607fc9bec3": {
-   "fassung": "61b48d0b3196cf17c2cf648bda5b245d8be689158289680041a8dbc2eb319b59",
+   "fassung": "a25fc1c7f9ce3bc06df752159ab65842de0133aed8a5cec91870bb2371645404",
    "grund": "Korrektur verworfen: alt kommt 2× vor (verlangt: genau 1×)",
    "slug": "2026-11-27-notgroschen-anlegen-wo-dein-geld-sicher-parkt-zinsen",
    "versuche": 1,
-   "zuletzt": "2026-12-28"
+   "zuletzt": "2027-01-02"
   },
   "bb765d45c8f48615cb96": {
    "fassung": "f3953342dffbdd126506dc75ee8c534de8b2de9ba22c533d5e34d6b2fde48ae5",
@@ -254,15 +254,15 @@
   }
  },
  "letzter_lauf": {
-  "am": "2027-01-01",
-  "artikel_geaendert": 2,
-  "erledigt": 20,
-  "geprueft": 794,
-  "korrigiert": 3,
-  "offen": 766,
-  "offen_nachher": 818,
-  "offen_vorher": 822,
-  "unklar": 5
+  "am": "2027-01-02",
+  "artikel_geaendert": 0,
+  "erledigt": 5,
+  "geprueft": 797,
+  "korrigiert": 0,
+  "offen": 791,
+  "offen_nachher": 820,
+  "offen_vorher": 825,
+  "unklar": 1
  },
  "schema": 1
 }

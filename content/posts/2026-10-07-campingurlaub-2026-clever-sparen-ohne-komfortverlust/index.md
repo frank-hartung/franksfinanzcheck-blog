@@ -46,7 +46,7 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/urlaub-buchen/onlinereisebueros-so-vermeiden-sie-probleme-bei-der-urlaubsbuchung-11306"
     herausgeber: "Verbraucherzentrale"
     datum: "2026-07-23"
-faktencheck: 2026-12-04
+faktencheck: 2027-01-02
 kurzantwort: "Ein gutes Campingbudget erfasst mehr als den Stellplatz. Plane Anfahrt, mögliche Zusatzgebühren, Ausrüstung, Essen und einen Puffer getrennt. Vergleiche den Gesamtpreis mit deinen Bedürfnissen, nicht nur den Preis pro Nacht."
 ---
 

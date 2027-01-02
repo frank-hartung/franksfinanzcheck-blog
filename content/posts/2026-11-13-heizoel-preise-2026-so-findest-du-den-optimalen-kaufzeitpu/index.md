@@ -39,7 +39,7 @@ cover:
     verfahren: "generate_covers.py (Pillow, deterministisch)"
     sha256: 7e1a87f8a1fedef8b830ab04d26fc928271da81b5c48b75a1e8668528f034853
     geprueft_am: 2026-12-28
-faktencheck: 2026-12-03
+faktencheck: 2027-01-02
 quellen:
   - id: "Q1"
     titel: "Heizöl-Preisvergleich: Test von 2024 (keine aktuelle Preisprognose)"

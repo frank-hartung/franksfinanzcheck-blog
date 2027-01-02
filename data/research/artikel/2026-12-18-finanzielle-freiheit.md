@@ -1,6 +1,6 @@
 # Faktenfrische: Notgroschen aufbauen schritt für schritt: Sparplan
 
-> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-01 13:09 UTC.
+> Automatisch erzeugt von `scripts/faktenfrische.py` am 2027-01-02 11:44 UTC.
 > Agent-Reach-Kanäle, nur lesend. Fundstellen sind Signale, keine Freigabe.
 
 - **Artikel:** `content/posts/2026-12-18-finanzielle-freiheit/index.md`
@@ -27,10 +27,11 @@
 
 ## Fachliche Befunde (KI-Fachprüfung)
 
-Status: geprüft (cloudflare:@cf/openai/gpt-oss-120b); 2 Befund(e) ohne belegbaren Textanker verworfen
+Status: geprüft (groq:openai/gpt-oss-120b)
 
-- **luecke** – Keine Quelle belegt die Behauptung, dass Automatisierung der wichtigste Hebel für langfristigen Erfolg beim Notgroschenaufbau ist. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
-- **luecke** – Keine Quelle belegt die Aussage, dass ein Tagesgeldkonto der beste Ort zum Parken des Notgroschens ist. (Beleg: <https://www.bundesbank.de/de/presse/pressenotizen>)
+- **luecke** – Im Jahr 2026 könnten viele Banken wieder attraktive Konditionen für Parkgeld anbieten; das ist eine Prognose und nicht gesichert, aktuelle Tagesgeldzinsen werden nicht angegeben; das ist ein Modellwert.
+- **praezision** – Ein Tagesgeldkonto ist der beste Ort; das ist ein Modellwert.
+- **luecke** – Im Jahr 2026 ist die Inflation weiterhin ein Thema; das ist ein Beispiel.
 
 ## Offene GEO-Punkte
 
