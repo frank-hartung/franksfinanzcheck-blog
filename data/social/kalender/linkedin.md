@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – LinkedIn
 
-> Automatisch aktualisiert: 01.01.2027 22:44 (Europe/Berlin)  
+> Automatisch aktualisiert: 02.01.2027 13:24 (Europe/Berlin)  
 > Profil: https://www.linkedin.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `linkedin.ics`
 
@@ -13,17 +13,17 @@
 ## Kommende Beiträge
 
 ### Mo, 04. Januar 2027
-- **07:45** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
-### Di, 05. Januar 2027
 - **07:45** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
+### Di, 05. Januar 2027
+- **07:45** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
 ### Mi, 06. Januar 2027
-- **07:45** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
-### Do, 07. Januar 2027
 - **07:45** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
+### Do, 07. Januar 2027
+- **07:45** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
 ### Fr, 08. Januar 2027
 - **07:45** ⏳ Geld abheben im Ausland: Wo die Gebühren wirklich entstehen — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/

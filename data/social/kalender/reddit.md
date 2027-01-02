@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Reddit
 
-> Automatisch aktualisiert: 01.01.2027 22:44 (Europe/Berlin)  
+> Automatisch aktualisiert: 02.01.2027 13:24 (Europe/Berlin)  
 > Profil: https://www.reddit.com/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `reddit.ics`
 
@@ -12,7 +12,9 @@
 
 ## Kommende Beiträge
 
-_Aktuell nichts eingeplant – der Autopilot füllt den Plan beim nächsten Lauf._
+### Sa, 02. Januar 2027
+- **14:15** ⏳ Preisgarantie Gas: So sicherst du günstige Tarife — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/
 
 ## Zuletzt veröffentlicht
 

@@ -5,4 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FranksFinanzcheck – Reddit
 X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:reddit:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-t
+ arife-fuer-2026:nutzen:2027-01-02@franksfinanzcheck.de
+DTSTAMP:20270102T122412Z
+DTSTART:20270102T131500Z
+DTEND:20270102T133000Z
+SUMMARY:Reddit: Preisgarantie Gas: So sicherst du günstige Tarife (nut
+ zen)
+DESCRIPTION:Status: geplant\nWinkel: nutzen\nKanal: Reddit\nArtikel: h
+ ttps://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so-sic
+ herst-du-dir-guenstige-tarife-fuer-2026/
+URL:https://franksfinanzcheck.de/posts/2026-08-12-preisgarantie-gas-so
+ -sicherst-du-dir-guenstige-tarife-fuer-2026/
+STATUS:TENTATIVE
+END:VEVENT
 END:VCALENDAR

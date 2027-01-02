@@ -1,6 +1,6 @@
 # 🗓️ Veröffentlichungskalender – Threads
 
-> Automatisch aktualisiert: 01.01.2027 22:44 (Europe/Berlin)  
+> Automatisch aktualisiert: 02.01.2027 13:24 (Europe/Berlin)  
 > Profil: https://www.threads.net/  
 > Zum Abonnieren im Handy/Outlook/Google-Kalender: `threads.ics`
 
@@ -13,13 +13,13 @@
 ## Kommende Beiträge
 
 ### Sa, 02. Januar 2027
-- **09:15** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
-- **16:15** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
+- **16:15** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
+- **20:30** ⏳ Sicher heizen: Welche Kosten sind geschützt — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/
 ### So, 03. Januar 2027
-- **09:15** ⏳ Handy-Kosten senken: So entlarvst du teure Tarif-Fallen — _nutzen_ · Launch  
-  https://franksfinanzcheck.de/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/
+- **09:15** ⏳ DSL-Wechselbonus sichern: So sparst du beim Internetvertrag — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/
 - **16:15** ⏳ Heizperiode Beginn 2026: Warum der Gas-Check im Oktober — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/
 ### Mo, 04. Januar 2027
@@ -82,6 +82,11 @@
   https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/
 - **16:15** ⏳ Tagesgeld vergleichen: Was bleibt nach dem Aktionszins? — _nutzen_ · Launch  
   https://franksfinanzcheck.de/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/
+### Sa, 16. Januar 2027
+- **09:15** ⏳ Alltagsfehler vermeiden: 5 Frugalismus-Tipps im Überblick — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-so-vermeidest-du-teure-alltagsfehler/
+- **16:15** ⏳ Heizungs-Check vor dem Frost: Probelauf, Thermostate, Druck — _nutzen_ · Launch  
+  https://franksfinanzcheck.de/posts/2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer/
 
 ## Zuletzt veröffentlicht
 
