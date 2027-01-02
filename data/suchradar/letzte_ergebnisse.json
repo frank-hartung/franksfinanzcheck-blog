@@ -1,25 +1,25 @@
 {
- "zeitstempel": "2027-01-01T16:04:31.599108+02:00",
+ "zeitstempel": "2027-01-02T14:45:43.123008+02:00",
  "eigene_domaene": "franksfinanzcheck.de",
  "anfragen_geplant": 25,
  "zaehlung": {
-  "ok": 20,
+  "ok": 19,
   "cache": 0,
-  "fehler": 5,
+  "fehler": 6,
   "uebersprungen": 0
  },
- "treffer_gesamt": 153,
+ "treffer_gesamt": 143,
  "treffer_organisch": 0,
  "datenqualitaet": {
-  "anfragen_erfolgreich": 20,
+  "anfragen_erfolgreich": 19,
   "anfragen_organisch": 0,
-  "anfragen_rueckfall": 20,
-  "treffer_gesamt": 153,
+  "anfragen_rueckfall": 19,
+  "treffer_gesamt": 143,
   "treffer_organisch": 0,
-  "treffer_rueckfall": 153,
+  "treffer_rueckfall": 143,
   "rueckfall_anteil": 1.0,
   "anbieter": {
-   "wikipedia": 20
+   "wikipedia": 19
   },
   "aussagekraft": "keine"
  },
@@ -31,6 +31,10 @@
   {
    "anfrage": "Gaskosten senken",
    "fehler": "Kein Anbieter lieferte Treffer für 'Gaskosten senken': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
+  },
+  {
+   "anfrage": "Konto wechseln",
+   "fehler": "Kein Anbieter lieferte Treffer für 'Konto wechseln': searxng: SearXNG: keine Instanz lieferte Treffer – https://priv.au: keine Treffer | https://paulgo.io: keine Treffer | https://opnxng.com: keine Treffer | https://baresearch.org: keine Treffer | duckduckgo: DuckDuckGo: keine Treffer (Blockade oder  Markup-Änderung?) | duckduckgo_lite: DuckDuckGo Lite: keine Treffer (Blockade oder  Markup-Änderung?) | mojeek: Mojeek: robots.txt verbietet /search | wikipedia: keine Treffer"
   },
   {
    "anfrage": "Kontoführungsgebühren zurückfordern",
@@ -87,27 +91,7 @@
    "sichtbar": false
   },
   {
-   "anfrage": "Konto eröffnen",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
    "anfrage": "Konto ohne Schufa",
-   "eigener_rang": 0,
-   "vorher": 0,
-   "delta": 0,
-   "titel": "",
-   "url": "",
-   "quelle": "wikipedia",
-   "sichtbar": false
-  },
-  {
-   "anfrage": "Konto wechseln",
    "eigener_rang": 0,
    "vorher": 0,
    "delta": 0,
@@ -207,6 +191,16 @@
    "sichtbar": false
   },
   {
+   "anfrage": "Kosten sparen",
+   "eigener_rang": 0,
+   "vorher": 0,
+   "delta": 0,
+   "titel": "",
+   "url": "",
+   "quelle": "wikipedia",
+   "sichtbar": false
+  },
+  {
    "anfrage": "Kündigungsfristen Strom",
    "eigener_rang": 0,
    "vorher": 0,
@@ -253,6 +247,6 @@
   "merkmale": {}
  },
  "quota": {
-  "wikipedia": 20
+  "wikipedia": 19
  }
 }
