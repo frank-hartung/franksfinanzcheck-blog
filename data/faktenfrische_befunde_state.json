@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2027-01-02T00:15:07Z",
+  "erzeugt": "2027-01-02T00:55:39Z",
   "stichtag": "2027-01-02",
   "offen": 823,
   "seiten": 139,
@@ -9168,7 +9168,7 @@
       "typ": "luecke",
       "text": "Annahme: Grundgebühr 30 €, Gerätegebühr 5 €, keine Anschlussgebühr. Monatliche Kosten = 30 € + 5 € = 35 €.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -9179,7 +9179,7 @@
       "typ": "luecke",
       "text": "Viele DSL‑Tarife binden für 24 Monate, danach erhöht sich die Grundgebühr. Kündigungsfristen liegen häufig bei drei Monaten zum Ende der Laufzeit.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -9190,7 +9190,7 @@
       "typ": "luecke",
       "text": "Ein reiner Anschluss kann einmalig zwischen 0 € und 50 € liegen, je nach Anbieter.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -9201,7 +9201,7 @@
       "typ": "luecke",
       "text": "Annahme: Alter Tarif 30 € / Monat, neuer Tarif 25 € / Monat, Wechselgebühr 20 €.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""
@@ -9212,7 +9212,7 @@
       "typ": "luecke",
       "text": "Für reines Surfen und E‑Mail reicht meist 16 Mbit/s.",
       "beleg": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html",
-      "alter_tage": 1,
+      "alter_tage": 0,
       "fassung_status": "aktuell",
       "entscheidbar": true,
       "nicht_entscheidbar_grund": ""

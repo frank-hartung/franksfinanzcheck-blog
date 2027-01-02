@@ -3065,11 +3065,11 @@ Seite: `2027-01-01-dsl-tarife-im-vergleich-welcher-ist-der-beste`
 
 | Befund-ID | Typ | Alter | Fassung | Beanstandung | Beleg |
 |---|---|---|---|---|---|
-| `21eadb749be59fca4e84` | luecke | 1 T | Text unverändert seit dem Befund | Annahme: Grundgebühr 30 €, Gerätegebühr 5 €, keine Anschlussgebühr. Monatliche Kosten = 30 € + 5 € = 35 €. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `3143dd27e42b3156d9cf` | luecke | 1 T | Text unverändert seit dem Befund | Viele DSL‑Tarife binden für 24 Monate, danach erhöht sich die Grundgebühr. Kündigungsfristen liegen häufig bei drei Monaten zum Ende der Laufzeit. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `a1e935cf7e690992742a` | luecke | 1 T | Text unverändert seit dem Befund | Ein reiner Anschluss kann einmalig zwischen 0 € und 50 € liegen, je nach Anbieter. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `d49c81c1da7384c727e8` | luecke | 1 T | Text unverändert seit dem Befund | Annahme: Alter Tarif 30 € / Monat, neuer Tarif 25 € / Monat, Wechselgebühr 20 €. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
-| `edcd15b5a3262c28ca69` | luecke | 1 T | Text unverändert seit dem Befund | Für reines Surfen und E‑Mail reicht meist 16 Mbit/s. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `21eadb749be59fca4e84` | luecke | 0 T | Text unverändert seit dem Befund | Annahme: Grundgebühr 30 €, Gerätegebühr 5 €, keine Anschlussgebühr. Monatliche Kosten = 30 € + 5 € = 35 €. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `3143dd27e42b3156d9cf` | luecke | 0 T | Text unverändert seit dem Befund | Viele DSL‑Tarife binden für 24 Monate, danach erhöht sich die Grundgebühr. Kündigungsfristen liegen häufig bei drei Monaten zum Ende der Laufzeit. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `a1e935cf7e690992742a` | luecke | 0 T | Text unverändert seit dem Befund | Ein reiner Anschluss kann einmalig zwischen 0 € und 50 € liegen, je nach Anbieter. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `d49c81c1da7384c727e8` | luecke | 0 T | Text unverändert seit dem Befund | Annahme: Alter Tarif 30 € / Monat, neuer Tarif 25 € / Monat, Wechselgebühr 20 €. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
+| `edcd15b5a3262c28ca69` | luecke | 0 T | Text unverändert seit dem Befund | Für reines Surfen und E‑Mail reicht meist 16 Mbit/s. | [Quelle](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/start.html) |
 
 ```bash
 python3 scripts/faktenfrische_befund_ledger.py --entscheiden 21eadb749be59fca4e84 --von "<Name>" --begruendung "<was geprüft/geändert wurde>"
