@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01 12:02:02 UTC",
+ "generated_at": "2027-01-02 11:00:41 UTC",
  "exit_code": 0,
  "modus": "FIX",
- "checked_articles": 189,
- "checked_links": 435,
+ "checked_articles": 190,
+ "checked_links": 438,
  "healed_count": 0,
  "healed": [],
  "findings": [
@@ -32,7 +32,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 28,
+   "line": 32,
    "route": "strom",
    "slot": "top",
    "owner": "human",
@@ -43,7 +43,7 @@
   {
    "code": "IW4",
    "slug": "2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten",
-   "line": 203,
+   "line": 207,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -493,7 +493,40 @@
   },
   {
    "code": "IW2",
-   "slug": "2026-12-31-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
+   "slug": "2027-01-01-dsl-tarife-im-vergleich-welcher-ist-der-beste",
+   "line": 8,
+   "route": "allgemein",
+   "slot": "top",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "top-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2027-01-01-dsl-tarife-im-vergleich-welcher-ist-der-beste",
+   "line": 81,
+   "route": "allgemein",
+   "slot": "mid",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "mid-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2027-01-01-dsl-tarife-im-vergleich-welcher-ist-der-beste",
+   "line": 137,
+   "route": "allgemein",
+   "slot": "end",
+   "owner": "human",
+   "severity": "P3",
+   "blocking": false,
+   "problem": "end-CTA führt zu „CHECK24-Vergleichsportal“, das Artikelthema ist aber „DSL- & Internettarife“ (ohne Kontextbeweis an der CTA) – Anker nennt das Ziel, also ehrliches Cross-Selling (Prüfpunkt, keine Täuschung)"
+  },
+  {
+   "code": "IW2",
+   "slug": "2027-01-01-homeoffice-zu-zweit-reicht-deine-leitung-wirklich-aus",
    "line": 17,
    "route": "reisen",
    "slot": "top",
@@ -504,7 +537,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-31-waeschetrockner-kosten-im-vergleich",
+   "slug": "2027-01-01-waeschetrockner-kosten-im-vergleich",
    "line": 12,
    "route": "strom",
    "slot": "top",
@@ -515,8 +548,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-31-waeschetrockner-kosten-im-vergleich",
-   "line": 68,
+   "slug": "2027-01-01-waeschetrockner-kosten-im-vergleich",
+   "line": 66,
    "route": "strom",
    "slot": "mid",
    "owner": "human",
@@ -526,8 +559,8 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-31-waeschetrockner-kosten-im-vergleich",
-   "line": 148,
+   "slug": "2027-01-01-waeschetrockner-kosten-im-vergleich",
+   "line": 150,
    "route": "strom",
    "slot": "end",
    "owner": "human",
@@ -537,7 +570,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-31-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2027-01-01-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 12,
    "route": "strom",
    "slot": "top",
@@ -548,7 +581,7 @@
   },
   {
    "code": "IW4",
-   "slug": "2026-12-31-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
+   "slug": "2027-01-01-wasserkosten-senken-die-groessten-lecks-im-alltag-finden",
    "line": 70,
    "route": "strom",
    "slot": "mid",
