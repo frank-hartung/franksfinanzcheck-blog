@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:telegram:2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden:nu
  tzen:2027-01-02@franksfinanzcheck.de
-DTSTAMP:20270102T122412Z
+DTSTAMP:20270102T124212Z
 DTSTART:20270102T170000Z
 DTEND:20270102T171500Z
 SUMMARY:Telegram (Kanal): Geld abheben im Ausland: Wo die Gebühren wir
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige
  -tarife-fuer-2026:nutzen:2027-01-03@franksfinanzcheck.de
-DTSTAMP:20270102T122412Z
+DTSTAMP:20270102T124212Z
 DTSTART:20270103T060000Z
 DTEND:20270103T061500Z
 SUMMARY:Telegram (Kanal): Preisgarantie Gas: So sicherst du günstige T
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tari
  f-fallen:nutzen:2027-01-09@franksfinanzcheck.de
-DTSTAMP:20270102T122412Z
+DTSTAMP:20270102T124212Z
 DTSTART:20270109T060000Z
 DTEND:20270109T061500Z
 SUMMARY:Telegram (Kanal): Handy-Kosten senken: So entlarvst du teure T
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im
  -oktober:nutzen:2027-01-10@franksfinanzcheck.de
-DTSTAMP:20270102T122412Z
+DTSTAMP:20270102T124212Z
 DTSTART:20270110T060000Z
 DTEND:20270110T061500Z
 SUMMARY:Telegram (Kanal): Heizperiode Beginn 2026: Warum der Gas-Check
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:telegram:2026-08-10-dsl-wechselbonus-sichern:nutzen:2027-01-16@fra
  nksfinanzcheck.de
-DTSTAMP:20270102T122412Z
+DTSTAMP:20270102T124212Z
 DTSTART:20270116T060000Z
 DTEND:20270116T061500Z
 SUMMARY:Telegram (Kanal): DSL-Wechselbonus sichern: So sparst du beim 
