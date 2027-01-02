@@ -9,7 +9,7 @@
   },
   {
    "kriterium": "Abdeckungsbefund nicht älter als 14 Tage",
-   "messung": "Stand 2026-10-19 (67 Tage alt)",
+   "messung": "Stand 2026-10-19 (75 Tage alt)",
    "naechster_schritt": "Export einlesen (`--import`)",
    "status": "offen",
    "ziel": "laufend"
@@ -178,13 +178,13 @@
  ],
  "kandidaten": {
   "davon_dokumentiert": 258,
-  "davon_ohne_entscheidung": 89,
+  "davon_ohne_entscheidung": 88,
   "davon_taxonomie": 25,
-  "gesamt": 347,
+  "gesamt": 346,
   "nach_herkunft": {
    "dokumentiert": 258,
    "taxonomie": 25,
-   "top-seiten": 6,
+   "top-seiten": 5,
    "variante": 58
   },
   "ohne_entscheidung": [
@@ -193,7 +193,6 @@
    "/categories/ratgeber/",
    "/downloads/fixkosten-index-2026-q4.csv",
    "/downloads/fixkosten-index-2026-q4.pdf",
-   "/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/",
    "/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/#fazit-kostenlos-ist-gut--wenn-das-konto-auch-im-alltag-kostenlos-bleibt",
    "/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/#woran-du-ein-wirklich-kostenloses-girokonto-erkennst",
    "/posts/2026-08-17-privathaftpflicht-warum-sie-so-wichtig-ist-und-was-sie-kostet/",
@@ -316,7 +315,7 @@
   "delta_3_nicht_indexiert": 59,
   "delta_7_indexiert": -22,
   "delta_7_nicht_indexiert": 67,
-  "detail_alter_tage": 60,
+  "detail_alter_tage": 68,
   "detail_fehlend": [
    "Nicht gefunden (404).csv",
    "Gefunden – zurzeit nicht indexiert.csv",
@@ -328,7 +327,7 @@
   "detail_stand": "2026-10-26",
   "detail_urls": 4,
   "detail_vorhanden": 1,
-  "export_alter_tage": 67,
+  "export_alter_tage": 75,
   "gruende": {
    "crawled_not_indexed": 4,
    "discovered_not_indexed": 69,
@@ -396,7 +395,7 @@
    "delta_3_nicht_indexiert": 59,
    "delta_7_indexiert": -22,
    "delta_7_nicht_indexiert": 67,
-   "detail_alter_tage": 60,
+   "detail_alter_tage": 68,
    "detail_fehlend": [
     "Nicht gefunden (404).csv",
     "Gefunden – zurzeit nicht indexiert.csv",
@@ -408,7 +407,7 @@
    "detail_stand": "2026-10-26",
    "detail_urls": 4,
    "detail_vorhanden": 1,
-   "export_alter_tage": 67,
+   "export_alter_tage": 75,
    "gruende": {
     "crawled_not_indexed": 4,
     "discovered_not_indexed": 69,
@@ -476,13 +475,13 @@
   },
   {
    "aufwand": "S",
-   "beleg": "Stand 2026-10-19 · 67 Tage alt",
+   "beleg": "Stand 2026-10-19 · 75 Tage alt",
    "dringlichkeit": "P1",
    "id": "M10",
    "owner": "Mensch",
    "schritt": "Search Console → Indexierung → Seiten → Exportieren, dann `python3 scripts/gsc_abdeckung.py --import <verzeichnis> --audit --schreiben`.",
    "titel": "Neuen Abdeckungs-Export einlesen",
-   "wirkung": "Der Befund steht auf dem Stand von vor 67 Tagen. Zahlen, die älter als vier Wochen sind, taugen nicht als Entscheidungsgrundlage."
+   "wirkung": "Der Befund steht auf dem Stand von vor 75 Tagen. Zahlen, die älter als vier Wochen sind, taugen nicht als Entscheidungsgrundlage."
   },
   {
    "aufwand": "M",
@@ -561,193 +560,153 @@
   "seiten": [
    {
     "grund": "verlinkt",
-    "impressionen": 71,
-    "inlinks": 3,
-    "lastmod_tage": null,
-    "outlinks": 1,
-    "position": 7.77,
-    "score": 13.22,
-    "url": "/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/"
-   },
-   {
-    "grund": "verlinkt",
     "impressionen": 62,
-    "inlinks": 5,
+    "inlinks": 6,
     "lastmod_tage": null,
     "outlinks": 9,
-    "position": 8.85,
-    "score": 13.12,
+    "position": 9.0,
+    "score": 13.1,
     "url": "/posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 107,
+    "impressionen": 89,
     "inlinks": 4,
     "lastmod_tage": null,
     "outlinks": 7,
-    "position": 15.36,
-    "score": 12.46,
+    "position": 13.69,
+    "score": 12.63,
     "url": "/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 39,
-    "inlinks": 7,
-    "lastmod_tage": null,
-    "outlinks": 3,
-    "position": 19.03,
-    "score": 12.1,
-    "url": "/pillar/versicherungen/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 52,
+    "impressionen": 38,
     "inlinks": 3,
     "lastmod_tage": null,
     "outlinks": 8,
-    "position": 24.56,
-    "score": 11.54,
+    "position": 20.97,
+    "score": 11.9,
     "url": "/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 111,
+    "impressionen": 27,
+    "inlinks": 7,
+    "lastmod_tage": null,
+    "outlinks": 3,
+    "position": 12.74,
+    "score": 11.73,
+    "url": "/pillar/versicherungen/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 73,
     "inlinks": 12,
     "lastmod_tage": null,
     "outlinks": 3,
-    "position": 29.32,
-    "score": 11.07,
+    "position": 25.6,
+    "score": 11.44,
     "url": "/pillar/konto-karten/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 54,
-    "inlinks": 20,
+    "impressionen": 24,
+    "inlinks": 6,
     "lastmod_tage": null,
-    "outlinks": 2,
-    "position": 44.17,
-    "score": 11.0,
-    "url": "/pillar/internet-dsl/"
+    "outlinks": 8,
+    "position": 8.08,
+    "score": 11.19,
+    "url": "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 98,
+    "impressionen": 65,
     "inlinks": 5,
     "lastmod_tage": null,
     "outlinks": 9,
-    "position": 44.56,
+    "position": 44.68,
     "score": 11.0,
     "url": "/posts/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 65,
+    "impressionen": 46,
     "inlinks": 2,
     "lastmod_tage": null,
     "outlinks": 8,
-    "position": 37.97,
+    "position": 34.74,
     "score": 11.0,
     "url": "/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 19,
-    "inlinks": 6,
+    "impressionen": 23,
+    "inlinks": 3,
     "lastmod_tage": null,
-    "outlinks": 8,
-    "position": 9.21,
-    "score": 9.41,
-    "url": "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/"
+    "outlinks": 1,
+    "position": 8.3,
+    "score": 10.84,
+    "url": "/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 18,
-    "inlinks": 38,
-    "lastmod_tage": null,
-    "outlinks": 5,
-    "position": 21.61,
-    "score": 7.84,
-    "url": "/pillar/strom-sparen/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 12,
+    "impressionen": 21,
     "inlinks": 6,
     "lastmod_tage": null,
     "outlinks": 8,
-    "position": 8.08,
-    "score": 7.19,
+    "position": 9.29,
+    "score": 10.07,
     "url": "/posts/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 12,
+    "impressionen": 24,
+    "inlinks": 38,
+    "lastmod_tage": null,
+    "outlinks": 5,
+    "position": 21.17,
+    "score": 9.88,
+    "url": "/pillar/strom-sparen/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 22,
     "inlinks": 2,
     "lastmod_tage": null,
     "outlinks": 4,
-    "position": 16.25,
-    "score": 6.38,
+    "position": 15.59,
+    "score": 9.77,
     "url": "/posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 16,
-    "inlinks": 13,
+    "impressionen": 25,
+    "inlinks": 20,
     "lastmod_tage": null,
-    "outlinks": 7,
-    "position": 54.69,
-    "score": 6.33,
-    "url": "/posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/"
+    "outlinks": 2,
+    "position": 35.36,
+    "score": 9.33,
+    "url": "/pillar/internet-dsl/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 16,
-    "inlinks": 8,
-    "lastmod_tage": null,
-    "outlinks": 10,
-    "position": 47.81,
-    "score": 6.33,
-    "url": "/posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 14,
-    "inlinks": 4,
-    "lastmod_tage": null,
-    "outlinks": 5,
-    "position": 68.93,
-    "score": 5.67,
-    "url": "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 10,
-    "inlinks": 29,
-    "lastmod_tage": null,
-    "outlinks": 7,
-    "position": 17.4,
-    "score": 5.59,
-    "url": "/posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 6,
+    "impressionen": 8,
     "inlinks": 2,
     "lastmod_tage": null,
     "outlinks": 9,
-    "position": 5.67,
-    "score": 5.43,
+    "position": 7.0,
+    "score": 5.97,
     "url": "/posts/2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 7,
-    "inlinks": 3,
+    "impressionen": 14,
+    "inlinks": 8,
     "lastmod_tage": null,
-    "outlinks": 9,
-    "position": 9.57,
-    "score": 5.38,
-    "url": "/posts/2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte/"
+    "outlinks": 10,
+    "position": 36.57,
+    "score": 5.67,
+    "url": "/posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/"
    },
    {
     "grund": "verlinkt",
@@ -755,9 +714,59 @@
     "inlinks": 20,
     "lastmod_tage": null,
     "outlinks": 2,
-    "position": 7.83,
-    "score": 5.22,
+    "position": 6.33,
+    "score": 5.37,
     "url": "/pillar/frugalismus/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 5,
+    "inlinks": 4,
+    "lastmod_tage": null,
+    "outlinks": 9,
+    "position": 4.4,
+    "score": 5.23,
+    "url": "/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 7,
+    "inlinks": 29,
+    "lastmod_tage": null,
+    "outlinks": 7,
+    "position": 11.43,
+    "score": 5.19,
+    "url": "/posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 6,
+    "inlinks": 9,
+    "lastmod_tage": null,
+    "outlinks": 9,
+    "position": 9.17,
+    "score": 5.08,
+    "url": "/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 6,
+    "inlinks": 3,
+    "lastmod_tage": null,
+    "outlinks": 9,
+    "position": 9.33,
+    "score": 5.07,
+    "url": "/posts/2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 5,
+    "inlinks": 9,
+    "lastmod_tage": null,
+    "outlinks": 9,
+    "position": 7.0,
+    "score": 4.97,
+    "url": "/posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/"
    },
    {
     "grund": "verlinkt",
@@ -765,59 +774,19 @@
     "inlinks": 5,
     "lastmod_tage": null,
     "outlinks": 6,
-    "position": 6.0,
-    "score": 5.07,
+    "position": 7.2,
+    "score": 4.95,
     "url": "/posts/2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 4,
-    "inlinks": 4,
-    "lastmod_tage": null,
-    "outlinks": 9,
-    "position": 3.5,
-    "score": 4.98,
-    "url": "/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 4,
-    "inlinks": 5,
-    "lastmod_tage": null,
-    "outlinks": 10,
-    "position": 6.0,
-    "score": 4.73,
-    "url": "/posts/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen/"
-   },
-   {
-    "grund": "verlinkt",
     "impressionen": 3,
-    "inlinks": 6,
+    "inlinks": 7,
     "lastmod_tage": null,
-    "outlinks": 10,
-    "position": 3.0,
-    "score": 4.7,
-    "url": "/posts/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 4,
-    "inlinks": 9,
-    "lastmod_tage": null,
-    "outlinks": 9,
-    "position": 6.75,
-    "score": 4.66,
-    "url": "/posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 4,
-    "inlinks": 2,
-    "lastmod_tage": null,
-    "outlinks": 6,
-    "position": 7.25,
-    "score": 4.61,
-    "url": "/posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/"
+    "outlinks": 8,
+    "position": 3.67,
+    "score": 4.63,
+    "url": "/posts/2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom/"
    },
    {
     "grund": "verlinkt",
@@ -832,12 +801,42 @@
    {
     "grund": "verlinkt",
     "impressionen": 3,
-    "inlinks": 7,
+    "inlinks": 5,
     "lastmod_tage": null,
-    "outlinks": 7,
+    "outlinks": 11,
+    "position": 5.33,
+    "score": 4.47,
+    "url": "/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 3,
+    "inlinks": 3,
+    "lastmod_tage": null,
+    "outlinks": 9,
     "position": 7.0,
     "score": 4.3,
-    "url": "/posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/"
+    "url": "/posts/2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 3,
+    "inlinks": 6,
+    "lastmod_tage": null,
+    "outlinks": 10,
+    "position": 7.33,
+    "score": 4.27,
+    "url": "/posts/2026-08-10-dsl-wechselbonus-sichern/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 3,
+    "inlinks": 2,
+    "lastmod_tage": null,
+    "outlinks": 8,
+    "position": 7.67,
+    "score": 4.23,
+    "url": "/posts/2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet/"
    },
    {
     "grund": "verlinkt",
@@ -851,23 +850,23 @@
    },
    {
     "grund": "verlinkt",
-    "impressionen": 4,
-    "inlinks": 6,
+    "impressionen": 3,
+    "inlinks": 2,
     "lastmod_tage": null,
-    "outlinks": 9,
-    "position": 11.5,
-    "score": 4.18,
-    "url": "/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/"
+    "outlinks": 6,
+    "position": 8.33,
+    "score": 4.17,
+    "url": "/posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/"
    },
    {
     "grund": "verlinkt",
     "impressionen": 2,
-    "inlinks": 7,
+    "inlinks": 3,
     "lastmod_tage": null,
     "outlinks": 8,
-    "position": 5.0,
-    "score": 4.17,
-    "url": "/posts/2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom/"
+    "position": 5.5,
+    "score": 4.12,
+    "url": "/posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/"
    },
    {
     "grund": "verlinkt",
@@ -881,26 +880,6 @@
    },
    {
     "grund": "verlinkt",
-    "impressionen": 10,
-    "inlinks": 7,
-    "lastmod_tage": null,
-    "outlinks": 0,
-    "position": 13.2,
-    "score": 4.01,
-    "url": "/impressum/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 2,
-    "inlinks": 6,
-    "lastmod_tage": null,
-    "outlinks": 10,
-    "position": 7.0,
-    "score": 3.97,
-    "url": "/posts/2026-08-10-dsl-wechselbonus-sichern/"
-   },
-   {
-    "grund": "verlinkt",
     "impressionen": 1,
     "inlinks": 5,
     "lastmod_tage": null,
@@ -911,13 +890,13 @@
    },
    {
     "grund": "verlinkt",
-    "impressionen": 2,
-    "inlinks": 3,
+    "impressionen": 1,
+    "inlinks": 7,
     "lastmod_tage": null,
-    "outlinks": 9,
-    "position": 8.0,
-    "score": 3.87,
-    "url": "/posts/2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen/"
+    "outlinks": 7,
+    "position": 4.0,
+    "score": 3.93,
+    "url": "/posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/"
    },
    {
     "grund": "verlinkt",
@@ -925,19 +904,19 @@
     "inlinks": 4,
     "lastmod_tage": null,
     "outlinks": 8,
-    "position": 19.2,
-    "score": 3.75,
+    "position": 17.8,
+    "score": 3.89,
     "url": "/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/"
    },
    {
     "grund": "verlinkt",
-    "impressionen": 2,
-    "inlinks": 2,
+    "impressionen": 1,
+    "inlinks": 6,
     "lastmod_tage": null,
-    "outlinks": 8,
-    "position": 9.5,
-    "score": 3.72,
-    "url": "/posts/2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet/"
+    "outlinks": 10,
+    "position": 5.0,
+    "score": 3.83,
+    "url": "/posts/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden/"
    },
    {
     "grund": "verlinkt",
@@ -952,12 +931,22 @@
    {
     "grund": "verlinkt",
     "impressionen": 8,
-    "inlinks": 8,
+    "inlinks": 13,
     "lastmod_tage": null,
-    "outlinks": 9,
-    "position": 58.62,
+    "outlinks": 7,
+    "position": 54.5,
     "score": 3.67,
-    "url": "/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/"
+    "url": "/posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 8,
+    "inlinks": 4,
+    "lastmod_tage": null,
+    "outlinks": 5,
+    "position": 57.5,
+    "score": 3.67,
+    "url": "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/"
    },
    {
     "grund": "verlinkt",
@@ -1011,13 +1000,13 @@
    },
    {
     "grund": "verlinkt",
-    "impressionen": 5,
+    "impressionen": 1,
     "inlinks": 5,
     "lastmod_tage": null,
-    "outlinks": 11,
-    "position": 20.8,
-    "score": 3.59,
-    "url": "/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/"
+    "outlinks": 7,
+    "position": 7.0,
+    "score": 3.63,
+    "url": "/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/"
    },
    {
     "grund": "verlinkt",
@@ -1031,23 +1020,33 @@
    },
    {
     "grund": "verlinkt",
-    "impressionen": 2,
-    "inlinks": 10,
+    "impressionen": 1,
+    "inlinks": 3,
+    "lastmod_tage": null,
+    "outlinks": 11,
+    "position": 8.0,
+    "score": 3.53,
+    "url": "/posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 3,
+    "inlinks": 6,
     "lastmod_tage": null,
     "outlinks": 9,
-    "position": 12.5,
-    "score": 3.42,
-    "url": "/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/"
+    "position": 15.0,
+    "score": 3.5,
+    "url": "/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/"
    },
    {
     "grund": "verlinkt",
     "impressionen": 1,
-    "inlinks": 19,
+    "inlinks": 2,
     "lastmod_tage": null,
     "outlinks": 9,
-    "position": 10.0,
-    "score": 3.33,
-    "url": "/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/"
+    "position": 9.0,
+    "score": 3.43,
+    "url": "/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/"
    },
    {
     "grund": "verlinkt",
@@ -1062,12 +1061,12 @@
    {
     "grund": "verlinkt",
     "impressionen": 1,
-    "inlinks": 3,
+    "inlinks": 14,
     "lastmod_tage": null,
-    "outlinks": 8,
+    "outlinks": 4,
     "position": 10.0,
     "score": 3.33,
-    "url": "/posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/"
+    "url": "/posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/"
    },
    {
     "grund": "verlinkt",
@@ -1078,6 +1077,26 @@
     "position": 11.0,
     "score": 3.23,
     "url": "/posts/2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 1,
+    "inlinks": 4,
+    "lastmod_tage": null,
+    "outlinks": 8,
+    "position": 11.0,
+    "score": 3.23,
+    "url": "/posts/2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 6,
+    "inlinks": 3,
+    "lastmod_tage": null,
+    "outlinks": 12,
+    "position": 8.33,
+    "score": 3.17,
+    "url": "/ueber/"
    },
    {
     "grund": "verlinkt",
@@ -1100,6 +1119,16 @@
     "url": "/werkzeuge/kuendigungsfristen-kalender/"
    },
    {
+    "grund": "kein redaktioneller Inlink",
+    "impressionen": 4,
+    "inlinks": 0,
+    "lastmod_tage": null,
+    "outlinks": 0,
+    "position": 4.5,
+    "score": 2.88,
+    "url": "/"
+   },
+   {
     "grund": "verlinkt",
     "impressionen": 1,
     "inlinks": 7,
@@ -1108,6 +1137,16 @@
     "position": 15.0,
     "score": 2.83,
     "url": "/posts/2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto/"
+   },
+   {
+    "grund": "nur ein Inlink",
+    "impressionen": 3,
+    "inlinks": 1,
+    "lastmod_tage": null,
+    "outlinks": 4,
+    "position": 2.33,
+    "score": 2.77,
+    "url": "/presse/"
    },
    {
     "grund": "verlinkt",
@@ -1120,14 +1159,14 @@
     "url": "/posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps/"
    },
    {
-    "grund": "kein redaktioneller Inlink",
-    "impressionen": 3,
-    "inlinks": 0,
+    "grund": "verlinkt",
+    "impressionen": 7,
+    "inlinks": 2,
     "lastmod_tage": null,
-    "outlinks": 0,
-    "position": 3.0,
-    "score": 2.7,
-    "url": "/"
+    "outlinks": 4,
+    "position": 16.57,
+    "score": 2.68,
+    "url": "/so-entstehen-unsere-vergleiche/"
    },
    {
     "grund": "verlinkt",
@@ -1140,24 +1179,24 @@
     "url": "/posts/2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem/"
    },
    {
-    "grund": "nur ein Inlink",
-    "impressionen": 2,
-    "inlinks": 1,
+    "grund": "verlinkt",
+    "impressionen": 1,
+    "inlinks": 2,
     "lastmod_tage": null,
-    "outlinks": 4,
-    "position": 1.0,
-    "score": 2.57,
-    "url": "/presse/"
+    "outlinks": 2,
+    "position": 8.0,
+    "score": 2.53,
+    "url": "/posts/"
    },
    {
     "grund": "verlinkt",
     "impressionen": 1,
-    "inlinks": 3,
+    "inlinks": 10,
     "lastmod_tage": null,
-    "outlinks": 12,
-    "position": 1.0,
-    "score": 2.23,
-    "url": "/ueber/"
+    "outlinks": 9,
+    "position": 19.0,
+    "score": 2.43,
+    "url": "/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/"
    },
    {
     "grund": "verlinkt",
@@ -1171,23 +1210,43 @@
    },
    {
     "grund": "verlinkt",
-    "impressionen": 6,
-    "inlinks": 2,
+    "impressionen": 3,
+    "inlinks": 7,
     "lastmod_tage": null,
-    "outlinks": 4,
-    "position": 19.17,
-    "score": 2.08,
-    "url": "/so-entstehen-unsere-vergleiche/"
+    "outlinks": 0,
+    "position": 9.67,
+    "score": 2.03,
+    "url": "/impressum/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 1,
+    "inlinks": 5,
+    "lastmod_tage": null,
+    "outlinks": 5,
+    "position": 3.0,
+    "score": 2.03,
+    "url": "/transparenz/"
    },
    {
     "grund": "verlinkt",
     "impressionen": 2,
-    "inlinks": 3,
+    "inlinks": 6,
     "lastmod_tage": null,
-    "outlinks": 11,
-    "position": 26.5,
+    "outlinks": 3,
+    "position": 6.5,
     "score": 2.02,
-    "url": "/posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/"
+    "url": "/datenschutz/"
+   },
+   {
+    "grund": "nur ein Inlink",
+    "impressionen": 2,
+    "inlinks": 1,
+    "lastmod_tage": null,
+    "outlinks": 2,
+    "position": 6.5,
+    "score": 2.02,
+    "url": "/studien/"
    },
    {
     "grund": "verlinkt",
@@ -1198,16 +1257,6 @@
     "position": 26.0,
     "score": 1.73,
     "url": "/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/"
-   },
-   {
-    "grund": "nur ein Inlink",
-    "impressionen": 1,
-    "inlinks": 1,
-    "lastmod_tage": null,
-    "outlinks": 2,
-    "position": 6.0,
-    "score": 1.73,
-    "url": "/studien/"
    },
    {
     "grund": "verlinkt",
@@ -1221,13 +1270,33 @@
    },
    {
     "grund": "verlinkt",
-    "impressionen": 1,
-    "inlinks": 6,
+    "impressionen": 2,
+    "inlinks": 19,
     "lastmod_tage": null,
-    "outlinks": 3,
+    "outlinks": 9,
+    "position": 85.5,
+    "score": 1.67,
+    "url": "/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 2,
+    "inlinks": 8,
+    "lastmod_tage": null,
+    "outlinks": 9,
+    "position": 87.5,
+    "score": 1.67,
+    "url": "/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 1,
+    "inlinks": 5,
+    "lastmod_tage": null,
+    "outlinks": 7,
     "position": 9.0,
     "score": 1.43,
-    "url": "/datenschutz/"
+    "url": "/methodik/"
    },
    {
     "grund": "verlinkt",
@@ -1262,7 +1331,7 @@
    {
     "grund": "verlinkt",
     "impressionen": 0,
-    "inlinks": 2,
+    "inlinks": 3,
     "lastmod_tage": null,
     "outlinks": 9,
     "position": null,
@@ -1278,6 +1347,16 @@
     "position": null,
     "score": 1.0,
     "url": "/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/"
+   },
+   {
+    "grund": "verlinkt",
+    "impressionen": 0,
+    "inlinks": 5,
+    "lastmod_tage": null,
+    "outlinks": 10,
+    "position": null,
+    "score": 1.0,
+    "url": "/posts/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen/"
    },
    {
     "grund": "verlinkt",
@@ -1362,7 +1441,7 @@
    {
     "grund": "verlinkt",
     "impressionen": 0,
-    "inlinks": 6,
+    "inlinks": 7,
     "lastmod_tage": null,
     "outlinks": 11,
     "position": null,
@@ -1378,16 +1457,6 @@
     "position": null,
     "score": 1.0,
     "url": "/posts/2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 0,
-    "inlinks": 2,
-    "lastmod_tage": null,
-    "outlinks": 9,
-    "position": null,
-    "score": 1.0,
-    "url": "/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/"
    },
    {
     "grund": "verlinkt",
@@ -1408,16 +1477,6 @@
     "position": null,
     "score": 1.0,
     "url": "/posts/2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 0,
-    "inlinks": 9,
-    "lastmod_tage": null,
-    "outlinks": 9,
-    "position": null,
-    "score": 1.0,
-    "url": "/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/"
    },
    {
     "grund": "verlinkt",
@@ -1474,7 +1533,7 @@
     "impressionen": 0,
     "inlinks": 2,
     "lastmod_tage": null,
-    "outlinks": 9,
+    "outlinks": 10,
     "position": null,
     "score": 1.0,
     "url": "/posts/2026-10-07-7-gewohnheiten-fuer-finanzielle-freiheit/"
@@ -1524,7 +1583,7 @@
     "impressionen": 0,
     "inlinks": 11,
     "lastmod_tage": null,
-    "outlinks": 6,
+    "outlinks": 7,
     "position": null,
     "score": 1.0,
     "url": "/posts/2026-10-12-waermepumpe-vs-gasheizung-2026-so-entscheidest-du-richtig/"
@@ -1612,26 +1671,6 @@
    {
     "grund": "verlinkt",
     "impressionen": 0,
-    "inlinks": 4,
-    "lastmod_tage": null,
-    "outlinks": 8,
-    "position": null,
-    "score": 1.0,
-    "url": "/posts/2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 0,
-    "inlinks": 15,
-    "lastmod_tage": null,
-    "outlinks": 4,
-    "position": null,
-    "score": 1.0,
-    "url": "/posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 0,
     "inlinks": 3,
     "lastmod_tage": null,
     "outlinks": 8,
@@ -1658,16 +1697,6 @@
     "position": null,
     "score": 1.0,
     "url": "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 0,
-    "inlinks": 5,
-    "lastmod_tage": null,
-    "outlinks": 7,
-    "position": null,
-    "score": 1.0,
-    "url": "/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/"
    },
    {
     "grund": "verlinkt",
@@ -1700,16 +1729,6 @@
     "url": "/aenderungsprotokoll/"
    },
    {
-    "grund": "verlinkt",
-    "impressionen": 0,
-    "inlinks": 5,
-    "lastmod_tage": null,
-    "outlinks": 7,
-    "position": null,
-    "score": 0.0,
-    "url": "/methodik/"
-   },
-   {
     "grund": "nur ein Inlink",
     "impressionen": 0,
     "inlinks": 1,
@@ -1720,16 +1739,6 @@
     "url": "/newsletter-checkliste/"
    },
    {
-    "grund": "verlinkt",
-    "impressionen": 0,
-    "inlinks": 2,
-    "lastmod_tage": null,
-    "outlinks": 2,
-    "position": null,
-    "score": 0.0,
-    "url": "/posts/"
-   },
-   {
     "grund": "kein redaktioneller Inlink",
     "impressionen": 0,
     "inlinks": 0,
@@ -1738,16 +1747,6 @@
     "position": null,
     "score": 0.0,
     "url": "/start/"
-   },
-   {
-    "grund": "verlinkt",
-    "impressionen": 0,
-    "inlinks": 5,
-    "lastmod_tage": null,
-    "outlinks": 5,
-    "position": null,
-    "score": 0.0,
-    "url": "/transparenz/"
    },
    {
     "grund": "nur ein Inlink",
@@ -1840,124 +1839,132 @@
     "url": "/werkzeuge/tarifwechsel-entscheidungsbaum/"
    }
   ],
-  "stand": "2026-12-25",
+  "stand": "2027-01-02",
   "welle1": [
-   "/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/",
    "/posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/",
    "/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/",
-   "/pillar/versicherungen/",
    "/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/",
+   "/pillar/versicherungen/",
    "/pillar/konto-karten/",
-   "/pillar/internet-dsl/",
+   "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
    "/posts/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel/",
    "/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/",
-   "/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
-   "/pillar/strom-sparen/",
+   "/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/",
    "/posts/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden/",
+   "/pillar/strom-sparen/",
    "/posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst/",
-   "/posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/",
-   "/posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/",
-   "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/",
-   "/posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/",
+   "/pillar/internet-dsl/",
    "/posts/2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt/",
-   "/posts/2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte/",
+   "/posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/",
    "/pillar/frugalismus/",
-   "/posts/2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen/",
    "/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/",
-   "/posts/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen/",
-   "/posts/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden/",
+   "/posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/",
+   "/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/",
+   "/posts/2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte/",
    "/posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/",
-   "/posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/",
-   "/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/",
-   "/posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/",
-   "/posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/",
-   "/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/",
+   "/posts/2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen/",
    "/posts/2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom/",
-   "/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/",
-   "/impressum/",
-   "/posts/2026-08-10-dsl-wechselbonus-sichern/",
-   "/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/",
+   "/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/",
+   "/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/",
    "/posts/2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen/",
-   "/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/",
+   "/posts/2026-08-10-dsl-wechselbonus-sichern/",
    "/posts/2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet/",
+   "/posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/",
+   "/posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/",
+   "/posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/",
+   "/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/",
+   "/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/",
+   "/posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/",
+   "/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/",
+   "/posts/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden/",
    "/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/",
-   "/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/"
+   "/posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/",
+   "/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/",
+   "/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/"
   ],
   "welle1_absolut": [
-   "https://franksfinanzcheck.de/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/",
    "https://franksfinanzcheck.de/posts/2026-09-21-grundversorgung-strom-und-gas-was-sie-leistet/",
    "https://franksfinanzcheck.de/posts/2026-08-19-dsl-vergleich-so-findest-du-guenstigeres-internet/",
-   "https://franksfinanzcheck.de/pillar/versicherungen/",
    "https://franksfinanzcheck.de/posts/2026-11-20-mehrwegflaschen-pfand-so-optimierst-du-deine-fixkosten/",
+   "https://franksfinanzcheck.de/pillar/versicherungen/",
    "https://franksfinanzcheck.de/pillar/konto-karten/",
-   "https://franksfinanzcheck.de/pillar/internet-dsl/",
+   "https://franksfinanzcheck.de/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
    "https://franksfinanzcheck.de/posts/2026-08-14-internet-dsl-wechseln-praxis-tipps-fuer-den-anbieterwechsel/",
    "https://franksfinanzcheck.de/posts/2026-10-28-oekostrom-anbieter-wechseln-sicher-gruen-und-bezahlbar/",
-   "https://franksfinanzcheck.de/posts/2026-08-21-haushaltsbuch-fuehren-app-excel-oder-papier/",
-   "https://franksfinanzcheck.de/pillar/strom-sparen/",
+   "https://franksfinanzcheck.de/posts/2026-08-18-wohngebaeudeversicherung-vergleich-worauf-du-achten-musst/",
    "https://franksfinanzcheck.de/posts/2026-09-28-zaehlerstand-ablesen-und-melden-schaetzwerte-vermeiden/",
+   "https://franksfinanzcheck.de/pillar/strom-sparen/",
    "https://franksfinanzcheck.de/posts/2026-11-13-geschenkkarte-was-du-beim-kauf-und-aufladen-wissen-musst/",
-   "https://franksfinanzcheck.de/posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/",
-   "https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/",
-   "https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/",
-   "https://franksfinanzcheck.de/posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/",
+   "https://franksfinanzcheck.de/pillar/internet-dsl/",
    "https://franksfinanzcheck.de/posts/2026-08-31-nachtstrom-tarife-wann-sich-ein-doppeltarifzaehler-noch-lohnt/",
-   "https://franksfinanzcheck.de/posts/2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte/",
+   "https://franksfinanzcheck.de/posts/2026-11-10-kaffeemaschine-stromverbrauch-was-kostet-die-tasse-kaffee/",
    "https://franksfinanzcheck.de/pillar/frugalismus/",
-   "https://franksfinanzcheck.de/posts/2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen/",
    "https://franksfinanzcheck.de/posts/2026-12-16-gaspreisgarantie-nutzen-so-sicherst-du-dir-stabile-tarife/",
-   "https://franksfinanzcheck.de/posts/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen/",
-   "https://franksfinanzcheck.de/posts/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden/",
+   "https://franksfinanzcheck.de/posts/2026-10-07-handyvertrag-kuendigen-raus-aus-der-kostenfalle-verlaengerung/",
+   "https://franksfinanzcheck.de/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/",
+   "https://franksfinanzcheck.de/posts/2026-08-31-stoerung-beim-internetanbieter-so-sicherst-du-deine-rechte/",
    "https://franksfinanzcheck.de/posts/2026-08-14-wlan-verbessern-so-bringst-du-speed-in-jede-ecke/",
-   "https://franksfinanzcheck.de/posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/",
-   "https://franksfinanzcheck.de/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/",
-   "https://franksfinanzcheck.de/posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/",
-   "https://franksfinanzcheck.de/posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/",
-   "https://franksfinanzcheck.de/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/",
+   "https://franksfinanzcheck.de/posts/2026-08-28-lastschrift-und-dauerauftrag-abbuchungen-pruefen/",
    "https://franksfinanzcheck.de/posts/2026-11-13-geschirrspueler-voll-so-sparst-du-wasser-und-strom/",
-   "https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/",
-   "https://franksfinanzcheck.de/impressum/",
-   "https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/",
-   "https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/",
+   "https://franksfinanzcheck.de/posts/2026-08-21-mietwagen-buchen-ohne-kaution-fallen-urlaub/",
+   "https://franksfinanzcheck.de/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/",
    "https://franksfinanzcheck.de/posts/2026-10-24-etf-sparplan-starten-schritt-fuer-schritt-zum-monatlichen/",
-   "https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/",
+   "https://franksfinanzcheck.de/posts/2026-08-10-dsl-wechselbonus-sichern/",
    "https://franksfinanzcheck.de/posts/2026-08-26-dns-server-wechseln-schnelleres-sichereres-internet/",
+   "https://franksfinanzcheck.de/posts/2026-10-07-dsl-anbieter-wechseln-warum-treue-dich-bares-geld-kostet/",
+   "https://franksfinanzcheck.de/posts/2026-11-13-secondhand-kleidung-so-erkennst-du-qualitaet-sparst/",
+   "https://franksfinanzcheck.de/posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/",
+   "https://franksfinanzcheck.de/posts/2026-09-04-digitaler-turbo-warum-der-dns-hack-dein-netz-beschleunigt/",
+   "https://franksfinanzcheck.de/posts/2026-09-11-5-einfache-frugalismus-tricks-fuer-den-alltag/",
+   "https://franksfinanzcheck.de/posts/2026-10-09-vpn-zuhause-schutzschild-oder-unnoetige-fixkosten-falle/",
+   "https://franksfinanzcheck.de/posts/2026-10-02-weihnachten-budget-planen-ohne-schulden-durch-die-feiertage/",
+   "https://franksfinanzcheck.de/posts/2026-08-19-energiediebe-stoppen-so-kannst-du-stromfresser-finden/",
    "https://franksfinanzcheck.de/posts/2026-09-07-frugalismus-tipps-mehr-freiheit-durch-bewussten-konsum/",
-   "https://franksfinanzcheck.de/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/"
+   "https://franksfinanzcheck.de/posts/2026-11-05-waschmaschine-beladen-weniger-kosten-bei-jedem-waschgang/",
+   "https://franksfinanzcheck.de/posts/2026-11-30-deine-naechtliche-grundlast-strom-so-erkennst-du-wo/",
+   "https://franksfinanzcheck.de/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/"
   ],
   "welle2": [
-   "/posts/2026-08-10-sicher-heizen-so-schuetzt-dich-eine-preisgarantie-gas/",
    "/posts/2026-08-12-geld-abheben-im-ausland-gebuehren-vermeiden/",
    "/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/",
    "/posts/2026-08-26-tagesgeld-zinsen-2026-die-besten-zinssaetze-im-vergleich/",
    "/posts/2026-10-12-haushaltskosten-reduzieren-so-gewinnst-du-die-kontrolle/",
-   "/posts/2026-11-18-gas-anbieter-wechseln-strategien-gegen-hohe-heizkosten/",
+   "/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/",
    "/posts/2026-09-04-umzug-mit-internet-anschluss-und-rufnummer-mitnehmen/",
-   "/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/",
-   "/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/",
+   "/posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/",
+   "/posts/2026-08-14-gasrechnung-senken-fehler-im-spaetsommer-vermeiden/",
+   "/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/",
    "/posts/2026-10-12-dein-weg-zu-geringeren-monatskosten-schritt-fuer-schritt/",
-   "/posts/2026-10-12-energieausweis-was-das-dokument-fuer-deine-fixkosten/",
+   "/posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/",
    "/posts/2026-10-09-balkonkraftwerk-foerderung-so-holst-du-dir-geld-zurueck/",
+   "/posts/2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort/",
+   "/ueber/",
    "/pillar/",
    "/werkzeuge/kuendigungsfristen-kalender/",
-   "/posts/2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto/",
-   "/posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps/",
    "/",
-   "/posts/2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem/",
+   "/posts/2026-10-24-bankgebuehren-senken-7-schritte-zum-guenstigeren-konto/",
    "/presse/",
-   "/ueber/",
-   "/studien/fixkosten-index-2026-q4/",
+   "/posts/2026-08-24-mehr-freiheit-durch-verzicht-clevere-frugalismus-tipps/",
    "/so-entstehen-unsere-vergleiche/",
-   "/posts/2026-10-07-campingurlaub-2026-clever-sparen-ohne-komfortverlust/",
-   "/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/",
-   "/studien/",
-   "/pillar/mietwagen/",
+   "/posts/2026-10-30-gaspreiserhoehung-sonderkuendigungsrecht-raus-aus-dem/",
+   "/posts/",
+   "/posts/2026-09-07-heizkosten-senken-mit-diesen-strategien-sparst-du-sofort/",
+   "/studien/fixkosten-index-2026-q4/",
+   "/impressum/",
+   "/transparenz/",
    "/datenschutz/",
+   "/studien/",
+   "/posts/2026-09-20-gasrechnung-senken-spaetsommer-check-spart-hunderte-euro/",
+   "/pillar/mietwagen/",
+   "/posts/2026-09-20-finanzieller-puffer-wie-viel-notgroschen-ist-genug/",
+   "/posts/2026-10-02-gasabschlag-berechnen-so-planst-du-die-heizsaison-richtig/",
+   "/methodik/",
    "/posts/2026-09-11-standby-kosten-reduzieren-so-entlarvst-du-stromfresser/",
    "/posts/2026-08-12-preisgarantie-gas-so-sicherst-du-dir-guenstige-tarife-fuer-2026/",
    "/posts/2026-08-14-sparen-im-herbst-die-besten-spartipps-fuer-die-goldene-jahreszeit/",
    "/posts/2026-08-17-abos-und-vertraege-stiller-posten-haushaltsplan/",
    "/posts/2026-08-20-so-findest-du-den-richtigen-dsl-tarif-fuer-dein-zuhause/",
+   "/posts/2026-08-24-preisgarantie-gas-so-schuetzt-du-dich-vor-preisspruengen/",
    "/posts/2026-08-26-handytarif-vergleichen-2026-guenstige-tarife/",
    "/posts/2026-08-26-kfz-versicherung-vergleich-bis-zu-800-euro-sparen/",
    "/posts/2026-08-26-warmwasser-sparen-rechnung-hinter-dem-hahn/",
@@ -1968,10 +1975,8 @@
    "/posts/2026-09-09-notgroschen-die-wahrheit-ueber-das-finanzielle-polster/",
    "/posts/2026-09-11-50-30-20-regel-beherrsche-dein-budget-im-jahr-2026/",
    "/posts/2026-09-11-guenstig-durch-den-winter-heizungs-check-im-spaetsommer/",
-   "/posts/2026-09-20-gasrechnung-senken-so-bereitest-du-dich-im-spaetsommer-vor/",
    "/posts/2026-09-23-einlagensicherung-wie-viel-guthaben-geschuetzt-ist/",
    "/posts/2026-09-24-internet-dsl-update-was-sich-jetzt-fuer-dich-aendert/",
-   "/posts/2026-09-27-wlan-verstaerker-vs-mesh-wlan-was-brauchst-du-wirklich/",
    "/posts/2026-09-30-grosseinkauf-und-vorrat-wann-bevorraten-sich-rechnet/",
    "/posts/2026-09-30-last-minute-urlaub-so-schnappst-du-dir-das-sommer-schnaepp/",
    "/posts/2026-10-02-preiswert-surfen-so-findest-du-den-optimalen-dsl-anschluss/",
@@ -1991,20 +1996,14 @@
    "/posts/2026-11-01-energieeffiziente-geraete-so-sinken-deine-fixkosten/",
    "/posts/2026-11-01-flugverspaetung-entschaedigung-so-holst-du-dein-geld-zurueck/",
    "/posts/2026-11-10-fenster-abdichten-so-stoppst-du-zugluft-an-alten-rahmen/",
-   "/posts/2026-11-10-wlan-frust-loesen-so-findest-du-den-besten-router-standort/",
-   "/posts/2026-11-12-wie-viel-streaming-bandbreite-du-wirklich-brauchst-dein/",
    "/posts/2026-11-13-mesh-wlan-nachruesten-schluss-mit-funkloechern-in-der-wohnung/",
    "/posts/2026-12-19-carsharing-kosten-lohnt-sich-das-auto-teilen-fuer-dich/",
    "/posts/2026-12-19-ferienwohnung-vergleich-so-rechnest-du-kosten-ehrlich/",
-   "/posts/2026-12-19-handy-kosten-senken-so-entlarvst-du-teure-tarif-fallen/",
    "/posts/2026-12-19-heizperiode-beginn-2026-warum-der-gas-check-im-oktober/",
    "/cockpit/",
    "/aenderungsprotokoll/",
-   "/methodik/",
    "/newsletter-checkliste/",
-   "/posts/",
    "/start/",
-   "/transparenz/",
    "/werkzeuge/",
    "/werkzeuge/abschlag-nachzahlung-rechner/",
    "/werkzeuge/balkonkraftwerk-rechner/",
@@ -2025,7 +2024,7 @@
   "repo": "content/ (Näherung, kein Build gemessen)"
  },
  "schema": 1,
- "stand": "2026-12-25T12:10:21Z",
+ "stand": "2027-01-02T12:10:48Z",
  "tote_ziele": [
   {
    "quellen": [
@@ -2236,7 +2235,7 @@
    "/",
    "/start/"
   ],
-  "summe": 858
+  "summe": 860
  },
  "verlinkungsauftrag": [],
  "vertrag": {
@@ -2374,13 +2373,6 @@
    {
     "impressionen": 1,
     "klicks": 0,
-    "position": 51.0,
-    "url": "/posts/2026-08-12-dein-haus-sicher-schuetzen-das-neue-vorsorge-update-2026/",
-    "weiterleitung": null
-   },
-   {
-    "impressionen": 1,
-    "klicks": 0,
     "position": 7.0,
     "url": "/posts/2026-08-17-kostenloses-girokonto-so-findest-du-ein-konto-ohne-gebuehren/#fazit-kostenlos-ist-gut--wenn-das-konto-auch-im-alltag-kostenlos-bleibt",
     "weiterleitung": null
@@ -2399,12 +2391,12 @@
   {
    "regel": "W8",
    "schwere": "hinweis",
-   "text": "Der Abdeckungsbericht ist 67 Tage alt (Stand 2026-10-19). Die Search Console liefert ihn nur als CSV – ohne neuen Export misst dieser Befund die Vergangenheit."
+   "text": "Der Abdeckungsbericht ist 75 Tage alt (Stand 2026-10-19). Die Search Console liefert ihn nur als CSV – ohne neuen Export misst dieser Befund die Vergangenheit."
   },
   {
    "regel": "W9",
    "schwere": "hinweis",
-   "text": "Detail-Listen sind 60 Tage alt (`data/gsc/abdeckung/details/`). Ohne sie lassen sich die gemeldeten URLs nicht triagieren – die Summen bleiben Summen."
+   "text": "Detail-Listen sind 68 Tage alt (`data/gsc/abdeckung/details/`). Ohne sie lassen sich die gemeldeten URLs nicht triagieren – die Summen bleiben Summen."
   },
   {
    "regel": "W11",
