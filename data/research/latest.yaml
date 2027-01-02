@@ -1,5 +1,5 @@
-generated_at: '2027-01-01T11:50:18Z'
-day: '2027-01-01'
+generated_at: '2027-01-02T10:49:10Z'
+day: '2027-01-02'
 mode: deterministic
 teams:
   trending:
@@ -255,63 +255,61 @@ teams:
     source: pinterest_plan
     score: 0.77
   niche_hooks:
-  - topic: DNS-Server ändern für schnelleres Internet
+  - topic: 'Black Friday DSL-Deals: Diese Angebote lohnen sich wirklich'
     pillar: internet-dsl
     signal: niche_hook
-    source: topics:DNS-Server ändern für schnelleres Internet
+    source: 'topics:Black Friday DSL-Deals: Diese Angebote lohnen sich wirklich'
     score: 0.55
     keywords:
-    - DNS Server wechseln
-    - Internet schneller machen
-    - DSL Tipps
-  - topic: Dein Mietwagen im Ausland am besten buchen
-    pillar: mietwagen
-    signal: niche_hook
-    source: topics:Dein Mietwagen im Ausland am besten buchen
-    score: 0.55
-    keywords:
-    - Mietwagen
-    - Ausland
-    - Buchen
-  - topic: 'Dynamische vs. fixe Stromtarife: Ein Rechenbeispiel für Haushalte mit
-      Wärmepumpe'
-    pillar: strom-sparen
-    signal: niche_hook
-    source: 'topics:Dynamische vs. fixe Stromtarife: Ein Rechenbeispiel für Haushalte
-      mit Wärmepumpe'
-    score: 0.55
-    keywords:
-    - Dynamische Stromtarife Vor Nachteile
-    - Wärmepumpenstrom Vergleich
-    - Tibber Alternative
-    - Stromvertrag Smart Meter
-  - topic: 'Festgeld vs. Tagesgeld: Wo gibt es die besten Zinsen?'
-    pillar: konto-karten
-    signal: niche_hook
-    source: 'topics:Festgeld vs. Tagesgeld: Wo gibt es die besten Zinsen?'
-    score: 0.55
-    keywords:
-    - Festgeld
-    - Zinsen vergleichen
-    - Geld anlegen
-  - topic: 'Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    - Black Friday Internet Angebote
+    - DSL Deals Black Friday
+    - Internet Tarif Angebote November
+  - topic: 'Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
     pillar: versicherungen
     signal: niche_hook
-    source: 'topics:Krankenzusatzversicherung: Welche Bausteine sich lohnen'
+    source: 'topics:Fahrradversicherung fürs E-Bike: Lohnt sich der Schutz?'
     score: 0.55
     keywords:
-    - Krankenzusatz
-    - Versicherung
-    - Zahnzusatz
-  - topic: Strompreis-Anpassung im Sommer ausnutzen
+    - Fahrradversicherung
+    - E-Bike versichern
+    - Fahrraddiebstahl Schutz
+  - topic: Finanzielle Unabhängigkeit mit einfachen Schritten
+    pillar: frugalismus
+    signal: niche_hook
+    source: topics:Finanzielle Unabhängigkeit mit einfachen Schritten
+    score: 0.55
+    keywords:
+    - Finanzielle Unabhängigkeit
+    - Schritte
+    - Freiheit
+  - topic: 'Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten was?'
+    pillar: internet-dsl
+    signal: niche_hook
+    source: 'topics:Internetflat mit hoher Geschwindigkeit: Welche Anbieter bieten
+      was?'
+    score: 0.55
+    keywords:
+    - Internetflat
+    - Hohe Geschwindigkeit
+    - Anbietervergleich
+  - topic: 'Kleidertausch im Freundeskreis: So funktioniert die Runde'
+    pillar: frugalismus
+    signal: niche_hook
+    source: 'topics:Kleidertausch im Freundeskreis: So funktioniert die Runde'
+    score: 0.55
+    keywords:
+    - Kleidertausch
+    - Secondhand tauschen
+    - Kleidung weitergeben
+  - topic: 'Waschmaschine richtig beladen: So sparst du Strom und Wasser'
     pillar: strom-sparen
     signal: niche_hook
-    source: topics:Strompreis-Anpassung im Sommer ausnutzen
+    source: 'topics:Waschmaschine richtig beladen: So sparst du Strom und Wasser'
     score: 0.55
     keywords:
-    - Strompreis
-    - Energiekosten
-    - Stromsparen
+    - Waschmaschine beladen
+    - Waschgang sparen
+    - Wasserverbrauch Haushalt
 live_web:
   enabled: false
   findings: []
